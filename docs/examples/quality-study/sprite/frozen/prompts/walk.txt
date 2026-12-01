@@ -1,0 +1,32 @@
+Create new 2D pixel artwork for Meridian Post: A kingfisher-feathered map courier in a teal coat, brass compass and leather boots.
+The attached selected 2D design is the authority for identity, proportions, colors and details. No 3D model, skeleton, mesh or real-world anatomy is required. Use the object's own visible parts.
+State: walk. Eight-frame rightward march on one floor, each sole planted over half a cycle.
+One transparent PNG sheet, 4 columns by 2 rows, row-major. Every slot is the same 64x64 logical canvas and the SAME camera and pixel scale. Do not fit, zoom or recenter individual poses. No labels, grid lines, shadows on a backdrop or extra objects. Keep unused final slots transparent. Make stepped pixel contours and deliberate color clusters.
+Shared visible RGBA palette: #242336FF, #274659FF, #292B41FF, #315D6AFF, #33324BFF, #378282FF, #405967FF, #42303DFF, #4B4260FF, #595469FF, #633E48FF, #63A68DFF, #65434AFF, #858190FF, #87523EFF, #955047FF, #976444FF, #B0CEB1FF, #BD7254FF, #CCA05EFF, #DD976CFF, #E5B482FF, #E9B564FF, #EAAD7AFF, #EFD189FF, #F5C98BFF, #FDF1C6FF, #FFDFA1FF, #FFE5AAFF.
+Preserve each part's size, characteristic shape, markings and attachment; redraw convincing motion, including weight, contact, anticipation and recovery where relevant.
+Part head: Cap, upper map tube, feather, hair and face above the jaw
+Part gear: Articulated body, uniform, gear, arms and legs below the jaw
+Part compass: Brass dial rim, inset and cream needle
+Part near_sole: Warm brown outsole contact strip on the near boot
+Part far_sole: Cool charcoal outsole contact strip on the far boot
+Visible feature eye: Single pale glint in the visible eye
+Visible feature pin: Center of the chest-mounted compass
+Visible feature near_toe: Leading end of the near outsole
+Visible feature far_toe: Leading end of the far outsole
+Move feature pin relative to eye; whole-object translation alone is insufficient.
+Keep the selected reference's compass_needle motif at pin, in a [5, 5] cell window starting at offset [-2, -2].
+Keep the selected reference's eye_and_nose motif at eye, in a [5, 5] cell window starting at offset [-2, -2].
+Keep the bottom visible cell on logical row 59 (tolerance 0 cells) in every pose.
+Planted contact rules in logical cells: [{"landmark": "near_toe", "frames": [0, 1, 2, 3, 4], "max_drift": 0, "ground_y": 59, "max_ground_error": 0}, {"landmark": "far_toe", "frames": [4, 5, 6, 7, 0], "max_drift": 0, "ground_y": 59, "max_ground_error": 0}]. Root displacement per pose: [[0, 0], [3, 0], [6, 0], [9, 0], [12, 0], [15, 0], [18, 0], [21, 0]].
+One loop advances the root by [24, 0] cells.
+Pose constraint in native cells (y increases downward): {"id": "far_toe_clearance", "landmark": "far_toe", "axis": "y", "operation": "position", "frames": [2], "minimum": 51, "maximum": 54}.
+Pose constraint in native cells (y increases downward): {"id": "near_toe_clearance", "landmark": "near_toe", "axis": "y", "operation": "position", "frames": [6], "minimum": 51, "maximum": 54}.
+Frame 0 (100 ms): Near boot lands in front; the far toe finishes support.
+Frame 1 (100 ms): Near knee loads; far heel lifts.
+Frame 2 (100 ms): Far boot passes beneath the cape.
+Frame 3 (100 ms): Far leg extends; near boot leaves behind the hips.
+Frame 4 (100 ms): Far foot lands in front; the near toe finishes support.
+Frame 5 (100 ms): Far knee loads; near heel lifts.
+Frame 6 (100 ms): Near boot passes beneath the cape.
+Frame 7 (100 ms): Near leg extends before stepping back into frame zero.
+The last frame must continue naturally into the first, without a duplicated endpoint.

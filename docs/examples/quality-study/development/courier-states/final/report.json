@@ -1,0 +1,2418 @@
+{
+  "schema_version": 1,
+  "tool": "Pixelwright 2D sequence",
+  "version": "0.7.0",
+  "status": "pass",
+  "technical_status": "pass",
+  "skeleton_required": false,
+  "scope": "frozen_2d_contract_and_independently_supplied_artwork_observations",
+  "human_approval_recorded": false,
+  "contract_sha256": "4b544a0f5ab84e7a07d2eaaee81a602906534adb815c7aa9bb1a4072f943f635",
+  "reference_sha256": "0d9fd0443812958e98814f5676627c2a2765ecc3cb01c27b452ed7e0884daee9",
+  "observations_sha256": "ed36fb57b60e449eb802ad6281a2cf3f801e9bfe1e07745beffa5d277c353d7b",
+  "states": {
+    "walk": {
+      "source_sha256": "363d3de21db935707d40916356a5f81935d89f9839faa9db25e4104fe0851275",
+      "derivation": {
+        "source_size": [
+          256,
+          128
+        ],
+        "logical_size": [
+          256,
+          128
+        ],
+        "mode": "strict",
+        "original_grid_status": "review",
+        "sampling": "exact_uniform_cells",
+        "native_input_has_no_measurable_within_cell_fidelity": true
+      },
+      "pixel_status": "pass",
+      "frames": [
+        {
+          "frame": 0,
+          "area_ratio": 1.0,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 1,
+          "area_ratio": 0.996031746031746,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 0.9924471299093656,
+              "color_overlap": 0.9735569074848138,
+              "shape_match": 0.8294036061026352,
+              "design_match": 0.6591194968553459,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 2,
+          "area_ratio": 0.9936507936507937,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 0.9879154078549849,
+              "color_overlap": 0.9647717508800133,
+              "shape_match": 0.7593582887700535,
+              "design_match": 0.5951515151515151,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 3,
+          "area_ratio": 1.0166666666666666,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.0317220543806647,
+              "color_overlap": 0.9694036881892132,
+              "shape_match": 0.7621550591327201,
+              "design_match": 0.5459770114942529,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 4,
+          "area_ratio": 1.0412698412698413,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.0785498489425982,
+              "color_overlap": 0.9621933365491212,
+              "shape_match": 0.8619756427604871,
+              "design_match": 0.6037296037296037,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 5,
+          "area_ratio": 1.0134920634920634,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.0256797583081572,
+              "color_overlap": 0.9593123884867119,
+              "shape_match": 0.7621550591327201,
+              "design_match": 0.5776470588235294,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 6,
+          "area_ratio": 0.9904761904761905,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 0.9818731117824774,
+              "color_overlap": 0.9613293051359517,
+              "shape_match": 0.7705802968960864,
+              "design_match": 0.6019536019536019,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 7,
+          "area_ratio": 1.003968253968254,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.0075528700906344,
+              "color_overlap": 0.9835671288222958,
+              "shape_match": 0.8407202216066482,
+              "design_match": 0.7192755498059509,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        }
+      ],
+      "motion": {
+        "landmarks": {
+          "eye": {
+            "travel": 2.0,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  10.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  -10.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  -10.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  10.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  10.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  -10.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  -10.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  10.0
+                ],
+                "speed": 10.0
+              }
+            ],
+            "accelerations": [],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null
+          },
+          "pin": {
+            "travel": 0.0,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              }
+            ],
+            "accelerations": [],
+            "coordinate_system": "observed_2d_relative_to_landmark",
+            "relative_to": "eye"
+          },
+          "near_toe": {
+            "travel": 12.649110640673518,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.1,
+                "velocity": [
+                  -30.0,
+                  0.0
+                ],
+                "speed": 30.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.1,
+                "velocity": [
+                  -30.0,
+                  0.0
+                ],
+                "speed": 30.0
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.1,
+                "velocity": [
+                  -30.0,
+                  0.0
+                ],
+                "speed": 30.0
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  -30.0,
+                  0.0
+                ],
+                "speed": 30.0
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  -40.0
+                ],
+                "speed": 40.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  50.0,
+                  -30.0
+                ],
+                "speed": 58.309518948453004
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  50.0,
+                  30.0
+                ],
+                "speed": 58.309518948453004
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.1,
+                "velocity": [
+                  20.0,
+                  40.0
+                ],
+                "speed": 44.721359549995796
+              }
+            ],
+            "accelerations": [
+              0.0,
+              0.0,
+              0.0,
+              500.0,
+              509.9019513592785,
+              600.0,
+              316.2277660168379,
+              640.3124237432849
+            ],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null
+          },
+          "far_toe": {
+            "travel": 13.038404810405298,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  -40.0
+                ],
+                "speed": 40.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.1,
+                "velocity": [
+                  10.0,
+                  -30.0
+                ],
+                "speed": 31.622776601683793
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.1,
+                "velocity": [
+                  70.0,
+                  30.0
+                ],
+                "speed": 76.15773105863909
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  40.0,
+                  40.0
+                ],
+                "speed": 56.568542494923804
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.1,
+                "velocity": [
+                  -30.0,
+                  0.0
+                ],
+                "speed": 30.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  -30.0,
+                  0.0
+                ],
+                "speed": 30.0
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  -30.0,
+                  0.0
+                ],
+                "speed": 30.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.1,
+                "velocity": [
+                  -30.0,
+                  0.0
+                ],
+                "speed": 30.0
+              }
+            ],
+            "accelerations": [
+              141.4213562373095,
+              848.5281374238571,
+              316.2277660168379,
+              806.2257748298549,
+              0.0,
+              0.0,
+              0.0,
+              500.0
+            ],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null
+          },
+          "tip": {
+            "travel": 5.0,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.1,
+                "velocity": [
+                  10.0,
+                  0.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.1,
+                "velocity": [
+                  10.0,
+                  0.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.1,
+                "velocity": [
+                  20.0,
+                  0.0
+                ],
+                "speed": 20.0
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  10.0,
+                  0.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.1,
+                "velocity": [
+                  -10.0,
+                  0.0
+                ],
+                "speed": 10.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  -20.0,
+                  0.0
+                ],
+                "speed": 20.0
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  -20.0,
+                  0.0
+                ],
+                "speed": 20.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              }
+            ],
+            "accelerations": [],
+            "coordinate_system": "observed_2d_relative_to_landmark",
+            "relative_to": "eye"
+          }
+        },
+        "contacts": [
+          {
+            "landmark": "near_toe",
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "max_drift": 0,
+            "coordinate_system": "observed_2d_plus_declared_root_offset",
+            "status": "pass",
+            "drift": 0.0,
+            "positions": [
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ]
+            ],
+            "ground_y": 59,
+            "ground_error": 0.0,
+            "max_ground_error": 0
+          },
+          {
+            "landmark": "far_toe",
+            "frames": [
+              4,
+              5,
+              6,
+              7,
+              0
+            ],
+            "max_drift": 0,
+            "coordinate_system": "observed_2d_plus_declared_root_offset",
+            "status": "pass",
+            "drift": 0.0,
+            "positions": [
+              [
+                52.0,
+                59.0
+              ],
+              [
+                52.0,
+                59.0
+              ],
+              [
+                52.0,
+                59.0
+              ],
+              [
+                52.0,
+                59.0
+              ],
+              [
+                52.0,
+                59.0
+              ]
+            ],
+            "ground_y": 59,
+            "ground_error": 0.0,
+            "max_ground_error": 0
+          }
+        ],
+        "phase_checks": [
+          {
+            "id": "far_toe_clearance",
+            "frames": [
+              2
+            ],
+            "axis": "y",
+            "operation": "position",
+            "positions": [
+              52.0
+            ],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null,
+            "measured": [
+              52.0
+            ],
+            "status": "pass"
+          },
+          {
+            "id": "near_toe_clearance",
+            "frames": [
+              6
+            ],
+            "axis": "y",
+            "operation": "position",
+            "positions": [
+              52.0
+            ],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null,
+            "measured": [
+              52.0
+            ],
+            "status": "pass"
+          }
+        ]
+      },
+      "art_review": {
+        "status": "accepted",
+        "reviewer": "Codex visual inspection of exact native RGBA",
+        "observations": [
+          "The boots alternate beneath the teal cloak. The lowered coral pennant follows the near hand; the cap feather, map tube and compass remain legible above the moving legs."
+        ]
+      },
+      "outputs": {
+        "native": "walk/native.png",
+        "rendered": "walk/rendered.png",
+        "grid": "walk/pixel-audit/sheet/grid_overlay.png",
+        "observations": "walk/observation-overlay.png",
+        "gif": "walk/pixel-audit/animations/walk.gif"
+      },
+      "status": "pass"
+    },
+    "signal": {
+      "source_sha256": "2ce6c5d2a9052d909541e4333c7643ffc15a899f16c0d5557361d6ec6a81722e",
+      "derivation": {
+        "source_size": [
+          256,
+          128
+        ],
+        "logical_size": [
+          256,
+          128
+        ],
+        "mode": "strict",
+        "original_grid_status": "review",
+        "sampling": "exact_uniform_cells",
+        "native_input_has_no_measurable_within_cell_fidelity": true
+      },
+      "pixel_status": "pass",
+      "frames": [
+        {
+          "frame": 0,
+          "area_ratio": 1.0,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 1,
+          "area_ratio": 0.9992063492063492,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 0.9984894259818731,
+              "color_overlap": 0.9669296269042146,
+              "shape_match": 0.9455882352941176,
+              "design_match": 0.8792613636363636,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 2,
+          "area_ratio": 1.0,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.0,
+              "color_overlap": 0.9652567975830816,
+              "shape_match": 0.9385065885797951,
+              "design_match": 0.8647887323943662,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 3,
+          "area_ratio": 1.0063492063492063,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.012084592145015,
+              "color_overlap": 0.9805248681065969,
+              "shape_match": 0.9276410998552822,
+              "design_match": 0.8347107438016529,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 4,
+          "area_ratio": 0.9912698412698413,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 0.9833836858006042,
+              "color_overlap": 0.9663752256579466,
+              "shape_match": 0.9538690476190477,
+              "design_match": 0.8363636363636363,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 5,
+          "area_ratio": 1.0071428571428571,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.013595166163142,
+              "color_overlap": 0.9812900437188486,
+              "shape_match": 0.9263005780346821,
+              "design_match": 0.8310439560439561,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 6,
+          "area_ratio": 1.0007936507936508,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.001510574018127,
+              "color_overlap": 0.9676399958077584,
+              "shape_match": 0.9371345029239766,
+              "design_match": 0.8661971830985915,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        },
+        {
+          "frame": 7,
+          "area_ratio": 1.0007936507936508,
+          "bad_color_fraction": 0.0,
+          "parts": {
+            "head": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "gear": {
+              "area_ratio": 1.001510574018127,
+              "color_overlap": 0.9676673365139689,
+              "shape_match": 0.9399707174231332,
+              "design_match": 0.8714689265536724,
+              "measurements": {}
+            },
+            "compass": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "near_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "far_sole": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            },
+            "pennant": {
+              "area_ratio": 1.0,
+              "color_overlap": 1.0,
+              "shape_match": 1.0,
+              "design_match": 1.0,
+              "measurements": {}
+            }
+          },
+          "identity_patches": {
+            "compass_needle": {
+              "landmark": "pin",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            },
+            "eye_and_nose": {
+              "landmark": "eye",
+              "min_match": 1,
+              "compared_cells": 25,
+              "matched_cells": 25,
+              "match": 1.0,
+              "status": "pass"
+            }
+          },
+          "ground_line": {
+            "y": 59,
+            "max_error": 0,
+            "bottom_y": 59,
+            "status": "pass"
+          }
+        }
+      ],
+      "motion": {
+        "landmarks": {
+          "eye": {
+            "travel": 0.0,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.14,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.09,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.09,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.18,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.12,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              }
+            ],
+            "accelerations": [],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null
+          },
+          "pin": {
+            "travel": 0.0,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.14,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.09,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.09,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.18,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.12,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              }
+            ],
+            "accelerations": [],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null
+          },
+          "near_toe": {
+            "travel": 0.0,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.14,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.09,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.09,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.18,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.12,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              }
+            ],
+            "accelerations": [],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null
+          },
+          "far_toe": {
+            "travel": 0.0,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.14,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.09,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.09,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.18,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.12,
+                "velocity": [
+                  0.0,
+                  0.0
+                ],
+                "speed": 0.0
+              }
+            ],
+            "accelerations": [],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null
+          },
+          "tip": {
+            "travel": 24.331050121192877,
+            "transitions": [
+              {
+                "from": 0,
+                "to": 1,
+                "seconds": 0.14,
+                "velocity": [
+                  28.57142857142857,
+                  -35.71428571428571
+                ],
+                "speed": 45.73660169594891
+              },
+              {
+                "from": 1,
+                "to": 2,
+                "seconds": 0.09,
+                "velocity": [
+                  22.22222222222222,
+                  -88.88888888888889
+                ],
+                "speed": 91.62456945817023
+              },
+              {
+                "from": 2,
+                "to": 3,
+                "seconds": 0.09,
+                "velocity": [
+                  -55.55555555555556,
+                  -88.88888888888889
+                ],
+                "speed": 104.82201257840671
+              },
+              {
+                "from": 3,
+                "to": 4,
+                "seconds": 0.1,
+                "velocity": [
+                  -50.0,
+                  -30.0
+                ],
+                "speed": 58.309518948453004
+              },
+              {
+                "from": 4,
+                "to": 5,
+                "seconds": 0.18,
+                "velocity": [
+                  27.77777777777778,
+                  11.11111111111111
+                ],
+                "speed": 29.917582261858357
+              },
+              {
+                "from": 5,
+                "to": 6,
+                "seconds": 0.1,
+                "velocity": [
+                  40.0,
+                  70.0
+                ],
+                "speed": 80.62257748298549
+              },
+              {
+                "from": 6,
+                "to": 7,
+                "seconds": 0.1,
+                "velocity": [
+                  0.0,
+                  90.0
+                ],
+                "speed": 90.0
+              },
+              {
+                "from": 7,
+                "to": 0,
+                "seconds": 0.12,
+                "velocity": [
+                  -41.66666666666667,
+                  50.0
+                ],
+                "speed": 65.08541396588879
+              }
+            ],
+            "accelerations": [],
+            "coordinate_system": "observed_2d_relative_to_landmark",
+            "relative_to": "eye"
+          }
+        },
+        "contacts": [
+          {
+            "landmark": "near_toe",
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "max_drift": 0,
+            "coordinate_system": "observed_2d_plus_declared_root_offset",
+            "status": "pass",
+            "drift": 0.0,
+            "positions": [
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ],
+              [
+                40.0,
+                59.0
+              ]
+            ],
+            "ground_y": 59,
+            "ground_error": 0.0,
+            "max_ground_error": 0
+          },
+          {
+            "landmark": "far_toe",
+            "frames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "max_drift": 0,
+            "coordinate_system": "observed_2d_plus_declared_root_offset",
+            "status": "pass",
+            "drift": 0.0,
+            "positions": [
+              [
+                28.0,
+                59.0
+              ],
+              [
+                28.0,
+                59.0
+              ],
+              [
+                28.0,
+                59.0
+              ],
+              [
+                28.0,
+                59.0
+              ],
+              [
+                28.0,
+                59.0
+              ],
+              [
+                28.0,
+                59.0
+              ],
+              [
+                28.0,
+                59.0
+              ],
+              [
+                28.0,
+                59.0
+              ]
+            ],
+            "ground_y": 59,
+            "ground_error": 0.0,
+            "max_ground_error": 0
+          }
+        ],
+        "phase_checks": [
+          {
+            "id": "lift",
+            "frames": [
+              0,
+              4
+            ],
+            "axis": "y",
+            "operation": "delta",
+            "positions": [
+              51.0,
+              27.0
+            ],
+            "coordinate_system": "observed_2d_frame",
+            "relative_to": null,
+            "measured": [
+              -24.0
+            ],
+            "status": "pass"
+          }
+        ]
+      },
+      "art_review": {
+        "status": "accepted",
+        "reviewer": "Codex visual inspection of exact native RGBA",
+        "observations": [
+          "Both soles hold their places as the rod sweeps from knee height to the courier's cheek and lowers. The coral pennant points outward at the peak. The eye, cap and compass remain visible."
+        ]
+      },
+      "outputs": {
+        "native": "signal/native.png",
+        "rendered": "signal/rendered.png",
+        "grid": "signal/pixel-audit/sheet/grid_overlay.png",
+        "observations": "signal/observation-overlay.png",
+        "gif": "signal/pixel-audit/animations/signal.gif"
+      },
+      "status": "pass"
+    }
+  },
+  "issues": [],
+  "issue_counts": {
+    "fail": 0,
+    "review": 0,
+    "info": 0
+  },
+  "limitations": [
+    "Named part masks and features are supplied observations, not automatic semantic recognition.",
+    "Part area, aligned shape/pattern and color checks do not prove identity or natural movement.",
+    "Foreshortening, occlusion, flexible parts and pose-dependent shading require a recorded visual review.",
+    "Projection is a declared derivative; a compliant exported PNG does not certify the raw generator's pixel grid."
+  ]
+}

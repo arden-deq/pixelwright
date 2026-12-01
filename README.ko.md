@@ -1,14 +1,28 @@
 # Pixelwright
 
-![기사·물약·방패 아이콘으로 소개하는 Pixelwright 배너](docs/images/pixelwright-header.png)
-
 [English](README.md) · [한국어](README.ko.md) · 버전 0.7.0 · [Apache License 2.0](LICENSE)
 
-**정적 PNG 픽셀아트의 격자·색상·투명도를 검수합니다.**
+**Pixelwright는 게임용 픽셀아트 스프라이트를 만들고, 저장된 PNG의 격자·팔레트·투명도를 검사합니다.** 전신 원화에서 캐릭터의 외형과 발 위치를 맞추고, 투명 시트와 프레임별 재생 시간을 내보냅니다. [액션 스프라이트 제작 스킬](pixelwright/references/action-sprites.md) · [게임 공통 규격](pixelwright/references/game.md)
 
-Pixelwright는 실제 이미지의 픽셀을 선언한 품질 프로필과 비교하고, JSON 판정과 시각적 검사 자료를 만듭니다. 캐릭터·아이템·UI 아이콘을 검수하거나 여러 에셋에 같은 기준을 적용할 수 있습니다. Python 도구와 함께 GPT 계열 호스트·Claude에서 사용할 수 있는 공통 AI 스킬을 제공합니다.
+## 액션 스프라이트 예제
 
-현재 핵심 기능은 정적 PNG 검수입니다. [게임 계약](#게임-계약-게임-전체를-하나의-픽셀-크기로)은 1× 에셋부터 실행 중인 게임 화면까지 게임 전체를 하나의 픽셀 크기와 스타일로 맞춥니다. 생성·보정·팔레트 편집·레이어·애니메이션은 [개발 중 기능](#개발-중-기능)으로 소개합니다.
+### 라스트 벨 · 두 복서의 공방
+
+![금색 트렁크와 청록 트렁크의 복서가 스트레이트와 훅을 주고받는 전신 작화판](docs/examples/boxing-redraw/assets/boxing.gif)
+
+같은 두 선수를 한 셀에 함께 그려 글러브가 가드에 닿는 순간과 맞은 몸이 뒤로 밀리는 순간을 맞췄습니다. 접촉 직후 글러브가 너무 빨리 돌아오던 구간을 다시 그린 최종 **21프레임·1.44초** 버전입니다. 두 선수는 256×144픽셀 셀과 88색 팔레트를 공유하며, 게임용 시트에서는 링을 분리했습니다. [투명 시트](docs/examples/boxing-redraw/assets/fighters.png) · [수정 전후 비교](docs/examples/boxing-redraw/review/hook-revision.png) · [작화·검수 기록](docs/examples/boxing-redraw/README.ko.md)
+
+### 달빛 회랑의 기사 · 다섯 자세로 베기
+
+![기사가 검을 뒤로 모아 머리 위로 크게 베고 회수하는 배경 없는 다섯 프레임 애니메이션](docs/examples/knight-sword-keys/review/transparent-swing.png)
+
+**대기 → 모으기 → 머리 위로 베기 → 내려베기 → 회수**를 다섯 전신 자세로 잡았습니다. 밝은 청록색 검광은 세 번째 장에서 60ms 동안 크게 열리고, 네 번째 장에서는 가는 잔상이 낮아진 칼끝까지 이어집니다. 한 주기는 **0.60초**, 투명 시트는 **256×144픽셀씩 5열**입니다. 배경은 장면 미리보기가 필요할 때만 따로 합성합니다. [검광 포함 투명 시트](docs/examples/knight-sword-keys/assets/knight.png) · [검광 레이어](docs/examples/knight-sword-keys/assets/fx.png) · [자세별 표시 시간](docs/examples/knight-sword-keys/assets/timing.json) · [작화·검수 기록](docs/examples/knight-sword-keys/README.ko.md)
+
+## 이번에 추가한 검증
+
+- **격자 표시**에서 모든 행과 열의 경계를 그립니다. 같은 색이 맞닿거나 화면에서 이미지가 작아질 때는 바깥 테두리까지 보이는 확대본으로 확인할 수 있습니다. [실제 격자 확대](docs/examples/knight/4px/grid_detail.png)
+- **생성·수정·재검증**은 해상도·정수 배율·팔레트·투명도 조건을 시드로 바꿔 가며 실행합니다. 공개 실험에는 32개 픽셀 규격, 다층 장면 3종, 보행 8프레임의 원본·실패 원인·수정 결과가 남아 있습니다. [실험 기록과 재현 방법](docs/QUALITY_STUDY_ko.md)
+- **액션 검수**는 저장된 재생본을 다시 열어 시트의 픽셀과 프레임별 시간을 대조합니다. 기사 예제에서는 발 기준점, 검날과 잔상이 만나는 위치, 효과가 비어야 하는 세 프레임까지 검사합니다. [기사 독립 검수 결과](docs/examples/knight-sword-keys/review/independent.json)
 
 ## 핵심 기능: 픽셀아트 검수
 
@@ -68,6 +82,8 @@ python pixelwright/scripts/pixelwright.py inspect docs/examples/knight/4px/rende
 두 검사 모두 불균일 셀·반투명 픽셀·지정 팔레트 밖의 샘플이 0개입니다. 별도의 [4 px](docs/examples/knight/4px/verification.json)·[8 px](docs/examples/knight/8px/verification.json) 기록에서도 작화 원본의 정확한 최근접 이웃 확대인지 확인했습니다.
 
 [4 px 전체 격자](docs/examples/knight/4px/grid_overlay.png)와 [8 px 전체 격자](docs/examples/knight/8px/grid_overlay.png)에서 모든 셀을 볼 수 있습니다. 격자선은 별도 진단 이미지이며, 정확한 색상 측정은 원본 PNG의 보고서를 기준으로 합니다. [예제 폴더](docs/examples/knight/)에 프로필·원본·파생 이미지·검증 기록을 보존했습니다. 이 결과는 검사한 기술 규격의 통과이며, 미적 품질의 자동 승인을 뜻하지 않습니다.
+
+셀 사이와 가장자리에 여백을 둔 확대 이미지도 제공합니다. [4 px 확대 격자](docs/examples/knight/4px/grid_detail.png) · [8 px 확대 격자](docs/examples/knight/8px/grid_detail.png)
 
 ## 품질 프로필 선언
 
@@ -195,17 +211,28 @@ python pixelwright/scripts/pixel_game.py screen capture.png --contract pixelwrig
 
 ## 개발 중 기능
 
-다음 기능은 현재 개발 중입니다. README에는 개요만 소개하며, 아직 `main`에 없는 문서는 `codex/design-first-sprites` 개발 브랜치로 연결합니다.
+다음 기능은 현재 개발 중입니다. README에는 개요만 소개하며, 구현 내용·실험·제약은 각 문서에서 확인할 수 있습니다.
 
 | 기능 | 개발 방향 | 상세 |
 | --- | --- | --- |
 | 픽셀아트 생성·격자 보정 | 논리 캔버스 렌더링과 재검사가 필요한 파생 보정 후보 생성 | [생성](pixelwright/references/creation.md) · [보정](pixelwright/references/quality-contract.md#artifacts-and-coordinates) |
 | 팔레트 편집 | 팔레트 재사용·추출·명암 램프·색상 변환 | [팔레트](pixelwright/references/palettes.md) |
 | 레이어 합성 | 공통 격자로 합성하고 레이어별·최종 결과를 검사 | [레이어](pixelwright/references/layers.md) |
-| 외부 스프라이트 시트 검증 | sprite-gen PNG·manifest의 팔레트·여백·외곽 크기 일관성 검사 | [시트 규격](https://github.com/arden-deq/pixelwright/blob/codex/design-first-sprites/pixelwright/references/external-atlases.md) · [검증 기록](https://github.com/arden-deq/pixelwright/blob/codex/design-first-sprites/docs/VALIDATION_external_atlases_ko.md) |
-| 애니메이션·동작 검증 | 선택한 2D 시안·관찰 부위·프레임 일관성·선택적 3D 자세 가이드 | [2D 경로](https://github.com/arden-deq/pixelwright/blob/codex/design-first-sprites/docs/SPRITE_2D_ko.md) · [3D 경로](docs/SPRITE_3D_ko.md) · [진행 상황](https://github.com/arden-deq/pixelwright/blob/codex/design-first-sprites/docs/SPRITE_REQUIREMENTS_AND_STATUS_ko.md) |
+| 외부 스프라이트 시트 검증 | sprite-gen PNG·manifest의 팔레트·여백·외곽 크기 일관성 검사 | [시트 규격](pixelwright/references/external-atlases.md) · [검증 기록](docs/VALIDATION_external_atlases_ko.md) |
+| 애니메이션·동작 검증 | 선택한 2D 시안·관찰 부위·프레임 일관성·선택적 3D 자세 가이드 | [2D 경로](docs/SPRITE_2D_ko.md) · [3D 경로](docs/SPRITE_3D_ko.md) · [진행 상황](docs/SPRITE_REQUIREMENTS_AND_STATUS_ko.md) |
 
-시트 연동은 [sprite-gen](https://github.com/aldegad/sprite-gen)의 출력 규격을 따릅니다. [개발 브랜치의 패키지 출처 선언](https://github.com/arden-deq/pixelwright/blob/codex/design-first-sprites/pixelwright/upstream-integrations.json)에 원본 저장소·라이선스·확인한 버전/커밋, `data_format` 관계와 `runtime_required: false`를 기록합니다. 개발 기능의 구현이 생성 작화의 완성도나 자연스러운 움직임의 승인을 뜻하지는 않습니다. 시트·2D 동작 관련 구현은 개발 브랜치에서 진행하며, v0.7.0 배포 파일에는 `main`에 있는 기능만 들어 있습니다.
+시트 연동은 [sprite-gen](https://github.com/aldegad/sprite-gen)의 출력 규격을 따릅니다. [패키지 출처 선언](pixelwright/upstream-integrations.json)에 원본 저장소·라이선스·확인한 버전/커밋, `data_format` 관계와 `runtime_required: false`를 기록합니다. 개발 기능의 구현이 생성 작화의 완성도나 자연스러운 움직임의 승인을 뜻하지는 않습니다. 기존 v0.7.0 배포 파일은 그대로이며, 현재 소스에서 빌드한 패키지에는 개발 도구가 포함될 수 있습니다.
+
+## 생성·수정·재검증 재현하기
+
+소스 체크아웃이나 개발 키트에서 무작위 픽셀 규격, 다층 구도, 캐릭터 보행을 함께 검사할 수 있습니다. 아래 두 번째 명령은 저장된 PNG와 사건 기록을 다시 열어 원래 규격과 수정 결과를 대조합니다.
+
+```sh
+python tools/quality_study.py run --seed 20261201 --cases 32 --out-dir runs/quality-study-01
+python tools/quality_study.py verify --out-dir runs/quality-study-01
+```
+
+[실험 기록과 결과물](docs/QUALITY_STUDY_ko.md)에서 첫 시안, 실패 이유, 수정본, 결함을 주입한 대조군을 확인할 수 있습니다.
 
 ## 검증과 패키징
 

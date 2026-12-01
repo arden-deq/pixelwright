@@ -1,0 +1,11 @@
+{
+  "kind": "harbor",
+  "size": [
+    128,
+    84
+  ],
+  "native_rgba_sha256": "17a6c6793bdf983cd469bbd8892800269cb1ca6f3c66a03d4665f416483ef028",
+  "status": "accepted",
+  "observations": "왼쪽 크레인 줄이 비행선 중앙 별 문양과 떨어져 있다. 기낭의 리브, 아래쪽 객실 창, 오른쪽으로 내려가는 계류줄을 따라갈 수 있다. 교각의 사선 버팀대는 객실 아래 수면과 구분된다.",
+  "reviewer": "Codex visual inspection"
+}

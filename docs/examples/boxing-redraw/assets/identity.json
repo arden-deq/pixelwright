@@ -1,0 +1,2681 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "reference": "00-guard",
+  "frames": [
+    {
+      "index": 0,
+      "name": "00-guard",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1441,
+          "matched_pixels": 191,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1441,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1325,
+          "support_per_own_region": 0.1325,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 1.0,
+          "matched_bbox_xyxy_inclusive": [
+            72,
+            30,
+            116,
+            64
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 751,
+          "matched_pixels": 78,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 751,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1039,
+          "support_per_own_region": 0.1039,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.0,
+          "matched_bbox_xyxy_inclusive": [
+            67,
+            69,
+            100,
+            88
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 456,
+          "matched_pixels": 254,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 456,
+          "own_side_other_color_pixels": 106,
+          "fraction": 0.557,
+          "support_per_own_region": 0.557,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.0,
+          "matched_bbox_xyxy_inclusive": [
+            50,
+            112,
+            118,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1465,
+          "matched_pixels": 112,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1465,
+          "own_side_other_color_pixels": 50,
+          "fraction": 0.0765,
+          "support_per_own_region": 0.0765,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.0,
+          "matched_bbox_xyxy_inclusive": [
+            140,
+            32,
+            158,
+            52
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 710,
+          "matched_pixels": 270,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 710,
+          "own_side_other_color_pixels": 28,
+          "fraction": 0.3803,
+          "support_per_own_region": 0.3803,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.0,
+          "matched_bbox_xyxy_inclusive": [
+            157,
+            71,
+            189,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 454,
+          "matched_pixels": 375,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 454,
+          "own_side_other_color_pixels": 14,
+          "fraction": 0.826,
+          "support_per_own_region": 0.826,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.0,
+          "matched_bbox_xyxy_inclusive": [
+            137,
+            112,
+            211,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 1,
+      "name": "01-coil",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1582,
+          "matched_pixels": 203,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1582,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1283,
+          "support_per_own_region": 0.1283,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.968,
+          "matched_bbox_xyxy_inclusive": [
+            70,
+            40,
+            121,
+            73
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 773,
+          "matched_pixels": 92,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 773,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.119,
+          "support_per_own_region": 0.119,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.146,
+          "matched_bbox_xyxy_inclusive": [
+            63,
+            78,
+            105,
+            94
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 426,
+          "matched_pixels": 244,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 426,
+          "own_side_other_color_pixels": 89,
+          "fraction": 0.5728,
+          "support_per_own_region": 0.5728,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.028,
+          "matched_bbox_xyxy_inclusive": [
+            50,
+            114,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1667,
+          "matched_pixels": 122,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1667,
+          "own_side_other_color_pixels": 20,
+          "fraction": 0.0732,
+          "support_per_own_region": 0.0732,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 0.957,
+          "matched_bbox_xyxy_inclusive": [
+            131,
+            39,
+            150,
+            54
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 775,
+          "matched_pixels": 315,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 775,
+          "own_side_other_color_pixels": 35,
+          "fraction": 0.4065,
+          "support_per_own_region": 0.4065,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.069,
+          "matched_bbox_xyxy_inclusive": [
+            153,
+            72,
+            188,
+            90
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 477,
+          "matched_pixels": 399,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 477,
+          "own_side_other_color_pixels": 8,
+          "fraction": 0.8365,
+          "support_per_own_region": 0.8365,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.013,
+          "matched_bbox_xyxy_inclusive": [
+            137,
+            113,
+            212,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "name": "01b-unfold",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1602,
+          "matched_pixels": 144,
+          "crossover_patch_pixels": 59,
+          "own_side_region_pixels": 1463,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0899,
+          "support_per_own_region": 0.0984,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.743,
+          "matched_bbox_xyxy_inclusive": [
+            78,
+            38,
+            138,
+            70
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 767,
+          "matched_pixels": 104,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 767,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1356,
+          "support_per_own_region": 0.1356,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.306,
+          "matched_bbox_xyxy_inclusive": [
+            71,
+            69,
+            110,
+            90
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 442,
+          "matched_pixels": 250,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 442,
+          "own_side_other_color_pixels": 103,
+          "fraction": 0.5656,
+          "support_per_own_region": 0.5656,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.015,
+          "matched_bbox_xyxy_inclusive": [
+            50,
+            113,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 972,
+          "matched_pixels": 109,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 972,
+          "own_side_other_color_pixels": 71,
+          "fraction": 0.1121,
+          "support_per_own_region": 0.1121,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.467,
+          "matched_bbox_xyxy_inclusive": [
+            161,
+            32,
+            177,
+            50
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 717,
+          "matched_pixels": 299,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 717,
+          "own_side_other_color_pixels": 28,
+          "fraction": 0.417,
+          "support_per_own_region": 0.417,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.097,
+          "matched_bbox_xyxy_inclusive": [
+            154,
+            72,
+            184,
+            90
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 493,
+          "matched_pixels": 410,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 493,
+          "own_side_other_color_pixels": 16,
+          "fraction": 0.8316,
+          "support_per_own_region": 0.8316,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.007,
+          "matched_bbox_xyxy_inclusive": [
+            136,
+            113,
+            211,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 3,
+      "name": "02-drive",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1629,
+          "matched_pixels": 166,
+          "crossover_patch_pixels": 57,
+          "own_side_region_pixels": 1402,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1019,
+          "support_per_own_region": 0.1184,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.893,
+          "matched_bbox_xyxy_inclusive": [
+            79,
+            36,
+            148,
+            71
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 747,
+          "matched_pixels": 107,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 747,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1432,
+          "support_per_own_region": 0.1432,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.379,
+          "matched_bbox_xyxy_inclusive": [
+            72,
+            69,
+            113,
+            91
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 427,
+          "matched_pixels": 230,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 427,
+          "own_side_other_color_pixels": 110,
+          "fraction": 0.5386,
+          "support_per_own_region": 0.5386,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 0.967,
+          "matched_bbox_xyxy_inclusive": [
+            49,
+            113,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1214,
+          "matched_pixels": 105,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1214,
+          "own_side_other_color_pixels": 78,
+          "fraction": 0.0865,
+          "support_per_own_region": 0.0865,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.131,
+          "matched_bbox_xyxy_inclusive": [
+            155,
+            31,
+            172,
+            44
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 719,
+          "matched_pixels": 291,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 719,
+          "own_side_other_color_pixels": 31,
+          "fraction": 0.4047,
+          "support_per_own_region": 0.4047,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.064,
+          "matched_bbox_xyxy_inclusive": [
+            152,
+            72,
+            182,
+            90
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 507,
+          "matched_pixels": 419,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 507,
+          "own_side_other_color_pixels": 17,
+          "fraction": 0.8264,
+          "support_per_own_region": 0.8264,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.001,
+          "matched_bbox_xyxy_inclusive": [
+            136,
+            112,
+            210,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 4,
+      "name": "02b-turn",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1968,
+          "matched_pixels": 113,
+          "crossover_patch_pixels": 67,
+          "own_side_region_pixels": 1508,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0574,
+          "support_per_own_region": 0.0749,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.565,
+          "matched_bbox_xyxy_inclusive": [
+            77,
+            30,
+            159,
+            70
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 864,
+          "matched_pixels": 116,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 864,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1343,
+          "support_per_own_region": 0.1343,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.293,
+          "matched_bbox_xyxy_inclusive": [
+            69,
+            71,
+            106,
+            90
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 466,
+          "matched_pixels": 266,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 466,
+          "own_side_other_color_pixels": 119,
+          "fraction": 0.5708,
+          "support_per_own_region": 0.5708,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.025,
+          "matched_bbox_xyxy_inclusive": [
+            46,
+            113,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 2173,
+          "matched_pixels": 125,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1107,
+          "own_side_other_color_pixels": 88,
+          "fraction": 0.0575,
+          "support_per_own_region": 0.1129,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.477,
+          "matched_bbox_xyxy_inclusive": [
+            162,
+            31,
+            179,
+            51
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 776,
+          "matched_pixels": 308,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 776,
+          "own_side_other_color_pixels": 33,
+          "fraction": 0.3969,
+          "support_per_own_region": 0.3969,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.044,
+          "matched_bbox_xyxy_inclusive": [
+            152,
+            71,
+            184,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 527,
+          "matched_pixels": 436,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 527,
+          "own_side_other_color_pixels": 18,
+          "fraction": 0.8273,
+          "support_per_own_region": 0.8273,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.002,
+          "matched_bbox_xyxy_inclusive": [
+            135,
+            112,
+            211,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 5,
+      "name": "03-straight",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1948,
+          "matched_pixels": 111,
+          "crossover_patch_pixels": 69,
+          "own_side_region_pixels": 1482,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.057,
+          "support_per_own_region": 0.0749,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.565,
+          "matched_bbox_xyxy_inclusive": [
+            77,
+            31,
+            164,
+            65
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 870,
+          "matched_pixels": 109,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 870,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1253,
+          "support_per_own_region": 0.1253,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.206,
+          "matched_bbox_xyxy_inclusive": [
+            69,
+            68,
+            116,
+            91
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 419,
+          "matched_pixels": 218,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 419,
+          "own_side_other_color_pixels": 110,
+          "fraction": 0.5203,
+          "support_per_own_region": 0.5203,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 0.934,
+          "matched_bbox_xyxy_inclusive": [
+            44,
+            113,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 2228,
+          "matched_pixels": 108,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1126,
+          "own_side_other_color_pixels": 88,
+          "fraction": 0.0485,
+          "support_per_own_region": 0.0959,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.255,
+          "matched_bbox_xyxy_inclusive": [
+            163,
+            29,
+            181,
+            49
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 763,
+          "matched_pixels": 287,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 763,
+          "own_side_other_color_pixels": 42,
+          "fraction": 0.3761,
+          "support_per_own_region": 0.3761,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.989,
+          "matched_bbox_xyxy_inclusive": [
+            154,
+            70,
+            184,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 494,
+          "matched_pixels": 399,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 494,
+          "own_side_other_color_pixels": 14,
+          "fraction": 0.8077,
+          "support_per_own_region": 0.8077,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.978,
+          "matched_bbox_xyxy_inclusive": [
+            133,
+            112,
+            211,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 6,
+      "name": "03b-fold",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 2631,
+          "matched_pixels": 116,
+          "crossover_patch_pixels": 68,
+          "own_side_region_pixels": 1483,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0441,
+          "support_per_own_region": 0.0782,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.59,
+          "matched_bbox_xyxy_inclusive": [
+            87,
+            29,
+            150,
+            61
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 782,
+          "matched_pixels": 91,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 782,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1164,
+          "support_per_own_region": 0.1164,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.12,
+          "matched_bbox_xyxy_inclusive": [
+            68,
+            70,
+            103,
+            90
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 495,
+          "matched_pixels": 284,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 495,
+          "own_side_other_color_pixels": 119,
+          "fraction": 0.5737,
+          "support_per_own_region": 0.5737,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.03,
+          "matched_bbox_xyxy_inclusive": [
+            49,
+            112,
+            118,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 2170,
+          "matched_pixels": 116,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1483,
+          "own_side_other_color_pixels": 77,
+          "fraction": 0.0535,
+          "support_per_own_region": 0.0782,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.023,
+          "matched_bbox_xyxy_inclusive": [
+            131,
+            54,
+            160,
+            69
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 950,
+          "matched_pixels": 271,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 950,
+          "own_side_other_color_pixels": 41,
+          "fraction": 0.2853,
+          "support_per_own_region": 0.2853,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.75,
+          "matched_bbox_xyxy_inclusive": [
+            152,
+            78,
+            187,
+            93
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 472,
+          "matched_pixels": 399,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 472,
+          "own_side_other_color_pixels": 12,
+          "fraction": 0.8453,
+          "support_per_own_region": 0.8453,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.023,
+          "matched_bbox_xyxy_inclusive": [
+            135,
+            114,
+            212,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 7,
+      "name": "04-slip",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1773,
+          "matched_pixels": 178,
+          "crossover_patch_pixels": 58,
+          "own_side_region_pixels": 1620,
+          "own_side_other_color_pixels": 18,
+          "fraction": 0.1004,
+          "support_per_own_region": 0.1099,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.829,
+          "matched_bbox_xyxy_inclusive": [
+            74,
+            31,
+            140,
+            69
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 819,
+          "matched_pixels": 105,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 819,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1282,
+          "support_per_own_region": 0.1282,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.234,
+          "matched_bbox_xyxy_inclusive": [
+            68,
+            69,
+            109,
+            90
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 486,
+          "matched_pixels": 260,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 486,
+          "own_side_other_color_pixels": 122,
+          "fraction": 0.535,
+          "support_per_own_region": 0.535,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 0.96,
+          "matched_bbox_xyxy_inclusive": [
+            49,
+            112,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1451,
+          "matched_pixels": 53,
+          "crossover_patch_pixels": 16,
+          "own_side_region_pixels": 1356,
+          "own_side_other_color_pixels": 79,
+          "fraction": 0.0365,
+          "support_per_own_region": 0.0391,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 0.511,
+          "matched_bbox_xyxy_inclusive": [
+            123,
+            55,
+            160,
+            74
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 958,
+          "matched_pixels": 350,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 958,
+          "own_side_other_color_pixels": 32,
+          "fraction": 0.3653,
+          "support_per_own_region": 0.3653,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.961,
+          "matched_bbox_xyxy_inclusive": [
+            148,
+            72,
+            185,
+            93
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 476,
+          "matched_pixels": 401,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 476,
+          "own_side_other_color_pixels": 11,
+          "fraction": 0.8424,
+          "support_per_own_region": 0.8424,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.02,
+          "matched_bbox_xyxy_inclusive": [
+            135,
+            114,
+            211,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 8,
+      "name": "04b-step-in",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1609,
+          "matched_pixels": 98,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1609,
+          "own_side_other_color_pixels": 40,
+          "fraction": 0.0609,
+          "support_per_own_region": 0.0609,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.46,
+          "matched_bbox_xyxy_inclusive": [
+            78,
+            32,
+            127,
+            63
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 1036,
+          "matched_pixels": 141,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1036,
+          "own_side_other_color_pixels": 46,
+          "fraction": 0.1361,
+          "support_per_own_region": 0.1361,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.31,
+          "matched_bbox_xyxy_inclusive": [
+            68,
+            66,
+            126,
+            89
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 488,
+          "matched_pixels": 280,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 488,
+          "own_side_other_color_pixels": 120,
+          "fraction": 0.5738,
+          "support_per_own_region": 0.5738,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.03,
+          "matched_bbox_xyxy_inclusive": [
+            50,
+            112,
+            118,
+            126
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1601,
+          "matched_pixels": 117,
+          "crossover_patch_pixels": 40,
+          "own_side_region_pixels": 1191,
+          "own_side_other_color_pixels": 13,
+          "fraction": 0.0731,
+          "support_per_own_region": 0.0982,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.285,
+          "matched_bbox_xyxy_inclusive": [
+            99,
+            58,
+            149,
+            70
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 870,
+          "matched_pixels": 328,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 870,
+          "own_side_other_color_pixels": 51,
+          "fraction": 0.377,
+          "support_per_own_region": 0.377,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.991,
+          "matched_bbox_xyxy_inclusive": [
+            146,
+            79,
+            181,
+            97
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 467,
+          "matched_pixels": 380,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 467,
+          "own_side_other_color_pixels": 14,
+          "fraction": 0.8137,
+          "support_per_own_region": 0.8137,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.985,
+          "matched_bbox_xyxy_inclusive": [
+            134,
+            115,
+            212,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 9,
+      "name": "05-counter",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 2536,
+          "matched_pixels": 123,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1560,
+          "own_side_other_color_pixels": 43,
+          "fraction": 0.0485,
+          "support_per_own_region": 0.0788,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.595,
+          "matched_bbox_xyxy_inclusive": [
+            82,
+            39,
+            126,
+            65
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 927,
+          "matched_pixels": 99,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 927,
+          "own_side_other_color_pixels": 37,
+          "fraction": 0.1068,
+          "support_per_own_region": 0.1068,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.028,
+          "matched_bbox_xyxy_inclusive": [
+            77,
+            68,
+            122,
+            88
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 493,
+          "matched_pixels": 288,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 493,
+          "own_side_other_color_pixels": 116,
+          "fraction": 0.5842,
+          "support_per_own_region": 0.5842,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.049,
+          "matched_bbox_xyxy_inclusive": [
+            54,
+            112,
+            118,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 2153,
+          "matched_pixels": 84,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1335,
+          "own_side_other_color_pixels": 21,
+          "fraction": 0.039,
+          "support_per_own_region": 0.0629,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 0.823,
+          "matched_bbox_xyxy_inclusive": [
+            138,
+            56,
+            156,
+            66
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 814,
+          "matched_pixels": 262,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 814,
+          "own_side_other_color_pixels": 47,
+          "fraction": 0.3219,
+          "support_per_own_region": 0.3219,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.846,
+          "matched_bbox_xyxy_inclusive": [
+            152,
+            80,
+            184,
+            97
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 432,
+          "matched_pixels": 352,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 432,
+          "own_side_other_color_pixels": 10,
+          "fraction": 0.8148,
+          "support_per_own_region": 0.8148,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.986,
+          "matched_bbox_xyxy_inclusive": [
+            137,
+            116,
+            214,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 10,
+      "name": "06-roll",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 2795,
+          "matched_pixels": 120,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1680,
+          "own_side_other_color_pixels": 53,
+          "fraction": 0.0429,
+          "support_per_own_region": 0.0714,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.539,
+          "matched_bbox_xyxy_inclusive": [
+            81,
+            38,
+            127,
+            75
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 936,
+          "matched_pixels": 100,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 936,
+          "own_side_other_color_pixels": 40,
+          "fraction": 0.1068,
+          "support_per_own_region": 0.1068,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.029,
+          "matched_bbox_xyxy_inclusive": [
+            72,
+            75,
+            112,
+            91
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 437,
+          "matched_pixels": 254,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 437,
+          "own_side_other_color_pixels": 109,
+          "fraction": 0.5812,
+          "support_per_own_region": 0.5812,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.043,
+          "matched_bbox_xyxy_inclusive": [
+            51,
+            114,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 2554,
+          "matched_pixels": 124,
+          "crossover_patch_pixels": 46,
+          "own_side_region_pixels": 1391,
+          "own_side_other_color_pixels": 10,
+          "fraction": 0.0486,
+          "support_per_own_region": 0.0891,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.166,
+          "matched_bbox_xyxy_inclusive": [
+            103,
+            47,
+            170,
+            74
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 800,
+          "matched_pixels": 279,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 800,
+          "own_side_other_color_pixels": 33,
+          "fraction": 0.3488,
+          "support_per_own_region": 0.3488,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.917,
+          "matched_bbox_xyxy_inclusive": [
+            144,
+            73,
+            177,
+            92
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 466,
+          "matched_pixels": 393,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 466,
+          "own_side_other_color_pixels": 14,
+          "fraction": 0.8433,
+          "support_per_own_region": 0.8433,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.021,
+          "matched_bbox_xyxy_inclusive": [
+            131,
+            114,
+            207,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 11,
+      "name": "06b-rise",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1378,
+          "matched_pixels": 90,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1378,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0653,
+          "support_per_own_region": 0.0653,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.493,
+          "matched_bbox_xyxy_inclusive": [
+            76,
+            46,
+            120,
+            75
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 845,
+          "matched_pixels": 76,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 845,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0899,
+          "support_per_own_region": 0.0899,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 0.866,
+          "matched_bbox_xyxy_inclusive": [
+            70,
+            77,
+            102,
+            93
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 446,
+          "matched_pixels": 266,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 446,
+          "own_side_other_color_pixels": 101,
+          "fraction": 0.5964,
+          "support_per_own_region": 0.5964,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.071,
+          "matched_bbox_xyxy_inclusive": [
+            49,
+            114,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1368,
+          "matched_pixels": 125,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1368,
+          "own_side_other_color_pixels": 6,
+          "fraction": 0.0914,
+          "support_per_own_region": 0.0914,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.195,
+          "matched_bbox_xyxy_inclusive": [
+            129,
+            47,
+            172,
+            70
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 919,
+          "matched_pixels": 321,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 919,
+          "own_side_other_color_pixels": 48,
+          "fraction": 0.3493,
+          "support_per_own_region": 0.3493,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.919,
+          "matched_bbox_xyxy_inclusive": [
+            129,
+            70,
+            183,
+            91
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 507,
+          "matched_pixels": 408,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 507,
+          "own_side_other_color_pixels": 19,
+          "fraction": 0.8047,
+          "support_per_own_region": 0.8047,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.974,
+          "matched_bbox_xyxy_inclusive": [
+            131,
+            113,
+            213,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 12,
+      "name": "07-gather",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1321,
+          "matched_pixels": 209,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1321,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1582,
+          "support_per_own_region": 0.1582,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 1.194,
+          "matched_bbox_xyxy_inclusive": [
+            77,
+            43,
+            120,
+            75
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 745,
+          "matched_pixels": 84,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 745,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1128,
+          "support_per_own_region": 0.1128,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.086,
+          "matched_bbox_xyxy_inclusive": [
+            71,
+            77,
+            113,
+            95
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 418,
+          "matched_pixels": 240,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 418,
+          "own_side_other_color_pixels": 102,
+          "fraction": 0.5742,
+          "support_per_own_region": 0.5742,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.031,
+          "matched_bbox_xyxy_inclusive": [
+            50,
+            115,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1339,
+          "matched_pixels": 109,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1339,
+          "own_side_other_color_pixels": 20,
+          "fraction": 0.0814,
+          "support_per_own_region": 0.0814,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.065,
+          "matched_bbox_xyxy_inclusive": [
+            160,
+            42,
+            181,
+            53
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 814,
+          "matched_pixels": 317,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 814,
+          "own_side_other_color_pixels": 25,
+          "fraction": 0.3894,
+          "support_per_own_region": 0.3894,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.024,
+          "matched_bbox_xyxy_inclusive": [
+            151,
+            69,
+            186,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 466,
+          "matched_pixels": 378,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 466,
+          "own_side_other_color_pixels": 16,
+          "fraction": 0.8112,
+          "support_per_own_region": 0.8112,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.982,
+          "matched_bbox_xyxy_inclusive": [
+            136,
+            112,
+            209,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 13,
+      "name": "07b-lift",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1862,
+          "matched_pixels": 196,
+          "crossover_patch_pixels": 64,
+          "own_side_region_pixels": 1513,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1053,
+          "support_per_own_region": 0.1295,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.977,
+          "matched_bbox_xyxy_inclusive": [
+            82,
+            38,
+            150,
+            68
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 771,
+          "matched_pixels": 94,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 771,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1219,
+          "support_per_own_region": 0.1219,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.174,
+          "matched_bbox_xyxy_inclusive": [
+            76,
+            72,
+            114,
+            92
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 478,
+          "matched_pixels": 276,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 478,
+          "own_side_other_color_pixels": 126,
+          "fraction": 0.5774,
+          "support_per_own_region": 0.5774,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.037,
+          "matched_bbox_xyxy_inclusive": [
+            52,
+            113,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1199,
+          "matched_pixels": 135,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1199,
+          "own_side_other_color_pixels": 84,
+          "fraction": 0.1126,
+          "support_per_own_region": 0.1126,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.473,
+          "matched_bbox_xyxy_inclusive": [
+            156,
+            32,
+            176,
+            46
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 708,
+          "matched_pixels": 274,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 708,
+          "own_side_other_color_pixels": 29,
+          "fraction": 0.387,
+          "support_per_own_region": 0.387,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.018,
+          "matched_bbox_xyxy_inclusive": [
+            146,
+            70,
+            179,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 505,
+          "matched_pixels": 414,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 505,
+          "own_side_other_color_pixels": 14,
+          "fraction": 0.8198,
+          "support_per_own_region": 0.8198,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.993,
+          "matched_bbox_xyxy_inclusive": [
+            136,
+            112,
+            207,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 14,
+      "name": "08-hook",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 2385,
+          "matched_pixels": 206,
+          "crossover_patch_pixels": 46,
+          "own_side_region_pixels": 1528,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0864,
+          "support_per_own_region": 0.1348,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 1.017,
+          "matched_bbox_xyxy_inclusive": [
+            83,
+            30,
+            161,
+            68
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 775,
+          "matched_pixels": 94,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 775,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1213,
+          "support_per_own_region": 0.1213,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.168,
+          "matched_bbox_xyxy_inclusive": [
+            77,
+            70,
+            111,
+            90
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 467,
+          "matched_pixels": 274,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 467,
+          "own_side_other_color_pixels": 120,
+          "fraction": 0.5867,
+          "support_per_own_region": 0.5867,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.053,
+          "matched_bbox_xyxy_inclusive": [
+            53,
+            113,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 2542,
+          "matched_pixels": 119,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1201,
+          "own_side_other_color_pixels": 113,
+          "fraction": 0.0468,
+          "support_per_own_region": 0.0991,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.296,
+          "matched_bbox_xyxy_inclusive": [
+            163,
+            26,
+            174,
+            43
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 666,
+          "matched_pixels": 231,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 666,
+          "own_side_other_color_pixels": 34,
+          "fraction": 0.3468,
+          "support_per_own_region": 0.3468,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.912,
+          "matched_bbox_xyxy_inclusive": [
+            144,
+            72,
+            176,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 509,
+          "matched_pixels": 424,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 509,
+          "own_side_other_color_pixels": 11,
+          "fraction": 0.833,
+          "support_per_own_region": 0.833,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.008,
+          "matched_bbox_xyxy_inclusive": [
+            138,
+            112,
+            206,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 15,
+      "name": "08b-follow",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1963,
+          "matched_pixels": 196,
+          "crossover_patch_pixels": 79,
+          "own_side_region_pixels": 1542,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0998,
+          "support_per_own_region": 0.1271,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.959,
+          "matched_bbox_xyxy_inclusive": [
+            82,
+            32,
+            157,
+            69
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 789,
+          "matched_pixels": 107,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 789,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1356,
+          "support_per_own_region": 0.1356,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.306,
+          "matched_bbox_xyxy_inclusive": [
+            77,
+            67,
+            111,
+            90
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 502,
+          "matched_pixels": 290,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 502,
+          "own_side_other_color_pixels": 122,
+          "fraction": 0.5777,
+          "support_per_own_region": 0.5777,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.037,
+          "matched_bbox_xyxy_inclusive": [
+            53,
+            112,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 899,
+          "matched_pixels": 62,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 899,
+          "own_side_other_color_pixels": 91,
+          "fraction": 0.069,
+          "support_per_own_region": 0.069,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 0.902,
+          "matched_bbox_xyxy_inclusive": [
+            165,
+            27,
+            174,
+            49
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 694,
+          "matched_pixels": 253,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 694,
+          "own_side_other_color_pixels": 40,
+          "fraction": 0.3646,
+          "support_per_own_region": 0.3646,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 0.959,
+          "matched_bbox_xyxy_inclusive": [
+            147,
+            71,
+            177,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 535,
+          "matched_pixels": 448,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 535,
+          "own_side_other_color_pixels": 18,
+          "fraction": 0.8374,
+          "support_per_own_region": 0.8374,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 1.014,
+          "matched_bbox_xyxy_inclusive": [
+            138,
+            112,
+            206,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 16,
+      "name": "08c-return",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1775,
+          "matched_pixels": 175,
+          "crossover_patch_pixels": 36,
+          "own_side_region_pixels": 1689,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0986,
+          "support_per_own_region": 0.1036,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.782,
+          "matched_bbox_xyxy_inclusive": [
+            81,
+            36,
+            132,
+            71
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 841,
+          "matched_pixels": 98,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 841,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1165,
+          "support_per_own_region": 0.1165,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.122,
+          "matched_bbox_xyxy_inclusive": [
+            74,
+            70,
+            115,
+            91
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 490,
+          "matched_pixels": 282,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 490,
+          "own_side_other_color_pixels": 123,
+          "fraction": 0.5755,
+          "support_per_own_region": 0.5755,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.033,
+          "matched_bbox_xyxy_inclusive": [
+            52,
+            113,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 641,
+          "matched_pixels": 86,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 641,
+          "own_side_other_color_pixels": 41,
+          "fraction": 0.1342,
+          "support_per_own_region": 0.1342,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.755,
+          "matched_bbox_xyxy_inclusive": [
+            162,
+            29,
+            174,
+            45
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 683,
+          "matched_pixels": 271,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 683,
+          "own_side_other_color_pixels": 40,
+          "fraction": 0.3968,
+          "support_per_own_region": 0.3968,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.043,
+          "matched_bbox_xyxy_inclusive": [
+            144,
+            72,
+            176,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 561,
+          "matched_pixels": 448,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 561,
+          "own_side_other_color_pixels": 19,
+          "fraction": 0.7986,
+          "support_per_own_region": 0.7986,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.967,
+          "matched_bbox_xyxy_inclusive": [
+            138,
+            112,
+            206,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 17,
+      "name": "09-recoil",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1621,
+          "matched_pixels": 149,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1621,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0919,
+          "support_per_own_region": 0.0919,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.693,
+          "matched_bbox_xyxy_inclusive": [
+            77,
+            33,
+            121,
+            66
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 739,
+          "matched_pixels": 83,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 739,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1123,
+          "support_per_own_region": 0.1123,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.081,
+          "matched_bbox_xyxy_inclusive": [
+            73,
+            69,
+            111,
+            91
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 471,
+          "matched_pixels": 264,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 471,
+          "own_side_other_color_pixels": 111,
+          "fraction": 0.5605,
+          "support_per_own_region": 0.5605,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.006,
+          "matched_bbox_xyxy_inclusive": [
+            51,
+            112,
+            117,
+            126
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 711,
+          "matched_pixels": 98,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 711,
+          "own_side_other_color_pixels": 8,
+          "fraction": 0.1378,
+          "support_per_own_region": 0.1378,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.803,
+          "matched_bbox_xyxy_inclusive": [
+            161,
+            27,
+            175,
+            41
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 657,
+          "matched_pixels": 268,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 657,
+          "own_side_other_color_pixels": 34,
+          "fraction": 0.4079,
+          "support_per_own_region": 0.4079,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.073,
+          "matched_bbox_xyxy_inclusive": [
+            144,
+            71,
+            174,
+            89
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 523,
+          "matched_pixels": 431,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 523,
+          "own_side_other_color_pixels": 13,
+          "fraction": 0.8241,
+          "support_per_own_region": 0.8241,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.998,
+          "matched_bbox_xyxy_inclusive": [
+            139,
+            112,
+            203,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 18,
+      "name": "09b-collect",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1455,
+          "matched_pixels": 117,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1455,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0804,
+          "support_per_own_region": 0.0804,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.607,
+          "matched_bbox_xyxy_inclusive": [
+            75,
+            36,
+            119,
+            66
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 755,
+          "matched_pixels": 74,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 755,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.098,
+          "support_per_own_region": 0.098,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 0.944,
+          "matched_bbox_xyxy_inclusive": [
+            72,
+            71,
+            102,
+            90
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 474,
+          "matched_pixels": 286,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 474,
+          "own_side_other_color_pixels": 89,
+          "fraction": 0.6034,
+          "support_per_own_region": 0.6034,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.083,
+          "matched_bbox_xyxy_inclusive": [
+            51,
+            112,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1010,
+          "matched_pixels": 106,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1010,
+          "own_side_other_color_pixels": 7,
+          "fraction": 0.105,
+          "support_per_own_region": 0.105,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 1.373,
+          "matched_bbox_xyxy_inclusive": [
+            151,
+            37,
+            170,
+            51
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 694,
+          "matched_pixels": 291,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 694,
+          "own_side_other_color_pixels": 36,
+          "fraction": 0.4193,
+          "support_per_own_region": 0.4193,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.103,
+          "matched_bbox_xyxy_inclusive": [
+            150,
+            72,
+            179,
+            90
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 517,
+          "matched_pixels": 426,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 517,
+          "own_side_other_color_pixels": 21,
+          "fraction": 0.824,
+          "support_per_own_region": 0.824,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.998,
+          "matched_bbox_xyxy_inclusive": [
+            138,
+            112,
+            203,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 19,
+      "name": "10-release",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1461,
+          "matched_pixels": 145,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1461,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0992,
+          "support_per_own_region": 0.0992,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.749,
+          "matched_bbox_xyxy_inclusive": [
+            73,
+            39,
+            116,
+            67
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 749,
+          "matched_pixels": 82,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 749,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1095,
+          "support_per_own_region": 0.1095,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 1.054,
+          "matched_bbox_xyxy_inclusive": [
+            68,
+            72,
+            106,
+            91
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 456,
+          "matched_pixels": 251,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 456,
+          "own_side_other_color_pixels": 98,
+          "fraction": 0.5504,
+          "support_per_own_region": 0.5504,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 0.988,
+          "matched_bbox_xyxy_inclusive": [
+            50,
+            113,
+            117,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1545,
+          "matched_pixels": 101,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1545,
+          "own_side_other_color_pixels": 16,
+          "fraction": 0.0654,
+          "support_per_own_region": 0.0654,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 0.855,
+          "matched_bbox_xyxy_inclusive": [
+            136,
+            42,
+            154,
+            55
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 740,
+          "matched_pixels": 304,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 740,
+          "own_side_other_color_pixels": 33,
+          "fraction": 0.4108,
+          "support_per_own_region": 0.4108,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.08,
+          "matched_bbox_xyxy_inclusive": [
+            155,
+            74,
+            186,
+            92
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 478,
+          "matched_pixels": 386,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 478,
+          "own_side_other_color_pixels": 12,
+          "fraction": 0.8075,
+          "support_per_own_region": 0.8075,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.978,
+          "matched_bbox_xyxy_inclusive": [
+            137,
+            113,
+            210,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    },
+    {
+      "index": 20,
+      "name": "11-reset",
+      "status": "pass",
+      "features": {
+        "left_gloves": {
+          "expected_color": "red",
+          "other_costume_color": "green",
+          "region_pixels": 1551,
+          "matched_pixels": 173,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1551,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.1115,
+          "support_per_own_region": 0.1115,
+          "minimum_support_per_own_region": 0.022,
+          "guard_fraction_ratio": 0.842,
+          "matched_bbox_xyxy_inclusive": [
+            67,
+            37,
+            120,
+            70
+          ],
+          "status": "pass"
+        },
+        "left_trunks": {
+          "expected_color": "gold",
+          "other_costume_color": "teal",
+          "region_pixels": 748,
+          "matched_pixels": 73,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 748,
+          "own_side_other_color_pixels": 0,
+          "fraction": 0.0976,
+          "support_per_own_region": 0.0976,
+          "minimum_support_per_own_region": 0.024,
+          "guard_fraction_ratio": 0.94,
+          "matched_bbox_xyxy_inclusive": [
+            61,
+            68,
+            90,
+            87
+          ],
+          "status": "pass"
+        },
+        "left_boots": {
+          "expected_color": "ivory",
+          "other_costume_color": "dark",
+          "region_pixels": 467,
+          "matched_pixels": 265,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 467,
+          "own_side_other_color_pixels": 100,
+          "fraction": 0.5675,
+          "support_per_own_region": 0.5675,
+          "minimum_support_per_own_region": 0.14,
+          "guard_fraction_ratio": 1.019,
+          "matched_bbox_xyxy_inclusive": [
+            49,
+            113,
+            118,
+            127
+          ],
+          "status": "pass"
+        },
+        "right_gloves": {
+          "expected_color": "green",
+          "other_costume_color": "red",
+          "region_pixels": 1494,
+          "matched_pixels": 101,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 1494,
+          "own_side_other_color_pixels": 30,
+          "fraction": 0.0676,
+          "support_per_own_region": 0.0676,
+          "minimum_support_per_own_region": 0.025,
+          "guard_fraction_ratio": 0.884,
+          "matched_bbox_xyxy_inclusive": [
+            144,
+            37,
+            159,
+            56
+          ],
+          "status": "pass"
+        },
+        "right_trunks": {
+          "expected_color": "teal",
+          "other_costume_color": "gold",
+          "region_pixels": 747,
+          "matched_pixels": 294,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 747,
+          "own_side_other_color_pixels": 28,
+          "fraction": 0.3936,
+          "support_per_own_region": 0.3936,
+          "minimum_support_per_own_region": 0.045,
+          "guard_fraction_ratio": 1.035,
+          "matched_bbox_xyxy_inclusive": [
+            161,
+            73,
+            192,
+            90
+          ],
+          "status": "pass"
+        },
+        "right_boots": {
+          "expected_color": "dark",
+          "other_costume_color": "ivory",
+          "region_pixels": 472,
+          "matched_pixels": 387,
+          "crossover_patch_pixels": 0,
+          "own_side_region_pixels": 472,
+          "own_side_other_color_pixels": 14,
+          "fraction": 0.8199,
+          "support_per_own_region": 0.8199,
+          "minimum_support_per_own_region": 0.18,
+          "guard_fraction_ratio": 0.993,
+          "matched_bbox_xyxy_inclusive": [
+            139,
+            113,
+            214,
+            129
+          ],
+          "status": "pass"
+        }
+      }
+    }
+  ],
+  "findings": [],
+  "scope": "Visible costume-color evidence in left/right stage bands, with connected glove color across the centerline.",
+  "limitations": [
+    "A crossing hand or covered outfit part may require visual review.",
+    "Nearby skin, shadow and trim can share garment colors. Counts do not segment individual garments.",
+    "At contact the silhouettes can join, making glove ownership ambiguous. Faces, anatomy and motion require visual review."
+  ]
+}

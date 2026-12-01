@@ -1,0 +1,4129 @@
+{
+  "title": "Last Bell",
+  "schema_version": 1,
+  "frame_size": [
+    256,
+    144
+  ],
+  "columns": 6,
+  "rows": 6,
+  "poster_frame": 23,
+  "scale": 3,
+  "loop": true,
+  "atlas_origin": "top-left; row-major; zero-based; all layers share the same stage origin",
+  "palette": [
+    "#101122",
+    "#174249",
+    "#191b32",
+    "#203b47",
+    "#211e2e",
+    "#21665f",
+    "#23243d",
+    "#272b3c",
+    "#28364c",
+    "#2b4255",
+    "#30324a",
+    "#339385",
+    "#343447",
+    "#345165",
+    "#345861",
+    "#372a41",
+    "#374a60",
+    "#3b5d67",
+    "#3c4256",
+    "#3e415b",
+    "#432937",
+    "#475f74",
+    "#4c8080",
+    "#513d46",
+    "#523642",
+    "#533346",
+    "#536d81",
+    "#55b69b",
+    "#565971",
+    "#577086",
+    "#586877",
+    "#618789",
+    "#634044",
+    "#683942",
+    "#688297",
+    "#704048",
+    "#72504b",
+    "#747889",
+    "#783044",
+    "#815061",
+    "#8399a6",
+    "#83a99b",
+    "#889a98",
+    "#90909b",
+    "#914d46",
+    "#91dab1",
+    "#955739",
+    "#965846",
+    "#96694e",
+    "#9d5550",
+    "#a1d9d6",
+    "#ad7476",
+    "#aeedc3",
+    "#b23f46",
+    "#b76b51",
+    "#be7560",
+    "#bf866d",
+    "#c39363",
+    "#c4c9ad",
+    "#c58347",
+    "#c7bdad",
+    "#d39461",
+    "#d95949",
+    "#d99062",
+    "#df9872",
+    "#e2b37a",
+    "#e99a52",
+    "#ef7955",
+    "#efb762",
+    "#f2b378",
+    "#f2bd90",
+    "#ffab72",
+    "#ffca69",
+    "#ffdb79",
+    "#ffdbac",
+    "#ffe0a4",
+    "#ffe6b9",
+    "#fff1c7"
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "duration_ms": 120,
+      "action": "circle",
+      "left": {
+        "hip": [
+          90,
+          90
+        ],
+        "chest": [
+          92,
+          65
+        ],
+        "head": [
+          96,
+          44
+        ],
+        "near_elbow": [
+          81,
+          76
+        ],
+        "near_glove": [
+          100,
+          56
+        ],
+        "far_elbow": [
+          103,
+          72
+        ],
+        "far_glove": [
+          111,
+          52
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          81,
+          107
+        ],
+        "near_foot": [
+          104,
+          130
+        ],
+        "near_knee": [
+          101,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          165,
+          92
+        ],
+        "chest": [
+          162,
+          68
+        ],
+        "head": [
+          158,
+          47
+        ],
+        "near_elbow": [
+          173,
+          77
+        ],
+        "near_glove": [
+          154,
+          58
+        ],
+        "far_elbow": [
+          151,
+          75
+        ],
+        "far_glove": [
+          146,
+          55
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          173,
+          108
+        ],
+        "near_foot": [
+          151,
+          130
+        ],
+        "near_knee": [
+          153,
+          109
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "duration_ms": 80,
+      "action": "circle",
+      "left": {
+        "hip": [
+          90,
+          91
+        ],
+        "chest": [
+          92,
+          67
+        ],
+        "head": [
+          96,
+          45
+        ],
+        "near_elbow": [
+          82,
+          77
+        ],
+        "near_glove": [
+          100,
+          57
+        ],
+        "far_elbow": [
+          104,
+          73
+        ],
+        "far_glove": [
+          110,
+          53
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          82,
+          107
+        ],
+        "near_foot": [
+          104,
+          130
+        ],
+        "near_knee": [
+          102,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          164,
+          91
+        ],
+        "chest": [
+          162,
+          67
+        ],
+        "head": [
+          158,
+          45
+        ],
+        "near_elbow": [
+          172,
+          77
+        ],
+        "near_glove": [
+          154,
+          57
+        ],
+        "far_elbow": [
+          150,
+          73
+        ],
+        "far_glove": [
+          144,
+          53
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          172,
+          107
+        ],
+        "near_foot": [
+          151,
+          130
+        ],
+        "near_knee": [
+          153,
+          109
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "duration_ms": 90,
+      "action": "circle",
+      "left": {
+        "hip": [
+          90,
+          92
+        ],
+        "chest": [
+          93,
+          68
+        ],
+        "head": [
+          97,
+          47
+        ],
+        "near_elbow": [
+          82,
+          77
+        ],
+        "near_glove": [
+          101,
+          58
+        ],
+        "far_elbow": [
+          104,
+          75
+        ],
+        "far_glove": [
+          109,
+          55
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          82,
+          108
+        ],
+        "near_foot": [
+          104,
+          130
+        ],
+        "near_knee": [
+          102,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          164,
+          90
+        ],
+        "chest": [
+          162,
+          65
+        ],
+        "head": [
+          158,
+          44
+        ],
+        "near_elbow": [
+          173,
+          76
+        ],
+        "near_glove": [
+          154,
+          56
+        ],
+        "far_elbow": [
+          151,
+          72
+        ],
+        "far_glove": [
+          143,
+          52
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          173,
+          107
+        ],
+        "near_foot": [
+          151,
+          130
+        ],
+        "near_knee": [
+          154,
+          108
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "duration_ms": 80,
+      "action": "circle",
+      "left": {
+        "hip": [
+          91,
+          93
+        ],
+        "chest": [
+          92,
+          69
+        ],
+        "head": [
+          94,
+          47
+        ],
+        "near_elbow": [
+          82,
+          79
+        ],
+        "near_glove": [
+          100,
+          60
+        ],
+        "far_elbow": [
+          104,
+          75
+        ],
+        "far_glove": [
+          110,
+          54
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          83,
+          108
+        ],
+        "near_foot": [
+          106,
+          128
+        ],
+        "near_knee": [
+          106,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          163,
+          91
+        ],
+        "chest": [
+          160,
+          65
+        ],
+        "head": [
+          157,
+          45
+        ],
+        "near_elbow": [
+          171,
+          77
+        ],
+        "near_glove": [
+          153,
+          57
+        ],
+        "far_elbow": [
+          149,
+          71
+        ],
+        "far_glove": [
+          140,
+          53
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          172,
+          107
+        ],
+        "near_foot": [
+          149,
+          128
+        ],
+        "near_knee": [
+          149,
+          108
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "duration_ms": 100,
+      "action": "red_lead",
+      "left": {
+        "hip": [
+          91,
+          94
+        ],
+        "chest": [
+          90,
+          69
+        ],
+        "head": [
+          91,
+          48
+        ],
+        "near_elbow": [
+          81,
+          80
+        ],
+        "near_glove": [
+          97,
+          62
+        ],
+        "far_elbow": [
+          103,
+          75
+        ],
+        "far_glove": [
+          109,
+          53
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          83,
+          109
+        ],
+        "near_foot": [
+          109,
+          126
+        ],
+        "near_knee": [
+          111,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          161,
+          91
+        ],
+        "chest": [
+          158,
+          66
+        ],
+        "head": [
+          155,
+          46
+        ],
+        "near_elbow": [
+          169,
+          78
+        ],
+        "near_glove": [
+          152,
+          57
+        ],
+        "far_elbow": [
+          147,
+          69
+        ],
+        "far_glove": [
+          137,
+          53
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          172,
+          107
+        ],
+        "near_foot": [
+          147,
+          126
+        ],
+        "near_knee": [
+          145,
+          107
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "duration_ms": 60,
+      "action": "red_lead",
+      "left": {
+        "hip": [
+          96,
+          91
+        ],
+        "chest": [
+          99,
+          66
+        ],
+        "head": [
+          102,
+          46
+        ],
+        "near_elbow": [
+          88,
+          78
+        ],
+        "near_glove": [
+          105,
+          57
+        ],
+        "far_elbow": [
+          110,
+          69
+        ],
+        "far_glove": [
+          120,
+          53
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          84,
+          107
+        ],
+        "near_foot": [
+          112,
+          128
+        ],
+        "near_knee": [
+          111,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          163,
+          91
+        ],
+        "chest": [
+          161,
+          67
+        ],
+        "head": [
+          159,
+          47
+        ],
+        "near_elbow": [
+          171,
+          76
+        ],
+        "near_glove": [
+          154,
+          54
+        ],
+        "far_elbow": [
+          150,
+          69
+        ],
+        "far_glove": [
+          141,
+          53
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          172,
+          107
+        ],
+        "near_foot": [
+          146,
+          128
+        ],
+        "near_knee": [
+          147,
+          108
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "duration_ms": 100,
+      "action": "red_lead",
+      "left": {
+        "hip": [
+          98,
+          89
+        ],
+        "chest": [
+          104,
+          63
+        ],
+        "head": [
+          107,
+          43
+        ],
+        "near_elbow": [
+          95,
+          75
+        ],
+        "near_glove": [
+          111,
+          53
+        ],
+        "far_elbow": [
+          121,
+          62
+        ],
+        "far_glove": [
+          135,
+          54
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          84,
+          106
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          110,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          164,
+          92
+        ],
+        "chest": [
+          164,
+          68
+        ],
+        "head": [
+          162,
+          47
+        ],
+        "near_elbow": [
+          174,
+          74
+        ],
+        "near_glove": [
+          156,
+          51
+        ],
+        "far_elbow": [
+          153,
+          69
+        ],
+        "far_glove": [
+          144,
+          52
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          172,
+          108
+        ],
+        "near_foot": [
+          145,
+          130
+        ],
+        "near_knee": [
+          149,
+          109
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [
+        {
+          "attacker": "left",
+          "glove": "far_glove",
+          "target": "far_glove",
+          "point": [
+            140,
+            53
+          ]
+        }
+      ],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "duration_ms": 60,
+      "action": "red_lead",
+      "left": {
+        "hip": [
+          99,
+          91
+        ],
+        "chest": [
+          102,
+          66
+        ],
+        "head": [
+          105,
+          46
+        ],
+        "near_elbow": [
+          91,
+          78
+        ],
+        "near_glove": [
+          108,
+          57
+        ],
+        "far_elbow": [
+          113,
+          69
+        ],
+        "far_glove": [
+          123,
+          53
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          85,
+          107
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          112,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          162,
+          91
+        ],
+        "chest": [
+          165,
+          66
+        ],
+        "head": [
+          167,
+          45
+        ],
+        "near_elbow": [
+          173,
+          77
+        ],
+        "near_glove": [
+          159,
+          56
+        ],
+        "far_elbow": [
+          153,
+          69
+        ],
+        "far_glove": [
+          145,
+          47
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          172,
+          107
+        ],
+        "near_foot": [
+          145,
+          130
+        ],
+        "near_knee": [
+          148,
+          109
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot"
+        ],
+        "right": [
+          "near_foot"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "duration_ms": 70,
+      "action": "blue_reply",
+      "left": {
+        "hip": [
+          98,
+          91
+        ],
+        "chest": [
+          101,
+          65
+        ],
+        "head": [
+          104,
+          45
+        ],
+        "near_elbow": [
+          90,
+          77
+        ],
+        "near_glove": [
+          108,
+          57
+        ],
+        "far_elbow": [
+          112,
+          71
+        ],
+        "far_glove": [
+          121,
+          53
+        ],
+        "far_foot": [
+          78,
+          126
+        ],
+        "far_knee": [
+          87,
+          107
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          111,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          161,
+          93
+        ],
+        "chest": [
+          163,
+          67
+        ],
+        "head": [
+          163,
+          47
+        ],
+        "near_elbow": [
+          171,
+          79
+        ],
+        "near_glove": [
+          157,
+          59
+        ],
+        "far_elbow": [
+          151,
+          72
+        ],
+        "far_glove": [
+          143,
+          50
+        ],
+        "far_foot": [
+          177,
+          126
+        ],
+        "far_knee": [
+          168,
+          108
+        ],
+        "near_foot": [
+          145,
+          130
+        ],
+        "near_knee": [
+          147,
+          110
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot"
+        ],
+        "right": [
+          "near_foot"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "duration_ms": 70,
+      "action": "blue_reply",
+      "left": {
+        "hip": [
+          99,
+          90
+        ],
+        "chest": [
+          101,
+          65
+        ],
+        "head": [
+          105,
+          44
+        ],
+        "near_elbow": [
+          90,
+          76
+        ],
+        "near_glove": [
+          109,
+          56
+        ],
+        "far_elbow": [
+          112,
+          72
+        ],
+        "far_glove": [
+          120,
+          52
+        ],
+        "far_foot": [
+          80,
+          124
+        ],
+        "far_knee": [
+          90,
+          105
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          111,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          160,
+          94
+        ],
+        "chest": [
+          161,
+          69
+        ],
+        "head": [
+          160,
+          48
+        ],
+        "near_elbow": [
+          170,
+          80
+        ],
+        "near_glove": [
+          154,
+          62
+        ],
+        "far_elbow": [
+          148,
+          75
+        ],
+        "far_glove": [
+          142,
+          53
+        ],
+        "far_foot": [
+          175,
+          124
+        ],
+        "far_knee": [
+          164,
+          107
+        ],
+        "near_foot": [
+          145,
+          130
+        ],
+        "near_knee": [
+          147,
+          110
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot"
+        ],
+        "right": [
+          "near_foot"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "duration_ms": 60,
+      "action": "blue_reply",
+      "left": {
+        "hip": [
+          99,
+          92
+        ],
+        "chest": [
+          102,
+          68
+        ],
+        "head": [
+          106,
+          47
+        ],
+        "near_elbow": [
+          91,
+          77
+        ],
+        "near_glove": [
+          110,
+          58
+        ],
+        "far_elbow": [
+          113,
+          75
+        ],
+        "far_glove": [
+          118,
+          55
+        ],
+        "far_foot": [
+          82,
+          126
+        ],
+        "far_knee": [
+          90,
+          107
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          112,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          155,
+          91
+        ],
+        "chest": [
+          152,
+          66
+        ],
+        "head": [
+          149,
+          46
+        ],
+        "near_elbow": [
+          163,
+          78
+        ],
+        "near_glove": [
+          146,
+          57
+        ],
+        "far_elbow": [
+          141,
+          69
+        ],
+        "far_glove": [
+          131,
+          53
+        ],
+        "far_foot": [
+          172,
+          126
+        ],
+        "far_knee": [
+          164,
+          107
+        ],
+        "near_foot": [
+          145,
+          130
+        ],
+        "near_knee": [
+          146,
+          109
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot"
+        ],
+        "right": [
+          "near_foot"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "duration_ms": 80,
+      "action": "blue_reply",
+      "left": {
+        "hip": [
+          98,
+          95
+        ],
+        "chest": [
+          97,
+          73
+        ],
+        "head": [
+          98,
+          53
+        ],
+        "near_elbow": [
+          88,
+          83
+        ],
+        "near_glove": [
+          104,
+          63
+        ],
+        "far_elbow": [
+          109,
+          78
+        ],
+        "far_glove": [
+          116,
+          59
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          92,
+          109
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          113,
+          111
+        ]
+      },
+      "right": {
+        "hip": [
+          153,
+          89
+        ],
+        "chest": [
+          146,
+          62
+        ],
+        "head": [
+          146,
+          42
+        ],
+        "near_elbow": [
+          132,
+          63
+        ],
+        "near_glove": [
+          112,
+          52
+        ],
+        "far_elbow": [
+          141,
+          75
+        ],
+        "far_glove": [
+          142,
+          53
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          164,
+          106
+        ],
+        "near_foot": [
+          145,
+          130
+        ],
+        "near_knee": [
+          146,
+          108
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "duration_ms": 70,
+      "action": "red_dips",
+      "left": {
+        "hip": [
+          97,
+          99
+        ],
+        "chest": [
+          93,
+          79
+        ],
+        "head": [
+          92,
+          59
+        ],
+        "near_elbow": [
+          86,
+          88
+        ],
+        "near_glove": [
+          100,
+          69
+        ],
+        "far_elbow": [
+          106,
+          81
+        ],
+        "far_glove": [
+          114,
+          63
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          94,
+          111
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          115,
+          113
+        ]
+      },
+      "right": {
+        "hip": [
+          153,
+          89
+        ],
+        "chest": [
+          147,
+          63
+        ],
+        "head": [
+          144,
+          43
+        ],
+        "near_elbow": [
+          156,
+          75
+        ],
+        "near_glove": [
+          140,
+          53
+        ],
+        "far_elbow": [
+          127,
+          58
+        ],
+        "far_glove": [
+          112,
+          54
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          164,
+          106
+        ],
+        "near_foot": [
+          145,
+          130
+        ],
+        "near_knee": [
+          146,
+          108
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "duration_ms": 70,
+      "action": "red_dips",
+      "left": {
+        "hip": [
+          100,
+          94
+        ],
+        "chest": [
+          103,
+          73
+        ],
+        "head": [
+          105,
+          54
+        ],
+        "near_elbow": [
+          90,
+          83
+        ],
+        "near_glove": [
+          103,
+          67
+        ],
+        "far_elbow": [
+          116,
+          77
+        ],
+        "far_glove": [
+          123,
+          65
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          92,
+          109
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          113,
+          110
+        ]
+      },
+      "right": {
+        "hip": [
+          155,
+          91
+        ],
+        "chest": [
+          152,
+          66
+        ],
+        "head": [
+          149,
+          46
+        ],
+        "near_elbow": [
+          163,
+          78
+        ],
+        "near_glove": [
+          146,
+          57
+        ],
+        "far_elbow": [
+          141,
+          69
+        ],
+        "far_glove": [
+          131,
+          53
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          164,
+          107
+        ],
+        "near_foot": [
+          144,
+          128
+        ],
+        "near_knee": [
+          143,
+          108
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "duration_ms": 100,
+      "action": "blue_body",
+      "left": {
+        "hip": [
+          96,
+          94
+        ],
+        "chest": [
+          95,
+          69
+        ],
+        "head": [
+          96,
+          48
+        ],
+        "near_elbow": [
+          86,
+          80
+        ],
+        "near_glove": [
+          102,
+          62
+        ],
+        "far_elbow": [
+          108,
+          75
+        ],
+        "far_glove": [
+          114,
+          53
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          91,
+          109
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          112,
+          110
+        ]
+      },
+      "right": {
+        "hip": [
+          156,
+          98
+        ],
+        "chest": [
+          153,
+          76
+        ],
+        "head": [
+          149,
+          58
+        ],
+        "near_elbow": [
+          162,
+          86
+        ],
+        "near_glove": [
+          148,
+          71
+        ],
+        "far_elbow": [
+          139,
+          81
+        ],
+        "far_glove": [
+          134,
+          67
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          161,
+          111
+        ],
+        "near_foot": [
+          142,
+          127
+        ],
+        "near_knee": [
+          138,
+          111
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "duration_ms": 60,
+      "action": "blue_body",
+      "left": {
+        "hip": [
+          98,
+          94
+        ],
+        "chest": [
+          98,
+          69
+        ],
+        "head": [
+          100,
+          48
+        ],
+        "near_elbow": [
+          89,
+          79
+        ],
+        "near_glove": [
+          105,
+          57
+        ],
+        "far_elbow": [
+          107,
+          72
+        ],
+        "far_glove": [
+          114,
+          51
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          91,
+          109
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          112,
+          110
+        ]
+      },
+      "right": {
+        "hip": [
+          154,
+          94
+        ],
+        "chest": [
+          151,
+          73
+        ],
+        "head": [
+          149,
+          54
+        ],
+        "near_elbow": [
+          164,
+          83
+        ],
+        "near_glove": [
+          151,
+          67
+        ],
+        "far_elbow": [
+          138,
+          77
+        ],
+        "far_glove": [
+          131,
+          65
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          162,
+          109
+        ],
+        "near_foot": [
+          141,
+          128
+        ],
+        "near_knee": [
+          140,
+          109
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "duration_ms": 100,
+      "action": "blue_body",
+      "left": {
+        "hip": [
+          100,
+          94
+        ],
+        "chest": [
+          101,
+          69
+        ],
+        "head": [
+          104,
+          48
+        ],
+        "near_elbow": [
+          91,
+          78
+        ],
+        "near_glove": [
+          107,
+          53
+        ],
+        "far_elbow": [
+          107,
+          69
+        ],
+        "far_glove": [
+          114,
+          48
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          92,
+          109
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          113,
+          110
+        ]
+      },
+      "right": {
+        "hip": [
+          152,
+          97
+        ],
+        "chest": [
+          144,
+          77
+        ],
+        "head": [
+          143,
+          58
+        ],
+        "near_elbow": [
+          150,
+          91
+        ],
+        "near_glove": [
+          134,
+          75
+        ],
+        "far_elbow": [
+          130,
+          80
+        ],
+        "far_glove": [
+          116,
+          77
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          160,
+          110
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          139,
+          112
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [
+        {
+          "attacker": "right",
+          "glove": "far_glove",
+          "target": "chest",
+          "point": [
+            110,
+            76
+          ]
+        }
+      ],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "duration_ms": 60,
+      "action": "blue_body",
+      "left": {
+        "hip": [
+          98,
+          99
+        ],
+        "chest": [
+          94,
+          79
+        ],
+        "head": [
+          93,
+          59
+        ],
+        "near_elbow": [
+          87,
+          88
+        ],
+        "near_glove": [
+          101,
+          69
+        ],
+        "far_elbow": [
+          107,
+          81
+        ],
+        "far_glove": [
+          115,
+          63
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          94,
+          111
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          115,
+          113
+        ]
+      },
+      "right": {
+        "hip": [
+          154,
+          94
+        ],
+        "chest": [
+          151,
+          73
+        ],
+        "head": [
+          149,
+          54
+        ],
+        "near_elbow": [
+          164,
+          83
+        ],
+        "near_glove": [
+          151,
+          67
+        ],
+        "far_elbow": [
+          138,
+          77
+        ],
+        "far_glove": [
+          131,
+          65
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          162,
+          109
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          141,
+          110
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "duration_ms": 70,
+      "action": "regroup",
+      "left": {
+        "hip": [
+          99,
+          97
+        ],
+        "chest": [
+          99,
+          76
+        ],
+        "head": [
+          99,
+          57
+        ],
+        "near_elbow": [
+          89,
+          85
+        ],
+        "near_glove": [
+          102,
+          68
+        ],
+        "far_elbow": [
+          111,
+          79
+        ],
+        "far_glove": [
+          119,
+          64
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          93,
+          110
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          115,
+          112
+        ]
+      },
+      "right": {
+        "hip": [
+          155,
+          90
+        ],
+        "chest": [
+          153,
+          65
+        ],
+        "head": [
+          149,
+          44
+        ],
+        "near_elbow": [
+          164,
+          76
+        ],
+        "near_glove": [
+          145,
+          56
+        ],
+        "far_elbow": [
+          142,
+          72
+        ],
+        "far_glove": [
+          134,
+          52
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          165,
+          107
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          143,
+          108
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "duration_ms": 90,
+      "action": "regroup",
+      "left": {
+        "hip": [
+          100,
+          94
+        ],
+        "chest": [
+          103,
+          73
+        ],
+        "head": [
+          105,
+          54
+        ],
+        "near_elbow": [
+          90,
+          83
+        ],
+        "near_glove": [
+          103,
+          67
+        ],
+        "far_elbow": [
+          116,
+          77
+        ],
+        "far_glove": [
+          123,
+          65
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          92,
+          109
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          113,
+          110
+        ]
+      },
+      "right": {
+        "hip": [
+          156,
+          91
+        ],
+        "chest": [
+          153,
+          65
+        ],
+        "head": [
+          150,
+          45
+        ],
+        "near_elbow": [
+          164,
+          77
+        ],
+        "near_glove": [
+          146,
+          57
+        ],
+        "far_elbow": [
+          142,
+          71
+        ],
+        "far_glove": [
+          133,
+          53
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          164,
+          107
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          143,
+          109
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "duration_ms": 90,
+      "action": "regroup",
+      "left": {
+        "hip": [
+          99,
+          90
+        ],
+        "chest": [
+          101,
+          65
+        ],
+        "head": [
+          105,
+          44
+        ],
+        "near_elbow": [
+          90,
+          76
+        ],
+        "near_glove": [
+          109,
+          56
+        ],
+        "far_elbow": [
+          112,
+          72
+        ],
+        "far_glove": [
+          120,
+          52
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          89,
+          107
+        ],
+        "near_foot": [
+          114,
+          130
+        ],
+        "near_knee": [
+          111,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          155,
+          91
+        ],
+        "chest": [
+          152,
+          66
+        ],
+        "head": [
+          149,
+          46
+        ],
+        "near_elbow": [
+          163,
+          78
+        ],
+        "near_glove": [
+          146,
+          57
+        ],
+        "far_elbow": [
+          141,
+          69
+        ],
+        "far_glove": [
+          131,
+          53
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          164,
+          107
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          142,
+          109
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "duration_ms": 80,
+      "action": "red_hook",
+      "left": {
+        "hip": [
+          98,
+          96
+        ],
+        "chest": [
+          95,
+          73
+        ],
+        "head": [
+          95,
+          54
+        ],
+        "near_elbow": [
+          85,
+          79
+        ],
+        "near_glove": [
+          96,
+          66
+        ],
+        "far_elbow": [
+          112,
+          79
+        ],
+        "far_glove": [
+          113,
+          59
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          92,
+          110
+        ],
+        "near_foot": [
+          116,
+          129
+        ],
+        "near_knee": [
+          116,
+          111
+        ]
+      },
+      "right": {
+        "hip": [
+          155,
+          90
+        ],
+        "chest": [
+          153,
+          65
+        ],
+        "head": [
+          149,
+          44
+        ],
+        "near_elbow": [
+          164,
+          76
+        ],
+        "near_glove": [
+          145,
+          56
+        ],
+        "far_elbow": [
+          142,
+          72
+        ],
+        "far_glove": [
+          134,
+          52
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          165,
+          107
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          143,
+          108
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 22,
+      "duration_ms": 60,
+      "action": "red_hook",
+      "left": {
+        "hip": [
+          99,
+          94
+        ],
+        "chest": [
+          98,
+          69
+        ],
+        "head": [
+          99,
+          48
+        ],
+        "near_elbow": [
+          89,
+          80
+        ],
+        "near_glove": [
+          105,
+          62
+        ],
+        "far_elbow": [
+          111,
+          75
+        ],
+        "far_glove": [
+          117,
+          53
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          91,
+          109
+        ],
+        "near_foot": [
+          117,
+          128
+        ],
+        "near_knee": [
+          117,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          155,
+          91
+        ],
+        "chest": [
+          156,
+          67
+        ],
+        "head": [
+          153,
+          46
+        ],
+        "near_elbow": [
+          162,
+          76
+        ],
+        "near_glove": [
+          145,
+          53
+        ],
+        "far_elbow": [
+          145,
+          69
+        ],
+        "far_glove": [
+          133,
+          49
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          164,
+          107
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          142,
+          109
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "duration_ms": 110,
+      "action": "red_hook",
+      "left": {
+        "hip": [
+          103,
+          91
+        ],
+        "chest": [
+          109,
+          65
+        ],
+        "head": [
+          108,
+          44
+        ],
+        "near_elbow": [
+          118,
+          55
+        ],
+        "near_glove": [
+          127,
+          46
+        ],
+        "far_elbow": [
+          113,
+          77
+        ],
+        "far_glove": [
+          116,
+          58
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          92,
+          107
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          116,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          154,
+          94
+        ],
+        "chest": [
+          156,
+          69
+        ],
+        "head": [
+          154,
+          48
+        ],
+        "near_elbow": [
+          161,
+          75
+        ],
+        "near_glove": [
+          146,
+          55
+        ],
+        "far_elbow": [
+          145,
+          65
+        ],
+        "far_glove": [
+          137,
+          44
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          162,
+          109
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          141,
+          110
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [
+        {
+          "attacker": "left",
+          "glove": "near_glove",
+          "target": "far_glove",
+          "point": [
+            132,
+            45
+          ]
+        }
+      ],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "duration_ms": 60,
+      "action": "red_hook",
+      "left": {
+        "hip": [
+          104,
+          91
+        ],
+        "chest": [
+          111,
+          65
+        ],
+        "head": [
+          111,
+          44
+        ],
+        "near_elbow": [
+          123,
+          57
+        ],
+        "near_glove": [
+          132,
+          50
+        ],
+        "far_elbow": [
+          115,
+          76
+        ],
+        "far_glove": [
+          117,
+          58
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          92,
+          107
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          116,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          157,
+          91
+        ],
+        "chest": [
+          160,
+          66
+        ],
+        "head": [
+          162,
+          45
+        ],
+        "near_elbow": [
+          168,
+          77
+        ],
+        "near_glove": [
+          154,
+          56
+        ],
+        "far_elbow": [
+          148,
+          69
+        ],
+        "far_glove": [
+          140,
+          47
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          164,
+          107
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          143,
+          109
+        ]
+      },
+      "order": [
+        "right",
+        "left"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 25,
+      "duration_ms": 70,
+      "action": "blue_rises",
+      "left": {
+        "hip": [
+          102,
+          91
+        ],
+        "chest": [
+          105,
+          66
+        ],
+        "head": [
+          108,
+          46
+        ],
+        "near_elbow": [
+          94,
+          78
+        ],
+        "near_glove": [
+          111,
+          57
+        ],
+        "far_elbow": [
+          116,
+          69
+        ],
+        "far_glove": [
+          126,
+          53
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          91,
+          107
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          115,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          156,
+          99
+        ],
+        "chest": [
+          160,
+          79
+        ],
+        "head": [
+          161,
+          59
+        ],
+        "near_elbow": [
+          167,
+          88
+        ],
+        "near_glove": [
+          153,
+          69
+        ],
+        "far_elbow": [
+          147,
+          81
+        ],
+        "far_glove": [
+          139,
+          63
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          160,
+          111
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          139,
+          113
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "duration_ms": 90,
+      "action": "blue_rises",
+      "left": {
+        "hip": [
+          100,
+          92
+        ],
+        "chest": [
+          103,
+          68
+        ],
+        "head": [
+          107,
+          47
+        ],
+        "near_elbow": [
+          92,
+          77
+        ],
+        "near_glove": [
+          111,
+          58
+        ],
+        "far_elbow": [
+          114,
+          75
+        ],
+        "far_glove": [
+          119,
+          55
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          91,
+          108
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          115,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          155,
+          98
+        ],
+        "chest": [
+          152,
+          76
+        ],
+        "head": [
+          148,
+          58
+        ],
+        "near_elbow": [
+          161,
+          86
+        ],
+        "near_glove": [
+          147,
+          71
+        ],
+        "far_elbow": [
+          138,
+          81
+        ],
+        "far_glove": [
+          133,
+          67
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          161,
+          111
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          139,
+          112
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot",
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "duration_ms": 60,
+      "action": "blue_rises",
+      "left": {
+        "hip": [
+          100,
+          91
+        ],
+        "chest": [
+          101,
+          67
+        ],
+        "head": [
+          104,
+          47
+        ],
+        "near_elbow": [
+          92,
+          77
+        ],
+        "near_glove": [
+          110,
+          55
+        ],
+        "far_elbow": [
+          112,
+          72
+        ],
+        "far_glove": [
+          120,
+          52
+        ],
+        "far_foot": [
+          84,
+          127
+        ],
+        "far_knee": [
+          91,
+          107
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          115,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          152,
+          94
+        ],
+        "chest": [
+          149,
+          73
+        ],
+        "head": [
+          147,
+          54
+        ],
+        "near_elbow": [
+          162,
+          83
+        ],
+        "near_glove": [
+          149,
+          67
+        ],
+        "far_elbow": [
+          136,
+          77
+        ],
+        "far_glove": [
+          129,
+          65
+        ],
+        "far_foot": [
+          170,
+          127
+        ],
+        "far_knee": [
+          162,
+          109
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          141,
+          110
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot"
+        ],
+        "right": [
+          "near_foot"
+        ]
+      }
+    },
+    {
+      "index": 28,
+      "duration_ms": 110,
+      "action": "blue_rises",
+      "left": {
+        "hip": [
+          99,
+          91
+        ],
+        "chest": [
+          98,
+          67
+        ],
+        "head": [
+          101,
+          46
+        ],
+        "near_elbow": [
+          92,
+          76
+        ],
+        "near_glove": [
+          109,
+          53
+        ],
+        "far_elbow": [
+          109,
+          69
+        ],
+        "far_glove": [
+          121,
+          49
+        ],
+        "far_foot": [
+          82,
+          126
+        ],
+        "far_knee": [
+          90,
+          107
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          114,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          148,
+          90
+        ],
+        "chest": [
+          143,
+          64
+        ],
+        "head": [
+          140,
+          45
+        ],
+        "near_elbow": [
+          137,
+          74
+        ],
+        "near_glove": [
+          131,
+          50
+        ],
+        "far_elbow": [
+          135,
+          74
+        ],
+        "far_glove": [
+          137,
+          55
+        ],
+        "far_foot": [
+          172,
+          126
+        ],
+        "far_knee": [
+          163,
+          106
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          141,
+          108
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [
+        {
+          "attacker": "right",
+          "glove": "near_glove",
+          "target": "far_glove",
+          "point": [
+            126,
+            50
+          ]
+        }
+      ],
+      "planted_feet": {
+        "left": [
+          "near_foot"
+        ],
+        "right": [
+          "near_foot"
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "duration_ms": 60,
+      "action": "blue_rises",
+      "left": {
+        "hip": [
+          95,
+          91
+        ],
+        "chest": [
+          92,
+          66
+        ],
+        "head": [
+          90,
+          45
+        ],
+        "near_elbow": [
+          84,
+          77
+        ],
+        "near_glove": [
+          98,
+          56
+        ],
+        "far_elbow": [
+          104,
+          69
+        ],
+        "far_glove": [
+          112,
+          47
+        ],
+        "far_foot": [
+          80,
+          124
+        ],
+        "far_knee": [
+          89,
+          106
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          113,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          152,
+          94
+        ],
+        "chest": [
+          149,
+          73
+        ],
+        "head": [
+          147,
+          54
+        ],
+        "near_elbow": [
+          162,
+          83
+        ],
+        "near_glove": [
+          149,
+          67
+        ],
+        "far_elbow": [
+          136,
+          77
+        ],
+        "far_glove": [
+          129,
+          65
+        ],
+        "far_foot": [
+          174,
+          124
+        ],
+        "far_knee": [
+          161,
+          107
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          141,
+          110
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot"
+        ],
+        "right": [
+          "near_foot"
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "duration_ms": 80,
+      "action": "reset",
+      "left": {
+        "hip": [
+          96,
+          94
+        ],
+        "chest": [
+          94,
+          69
+        ],
+        "head": [
+          96,
+          48
+        ],
+        "near_elbow": [
+          89,
+          75
+        ],
+        "near_glove": [
+          104,
+          55
+        ],
+        "far_elbow": [
+          105,
+          65
+        ],
+        "far_glove": [
+          113,
+          44
+        ],
+        "far_foot": [
+          78,
+          126
+        ],
+        "far_knee": [
+          87,
+          108
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          114,
+          110
+        ]
+      },
+      "right": {
+        "hip": [
+          155,
+          90
+        ],
+        "chest": [
+          153,
+          65
+        ],
+        "head": [
+          149,
+          44
+        ],
+        "near_elbow": [
+          164,
+          76
+        ],
+        "near_glove": [
+          145,
+          56
+        ],
+        "far_elbow": [
+          142,
+          72
+        ],
+        "far_glove": [
+          134,
+          52
+        ],
+        "far_foot": [
+          176,
+          126
+        ],
+        "far_knee": [
+          168,
+          106
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          143,
+          108
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "near_foot"
+        ],
+        "right": [
+          "near_foot"
+        ]
+      }
+    },
+    {
+      "index": 31,
+      "duration_ms": 80,
+      "action": "reset",
+      "left": {
+        "hip": [
+          94,
+          93
+        ],
+        "chest": [
+          92,
+          69
+        ],
+        "head": [
+          93,
+          48
+        ],
+        "near_elbow": [
+          86,
+          77
+        ],
+        "near_glove": [
+          100,
+          57
+        ],
+        "far_elbow": [
+          104,
+          69
+        ],
+        "far_glove": [
+          112,
+          49
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          84,
+          108
+        ],
+        "near_foot": [
+          118,
+          130
+        ],
+        "near_knee": [
+          114,
+          110
+        ]
+      },
+      "right": {
+        "hip": [
+          159,
+          91
+        ],
+        "chest": [
+          162,
+          66
+        ],
+        "head": [
+          164,
+          45
+        ],
+        "near_elbow": [
+          170,
+          77
+        ],
+        "near_glove": [
+          156,
+          56
+        ],
+        "far_elbow": [
+          150,
+          69
+        ],
+        "far_glove": [
+          142,
+          47
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          171,
+          107
+        ],
+        "near_foot": [
+          140,
+          130
+        ],
+        "near_knee": [
+          144,
+          109
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "duration_ms": 90,
+      "action": "reset",
+      "left": {
+        "hip": [
+          93,
+          93
+        ],
+        "chest": [
+          91,
+          68
+        ],
+        "head": [
+          90,
+          48
+        ],
+        "near_elbow": [
+          83,
+          79
+        ],
+        "near_glove": [
+          97,
+          60
+        ],
+        "far_elbow": [
+          103,
+          74
+        ],
+        "far_glove": [
+          111,
+          54
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          84,
+          108
+        ],
+        "near_foot": [
+          116,
+          128
+        ],
+        "near_knee": [
+          114,
+          109
+        ]
+      },
+      "right": {
+        "hip": [
+          160,
+          92
+        ],
+        "chest": [
+          162,
+          67
+        ],
+        "head": [
+          164,
+          47
+        ],
+        "near_elbow": [
+          170,
+          78
+        ],
+        "near_glove": [
+          156,
+          58
+        ],
+        "far_elbow": [
+          150,
+          71
+        ],
+        "far_glove": [
+          142,
+          51
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          171,
+          108
+        ],
+        "near_foot": [
+          144,
+          126
+        ],
+        "near_knee": [
+          143,
+          107
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "duration_ms": 80,
+      "action": "reset",
+      "left": {
+        "hip": [
+          93,
+          93
+        ],
+        "chest": [
+          94,
+          68
+        ],
+        "head": [
+          95,
+          47
+        ],
+        "near_elbow": [
+          84,
+          78
+        ],
+        "near_glove": [
+          100,
+          59
+        ],
+        "far_elbow": [
+          105,
+          75
+        ],
+        "far_glove": [
+          112,
+          55
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          84,
+          108
+        ],
+        "near_foot": [
+          113,
+          126
+        ],
+        "near_knee": [
+          114,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          162,
+          93
+        ],
+        "chest": [
+          164,
+          68
+        ],
+        "head": [
+          165,
+          48
+        ],
+        "near_elbow": [
+          172,
+          79
+        ],
+        "near_glove": [
+          158,
+          60
+        ],
+        "far_elbow": [
+          152,
+          74
+        ],
+        "far_glove": [
+          144,
+          54
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          171,
+          108
+        ],
+        "near_foot": [
+          148,
+          128
+        ],
+        "near_knee": [
+          147,
+          109
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 34,
+      "duration_ms": 90,
+      "action": "reset",
+      "left": {
+        "hip": [
+          92,
+          92
+        ],
+        "chest": [
+          95,
+          68
+        ],
+        "head": [
+          99,
+          47
+        ],
+        "near_elbow": [
+          84,
+          77
+        ],
+        "near_glove": [
+          103,
+          58
+        ],
+        "far_elbow": [
+          106,
+          75
+        ],
+        "far_glove": [
+          111,
+          55
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          83,
+          108
+        ],
+        "near_foot": [
+          110,
+          127
+        ],
+        "near_knee": [
+          110,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          163,
+          91
+        ],
+        "chest": [
+          163,
+          67
+        ],
+        "head": [
+          162,
+          46
+        ],
+        "near_elbow": [
+          172,
+          77
+        ],
+        "near_glove": [
+          156,
+          58
+        ],
+        "far_elbow": [
+          152,
+          73
+        ],
+        "far_glove": [
+          144,
+          53
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          172,
+          107
+        ],
+        "near_foot": [
+          151,
+          130
+        ],
+        "near_knee": [
+          153,
+          109
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "duration_ms": 90,
+      "action": "reset",
+      "left": {
+        "hip": [
+          91,
+          91
+        ],
+        "chest": [
+          93,
+          67
+        ],
+        "head": [
+          97,
+          45
+        ],
+        "near_elbow": [
+          83,
+          77
+        ],
+        "near_glove": [
+          101,
+          57
+        ],
+        "far_elbow": [
+          105,
+          73
+        ],
+        "far_glove": [
+          111,
+          53
+        ],
+        "far_foot": [
+          76,
+          127
+        ],
+        "far_knee": [
+          82,
+          107
+        ],
+        "near_foot": [
+          106,
+          128
+        ],
+        "near_knee": [
+          105,
+          108
+        ]
+      },
+      "right": {
+        "hip": [
+          164,
+          90
+        ],
+        "chest": [
+          162,
+          65
+        ],
+        "head": [
+          158,
+          44
+        ],
+        "near_elbow": [
+          173,
+          76
+        ],
+        "near_glove": [
+          154,
+          56
+        ],
+        "far_elbow": [
+          151,
+          72
+        ],
+        "far_glove": [
+          143,
+          52
+        ],
+        "far_foot": [
+          179,
+          127
+        ],
+        "far_knee": [
+          173,
+          107
+        ],
+        "near_foot": [
+          151,
+          130
+        ],
+        "near_knee": [
+          154,
+          108
+        ]
+      },
+      "order": [
+        "left",
+        "right"
+      ],
+      "contacts": [],
+      "planted_feet": {
+        "left": [
+          "far_foot"
+        ],
+        "right": [
+          "near_foot",
+          "far_foot"
+        ]
+      }
+    }
+  ]
+}

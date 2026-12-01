@@ -1,0 +1,464 @@
+[
+  {
+    "source": "00-guard.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      25.0,
+      14.75
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.25
+    ],
+    "foreground_bbox": [
+      48,
+      17,
+      212,
+      130
+    ]
+  },
+  {
+    "source": "01-coil.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      26.375,
+      14.625
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      1.0077822185373186,
+      0.5
+    ],
+    "foreground_bbox": [
+      49,
+      22,
+      213,
+      130
+    ]
+  },
+  {
+    "source": "01b-unfold.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      28.25,
+      14.5
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.125
+    ],
+    "foreground_bbox": [
+      48,
+      20,
+      212,
+      130
+    ]
+  },
+  {
+    "source": "02-drive.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      27.875,
+      14.625
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.5
+    ],
+    "foreground_bbox": [
+      48,
+      19,
+      211,
+      130
+    ]
+  },
+  {
+    "source": "02b-turn.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      25.75,
+      14.625
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.125
+    ],
+    "foreground_bbox": [
+      44,
+      18,
+      212,
+      130
+    ]
+  },
+  {
+    "source": "03-straight.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      24.75,
+      14.75
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.0
+    ],
+    "foreground_bbox": [
+      43,
+      18,
+      212,
+      130
+    ]
+  },
+  {
+    "source": "03b-fold.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      25.5,
+      14.625
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.125
+    ],
+    "foreground_bbox": [
+      47,
+      19,
+      213,
+      130
+    ]
+  },
+  {
+    "source": "04-slip.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      24.75,
+      14.5
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.5
+    ],
+    "foreground_bbox": [
+      48,
+      18,
+      212,
+      130
+    ]
+  },
+  {
+    "source": "04b-step-in.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      25.875,
+      14.375
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      1.0077822185373186,
+      0.125
+    ],
+    "foreground_bbox": [
+      48,
+      19,
+      213,
+      130
+    ]
+  },
+  {
+    "source": "05-counter.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      27.875,
+      14.375
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.8003905296791061,
+      0.125
+    ],
+    "foreground_bbox": [
+      52,
+      22,
+      215,
+      130
+    ]
+  },
+  {
+    "source": "06-roll.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      26.125,
+      14.375
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.5
+    ],
+    "foreground_bbox": [
+      49,
+      28,
+      208,
+      130
+    ]
+  },
+  {
+    "source": "06b-rise.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      26.25,
+      14.375
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.125
+    ],
+    "foreground_bbox": [
+      48,
+      25,
+      214,
+      130
+    ]
+  },
+  {
+    "source": "07-gather.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      25.125,
+      14.625
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.125
+    ],
+    "foreground_bbox": [
+      48,
+      16,
+      210,
+      130
+    ]
+  },
+  {
+    "source": "07b-lift.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      27.375,
+      14.625
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.375
+    ],
+    "foreground_bbox": [
+      50,
+      17,
+      208,
+      130
+    ]
+  },
+  {
+    "source": "08-hook.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      28.25,
+      14.625
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.0
+    ],
+    "foreground_bbox": [
+      52,
+      16,
+      207,
+      130
+    ]
+  },
+  {
+    "source": "08b-follow.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      27.875,
+      14.5
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.375
+    ],
+    "foreground_bbox": [
+      51,
+      16,
+      209,
+      130
+    ]
+  },
+  {
+    "source": "08c-return.png",
+    "uniform_scale": 0.12486774193548388,
+    "translation": [
+      28.335967741935477,
+      14.371412903225803
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.20900000000000318
+    ],
+    "foreground_bbox": [
+      51,
+      17,
+      210,
+      130
+    ]
+  },
+  {
+    "source": "09-recoil.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      26.875,
+      14.125
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.625,
+      0.25
+    ],
+    "foreground_bbox": [
+      49,
+      16,
+      209,
+      130
+    ]
+  },
+  {
+    "source": "09b-collect.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      26.5,
+      14.375
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.9013878188659973,
+      0.5
+    ],
+    "foreground_bbox": [
+      50,
+      19,
+      204,
+      130
+    ]
+  },
+  {
+    "source": "10-release.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      25.25,
+      14.625
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.25
+    ],
+    "foreground_bbox": [
+      49,
+      21,
+      211,
+      130
+    ]
+  },
+  {
+    "source": "11-reset.png",
+    "uniform_scale": 0.125,
+    "translation": [
+      27.625,
+      14.5
+    ],
+    "fit_residual_in_cells": [
+      0.0,
+      0.0
+    ],
+    "nearest_visible_cell_to_sole_marks": [
+      0.5,
+      0.125
+    ],
+    "foreground_bbox": [
+      48,
+      20,
+      215,
+      130
+    ]
+  }
+]

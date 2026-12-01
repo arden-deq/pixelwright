@@ -1,0 +1,46 @@
+{
+  "result": "pass",
+  "source_manifest": "../cels.json",
+  "rebuilds_compared": 2,
+  "python": "3.12.7",
+  "pillow": "13.0.0",
+  "numpy": "2.5.4",
+  "identical_export_sha256": {
+    "audit/correction_prompt.txt": "a5bccdebd3b28158b5663aa6b8a5df4f84e402da1a240245d15a6dcdacb890d1",
+    "audit/grid_detail.png": "f90a9fccb2e54e3ea9d4e96088266aeb2335ed624bd81aeeff6c2ea3003b0437",
+    "audit/grid_lines.png": "978fd16f6dc3fb49c33110b1da48b4623f91939032848e1955ee002b8f8327a1",
+    "audit/grid_overlay.png": "810fc4cff20513b0ea08435a6dfee50e5ca8f622992d6328e1772dd463fa07f5",
+    "audit/logical_preview.png": "fb42f59626b47f99faa2f86dd273306d4584ba44d21e51ec368c1c947ab636b6",
+    "audit/report.json": "84c2c31da30cfc000e70f39af3cfacbd34c5eaa4f68838f37e530bf8da9a5c0c",
+    "audit/violation_mask.png": "e5ed93f39f3e0d7d0c36ec0b1291359cbc9fe816232683c493bb78c2372b6885",
+    "knight.png": "ea98963f09524cc595b0bd38cf151b06f5744a75452fc077d39930c5621d00e2",
+    "poster-native.png": "0e55683d7c71e3a3769435750b77c314459b494fd199efb500d44e3c19597642",
+    "poster-profile.json": "58fb29e7f4a503a30f822af81f25201948cc677fbdbf10a8668d6d62c47d7310",
+    "poster.png": "9caac115c42a80446525195e06b954d5c3ad9483d801a2faaa4b3f5c5022674a",
+    "registration.json": "2251c983b103244a502a0c125b1571c03c8b20a4182a6313d2d5d3af19dbaea5",
+    "scene.png": "aa967c06c0862ee5123fc14f09e53a0ace764f6960aefd3348d7a925b2c31fc6",
+    "swing.gif": "0a9e0016573a050209ed3c05a06552988be8e0e7136fff8e40f21127411fa0ec",
+    "timing.json": "2544272a291c46d03e70d0d01230ffb54abc945f607f7bbdf7b458c2c786a06e",
+    "verification.json": "73109f546ef873e188302fc59b548e2aa39bcc5d2caaeddda6d92ecaab6b0222"
+  },
+  "opening_native_measurements": {
+    "00-watch": {
+      "source": "originals/00-watch.png",
+      "visor_center_y": 50.84,
+      "ruler_length": 11.58,
+      "blade_angle_deg": -32.22
+    },
+    "00c-bend": {
+      "source": "originals/00c-bend.png",
+      "visor_center_y": 59.51,
+      "ruler_length": 12.1,
+      "blade_angle_deg": -41.92
+    },
+    "01-draw": {
+      "source": "originals/01-draw.png",
+      "visor_center_y": 64.73,
+      "ruler_length": 11.58,
+      "blade_angle_deg": -52.23
+    }
+  }
+}

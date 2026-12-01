@@ -1,0 +1,101 @@
+{
+  "status": "pass",
+  "negative_controls": 8,
+  "events": [
+    {
+      "stage": "original_verified",
+      "at": "2026-12-01T03:52:42.775700+00:00",
+      "frames": 21,
+      "colors": 114
+    },
+    {
+      "stage": "negative_control_detected",
+      "at": "2026-12-01T03:52:42.913564+00:00",
+      "mutation": "partial-alpha",
+      "expected": "partial alpha in fighters",
+      "findings": [
+        "Frame 0: partial alpha in fighters",
+        "Frame 0: incorrect fighters_rgba_sha256"
+      ]
+    },
+    {
+      "stage": "negative_control_detected",
+      "at": "2026-12-01T03:52:43.035165+00:00",
+      "mutation": "lost-gif-delay",
+      "expected": "duration differs",
+      "findings": [
+        "GIF frame 0: duration differs"
+      ]
+    },
+    {
+      "stage": "negative_control_detected",
+      "at": "2026-12-01T03:52:43.168331+00:00",
+      "mutation": "copied-drawing",
+      "expected": "duplicate fighter drawing",
+      "findings": [
+        "Frame 1: opaque fighter artwork differs from scene",
+        "Frame 1: duplicate fighter drawing of frame 0",
+        "Frame 1: incorrect fighters_rgba_sha256"
+      ]
+    },
+    {
+      "stage": "negative_control_detected",
+      "at": "2026-12-01T03:52:43.323820+00:00",
+      "mutation": "swapped-foreground",
+      "expected": "opaque fighter artwork differs",
+      "findings": [
+        "Frame 0: opaque fighter artwork differs from scene",
+        "Frame 0: incorrect scene_rgba_sha256",
+        "GIF frame 0: decoded content differs from exact 3x native cells",
+        "Colors outside the declared palette were decoded"
+      ]
+    },
+    {
+      "stage": "negative_control_detected",
+      "at": "2026-12-01T03:52:43.342618+00:00",
+      "mutation": "dirty-padding",
+      "expected": "nontransparent trailing padding",
+      "findings": [
+        "fighters slot 20: nontransparent trailing padding",
+        "scene slot 20: nontransparent trailing padding",
+        "boxing.gif: canvas, number of frames or loop metadata differs from schedule"
+      ]
+    },
+    {
+      "stage": "negative_control_detected",
+      "at": "2026-12-01T03:52:43.488181+00:00",
+      "mutation": "extra-colors",
+      "expected": "256-color global RGB budget",
+      "findings": [
+        "Frame 0: incorrect scene_rgba_sha256",
+        "GIF frame 0: decoded content differs from exact 3x native cells",
+        "Scene and visible fighters exceed the 256-color global RGB budget",
+        "Colors outside the declared palette were decoded"
+      ]
+    },
+    {
+      "stage": "negative_control_detected",
+      "at": "2026-12-01T03:52:43.629717+00:00",
+      "mutation": "failed-gif-replay",
+      "expected": "decoded content differs",
+      "findings": [
+        "Frame 0: incorrect scene_rgba_sha256",
+        "GIF frame 0: decoded content differs from exact 3x native cells",
+        "Colors outside the declared palette were decoded"
+      ]
+    },
+    {
+      "stage": "negative_control_detected",
+      "at": "2026-12-01T03:52:43.641282+00:00",
+      "mutation": "missing-image",
+      "expected": "scene.png",
+      "findings": [
+        "[Errno 2] No such file or directory: '/var/folders/g4/njcmz2817szfcbzj2h6j483m0000gn/T/tmpngkodbkt/assets/scene.png'"
+      ]
+    },
+    {
+      "stage": "original_rechecked",
+      "at": "2026-12-01T03:52:43.757525+00:00"
+    }
+  ]
+}

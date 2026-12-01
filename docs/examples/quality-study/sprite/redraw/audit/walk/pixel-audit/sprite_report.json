@@ -1,0 +1,412 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "status": "pass",
+  "scope": "technical_checks_only_not_artistic_quality",
+  "artistic_status": "not_reviewed",
+  "preview_scale": 4,
+  "inputs": {
+    "spec": {
+      "path": "sprite-spec.json",
+      "sha256": "f7d3d34666930b84ea1b7e9016d386fe01fe2ca68342d7b0c5d1201a7b19e92b"
+    },
+    "sheet": {
+      "path": "rendered.png",
+      "sha256": "5c11e4447e49768823012ac26e63b5a65a01508a30cebb3bb36019975519de6c"
+    },
+    "profile": {
+      "path": "profile.json",
+      "sha256": "c52ca38146aad6b470bbdd8218d90dee23aee901df5ee405d8403596b0084172"
+    }
+  },
+  "name": "Meridian Post",
+  "contract": {
+    "schema_version": 1,
+    "name": "Meridian Post",
+    "logical_size": "256x128",
+    "scale": 4,
+    "max_colors": 29,
+    "alpha": "binary",
+    "transparent_rgb": "exact",
+    "allowed_palette": [
+      "#00000000",
+      "#242336FF",
+      "#274659FF",
+      "#292B41FF",
+      "#315D6AFF",
+      "#33324BFF",
+      "#378282FF",
+      "#405967FF",
+      "#42303DFF",
+      "#4B4260FF",
+      "#595469FF",
+      "#633E48FF",
+      "#63A68DFF",
+      "#65434AFF",
+      "#858190FF",
+      "#87523EFF",
+      "#955047FF",
+      "#976444FF",
+      "#B0CEB1FF",
+      "#BD7254FF",
+      "#CCA05EFF",
+      "#DD976CFF",
+      "#E5B482FF",
+      "#E9B564FF",
+      "#EAAD7AFF",
+      "#EFD189FF",
+      "#F5C98BFF",
+      "#FDF1C6FF",
+      "#FFDFA1FF",
+      "#FFE5AAFF"
+    ]
+  },
+  "layout": {
+    "frame_size": [
+      64,
+      64
+    ],
+    "columns": 4,
+    "rows": 2,
+    "margin": 0,
+    "spacing": 0,
+    "frame_count": 8,
+    "edge_margin": 2,
+    "sheet_logical_size": [
+      256,
+      128
+    ],
+    "order": "row_major",
+    "gutter": "alpha_zero",
+    "frame_origins": [
+      [
+        0,
+        0
+      ],
+      [
+        64,
+        0
+      ],
+      [
+        128,
+        0
+      ],
+      [
+        192,
+        0
+      ],
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        128,
+        64
+      ],
+      [
+        192,
+        64
+      ]
+    ]
+  },
+  "sheet_audit": {
+    "status": "pass",
+    "report": "sheet/report.json",
+    "outputs": {
+      "report": "sheet/report.json",
+      "overlay": "sheet/grid_overlay.png",
+      "grid_lines": "sheet/grid_lines.png",
+      "grid_detail": "sheet/grid_detail.png",
+      "logical_preview": "sheet/logical_preview.png",
+      "violation_mask": "sheet/violation_mask.png",
+      "correction_prompt": "sheet/correction_prompt.txt"
+    }
+  },
+  "checks": {
+    "frames": "checked",
+    "animations": "checked",
+    "rig": "not_declared"
+  },
+  "frames": [
+    {
+      "index": 0,
+      "slot": [
+        0,
+        0
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "visible_cells": 1210,
+      "bbox": [
+        8,
+        4,
+        45,
+        59
+      ],
+      "status": "pass"
+    },
+    {
+      "index": 1,
+      "slot": [
+        1,
+        0
+      ],
+      "origin": [
+        64,
+        0
+      ],
+      "visible_cells": 1197,
+      "bbox": [
+        8,
+        5,
+        45,
+        59
+      ],
+      "status": "pass"
+    },
+    {
+      "index": 2,
+      "slot": [
+        2,
+        0
+      ],
+      "origin": [
+        128,
+        0
+      ],
+      "visible_cells": 1188,
+      "bbox": [
+        8,
+        4,
+        45,
+        59
+      ],
+      "status": "pass"
+    },
+    {
+      "index": 3,
+      "slot": [
+        3,
+        0
+      ],
+      "origin": [
+        192,
+        0
+      ],
+      "visible_cells": 1209,
+      "bbox": [
+        8,
+        3,
+        45,
+        59
+      ],
+      "status": "pass"
+    },
+    {
+      "index": 4,
+      "slot": [
+        0,
+        1
+      ],
+      "origin": [
+        0,
+        64
+      ],
+      "visible_cells": 1240,
+      "bbox": [
+        8,
+        4,
+        45,
+        59
+      ],
+      "status": "pass"
+    },
+    {
+      "index": 5,
+      "slot": [
+        1,
+        1
+      ],
+      "origin": [
+        64,
+        64
+      ],
+      "visible_cells": 1205,
+      "bbox": [
+        8,
+        5,
+        45,
+        59
+      ],
+      "status": "pass"
+    },
+    {
+      "index": 6,
+      "slot": [
+        2,
+        1
+      ],
+      "origin": [
+        128,
+        64
+      ],
+      "visible_cells": 1184,
+      "bbox": [
+        8,
+        4,
+        45,
+        59
+      ],
+      "status": "pass"
+    },
+    {
+      "index": 7,
+      "slot": [
+        3,
+        1
+      ],
+      "origin": [
+        192,
+        64
+      ],
+      "visible_cells": 1219,
+      "bbox": [
+        8,
+        3,
+        45,
+        59
+      ],
+      "status": "pass"
+    }
+  ],
+  "animations": [
+    {
+      "id": "walk",
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "loop": true,
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "total_ms": 800,
+      "baseline_rows": [
+        59
+      ],
+      "preview_timing": {
+        "art": {
+          "format": "GIF",
+          "timing_resolution_ms": 10,
+          "rounding": "nearest_10ms_half_up_minimum_10ms",
+          "requested_frame_count": 8,
+          "requested_durations_ms": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "requested_total_ms": 800,
+          "requested_loop": true,
+          "scheduled_durations_ms": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "quantized": false,
+          "actual_frame_count": 8,
+          "actual_durations_ms": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "actual_total_ms": 800,
+          "actual_loop": true,
+          "actual_loop_extension": 0,
+          "coalesced_frames": false,
+          "source_frame_positions": [
+            [
+              0
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              7
+            ]
+          ],
+          "metadata_verified": true
+        }
+      }
+    }
+  ],
+  "rig": null,
+  "issues": [],
+  "outputs": {
+    "sprite_report": "sprite_report.json",
+    "layout_overlay": "layout_overlay.png",
+    "animation_previews": {
+      "walk": "animations/walk.gif"
+    }
+  },
+  "issue_counts": {
+    "fail": 0,
+    "review": 0,
+    "info": 0
+  },
+  "visual_review_required": [
+    "Watch each animation preview at native and enlarged size",
+    "Check silhouette, timing, weight and contact with the ground",
+    "Confirm the declared skeleton matches the intended anatomy or mechanism",
+    "Review parts listed as hidden, draw order and any colors a part gains while moving"
+  ]
+}

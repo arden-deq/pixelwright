@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "frame_size": [
+    256,
+    144
+  ],
+  "scale": 3,
+  "columns": 7,
+  "rows": 3,
+  "frame_count": 21,
+  "names": [
+    "00-guard",
+    "01-coil",
+    "01b-unfold",
+    "02-drive",
+    "02b-turn",
+    "03-straight",
+    "03b-fold",
+    "04-slip",
+    "04b-step-in",
+    "05-counter",
+    "06-roll",
+    "06b-rise",
+    "07-gather",
+    "07b-lift",
+    "08-hook",
+    "08b-follow",
+    "08c-return",
+    "09-recoil",
+    "09b-collect",
+    "10-release",
+    "11-reset"
+  ],
+  "durations_ms": [
+    150,
+    80,
+    50,
+    40,
+    40,
+    80,
+    50,
+    80,
+    50,
+    80,
+    70,
+    50,
+    90,
+    50,
+    80,
+    40,
+    40,
+    80,
+    50,
+    80,
+    110
+  ],
+  "loop": true,
+  "encoded_durations_ms": [
+    150,
+    80,
+    50,
+    40,
+    40,
+    80,
+    50,
+    80,
+    50,
+    80,
+    70,
+    50,
+    90,
+    50,
+    80,
+    40,
+    40,
+    80,
+    50,
+    80,
+    110
+  ],
+  "total_ms": 1440,
+  "poster_frame": 14,
+  "palette": [
+    "#000005",
+    "#010011",
+    "#030414",
+    "#050716",
+    "#060a19",
+    "#0c0714",
+    "#0d0c16",
+    "#0d0d1d",
+    "#101122",
+    "#120f1d",
+    "#121524",
+    "#150a18",
+    "#191b32",
+    "#1a101d",
+    "#1a1725",
+    "#1b2535",
+    "#1e3e46",
+    "#201c2a",
+    "#223140",
+    "#23243d",
+    "#251521",
+    "#27424a",
+    "#28364c",
+    "#292535",
+    "#2a1b26",
+    "#2b4255",
+    "#2c5255",
+    "#30324a",
+    "#345165",
+    "#366963",
+    "#372a41",
+    "#374a60",
+    "#393d55",
+    "#3b5d67",
+    "#3c1f28",
+    "#3d1723",
+    "#3d262d",
+    "#3e415b",
+    "#422f36",
+    "#458172",
+    "#475f74",
+    "#49272c",
+    "#513d3e",
+    "#513d46",
+    "#52282b",
+    "#533346",
+    "#565971",
+    "#577086",
+    "#595c65",
+    "#5a3030",
+    "#618789",
+    "#688297",
+    "#693934",
+    "#6a2a2c",
+    "#6a3631",
+    "#713e35",
+    "#714c48",
+    "#72504b",
+    "#733a31",
+    "#747889",
+    "#793f34",
+    "#7c6659",
+    "#803b31",
+    "#815061",
+    "#82453a",
+    "#834430",
+    "#8399a6",
+    "#894736",
+    "#934d3d",
+    "#96694e",
+    "#978873",
+    "#994735",
+    "#994d30",
+    "#9b4f3d",
+    "#9e523a",
+    "#a0543b",
+    "#a25a3f",
+    "#ac5738",
+    "#af5c3d",
+    "#b03635",
+    "#b26045",
+    "#b45f38",
+    "#b66241",
+    "#b76744",
+    "#b9a787",
+    "#bd6642",
+    "#c39363",
+    "#c46f48",
+    "#c86642",
+    "#c97148",
+    "#c9895e",
+    "#cf774c",
+    "#d07248",
+    "#d27b4e",
+    "#dbc49d",
+    "#dd7f51",
+    "#dd8757",
+    "#e28f55",
+    "#e2b37a",
+    "#e48858",
+    "#e4a774",
+    "#e59368",
+    "#eb9355",
+    "#ee9769",
+    "#f1dcb7",
+    "#f4d099",
+    "#f6a36a",
+    "#fab17f",
+    "#fbaf5f",
+    "#fcc17c",
+    "#fde0a8",
+    "#feefba",
+    "#fef5d6",
+    "#ffe0a4"
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "name": "00-guard",
+      "duration_ms": 150,
+      "origin": [
+        0,
+        0
+      ],
+      "fighters_rgba_sha256": "398d06cd70f997ee2071df6e1fca0d1d658d011a4e59a700f2ca4793d8be96f1",
+      "scene_rgba_sha256": "4023c0ba718bc9f16443ce65c5ee1bc1a74bd389019563590211d5a866c79b80"
+    },
+    {
+      "index": 1,
+      "name": "01-coil",
+      "duration_ms": 80,
+      "origin": [
+        256,
+        0
+      ],
+      "fighters_rgba_sha256": "d646cbd3419b8541a14059d25dad3f987eae93727d8c2a0c3d02aa1617a47642",
+      "scene_rgba_sha256": "ad164e93ef1192a86dd9f6725e6c62c17b3df2746f79af9e41c1210b53284bff"
+    },
+    {
+      "index": 2,
+      "name": "01b-unfold",
+      "duration_ms": 50,
+      "origin": [
+        512,
+        0
+      ],
+      "fighters_rgba_sha256": "f784eb2cda4db979e50aa73d3dcf00fc8f8dcedccfd8e8c09cb67f1ce2bce350",
+      "scene_rgba_sha256": "325bf3651781e25083804f7749ccf35af200bbb0009578185ee103391ff3882e"
+    },
+    {
+      "index": 3,
+      "name": "02-drive",
+      "duration_ms": 40,
+      "origin": [
+        768,
+        0
+      ],
+      "fighters_rgba_sha256": "6022f865a869537fd100d84b94bd3e19362c85a328c462daf08a7cda04f2ce49",
+      "scene_rgba_sha256": "ec0dcfabb8ae33b12039ea58515867e9f4ac0f9ab1c6a4a639e1a15238a312ad"
+    },
+    {
+      "index": 4,
+      "name": "02b-turn",
+      "duration_ms": 40,
+      "origin": [
+        1024,
+        0
+      ],
+      "fighters_rgba_sha256": "b2294e9bd9e08e6938218498091b0986d7dcb457a1792a8e7f881af172ae2782",
+      "scene_rgba_sha256": "d3b290dcb79580ca5f517254ceeb4f66314ce46f60378dcb4bf98b7db41edac2"
+    },
+    {
+      "index": 5,
+      "name": "03-straight",
+      "duration_ms": 80,
+      "origin": [
+        1280,
+        0
+      ],
+      "fighters_rgba_sha256": "bc3dc02324d6f70bd5147447e65471678b804ad8efcc42e43880ac67d0cc76e3",
+      "scene_rgba_sha256": "f47a9821d819129aae99d98f6780524d2b60c0813cce41ac6a490174f7249d7b"
+    },
+    {
+      "index": 6,
+      "name": "03b-fold",
+      "duration_ms": 50,
+      "origin": [
+        1536,
+        0
+      ],
+      "fighters_rgba_sha256": "3412af65650a940d661e3b79a033f1438b5342a7d7134016c9df5ecbaa3356f6",
+      "scene_rgba_sha256": "ebfb23def10df437b09339232766a42b7df99552a513db61bf2302beeadae6c3"
+    },
+    {
+      "index": 7,
+      "name": "04-slip",
+      "duration_ms": 80,
+      "origin": [
+        0,
+        144
+      ],
+      "fighters_rgba_sha256": "09212da5d45dad8f51a39bfa4d920cc5d497dead19ee69366bf3cfc1a7a9da80",
+      "scene_rgba_sha256": "00230ea91f11cd6db527d40e38abeb63f00e56c9ad27885551eab68a62386181"
+    },
+    {
+      "index": 8,
+      "name": "04b-step-in",
+      "duration_ms": 50,
+      "origin": [
+        256,
+        144
+      ],
+      "fighters_rgba_sha256": "9582489be8ceab79a53c855f976a8cfdf92ea7068555567f4f57136244a2471f",
+      "scene_rgba_sha256": "75e9e375203e6461136d2ba38159a3611c16f01285f9c75f91b3a8da68845b69"
+    },
+    {
+      "index": 9,
+      "name": "05-counter",
+      "duration_ms": 80,
+      "origin": [
+        512,
+        144
+      ],
+      "fighters_rgba_sha256": "d6e13907cc5ef9dbd94ea7c41208653acd6ddb9ec0b008044722f46dba3c7681",
+      "scene_rgba_sha256": "db1b6dc0f7002897281d7adca85c59e4d97ba8f94119a86a558481fb303edef4"
+    },
+    {
+      "index": 10,
+      "name": "06-roll",
+      "duration_ms": 70,
+      "origin": [
+        768,
+        144
+      ],
+      "fighters_rgba_sha256": "08a07d013a38917e12d063c3cb9755c90db0db10995bd54e3ce9e9b9fe10707d",
+      "scene_rgba_sha256": "c7241ee06e79b5991aac082550d369f2c1b42ea831d838cfb5dd074a45a6ba2d"
+    },
+    {
+      "index": 11,
+      "name": "06b-rise",
+      "duration_ms": 50,
+      "origin": [
+        1024,
+        144
+      ],
+      "fighters_rgba_sha256": "d252c1e6eacb0bd794ee9121748d9a67259ffdefcc4a9fe4d758ded886e7f079",
+      "scene_rgba_sha256": "2bf2d964d7342c227228ea9d92acb237ba57c21a4ecc86119be059a402851ee5"
+    },
+    {
+      "index": 12,
+      "name": "07-gather",
+      "duration_ms": 90,
+      "origin": [
+        1280,
+        144
+      ],
+      "fighters_rgba_sha256": "41182453d5948e4d8643bd06fed09d3acd845c1177c6e25a40d652fe87f5049d",
+      "scene_rgba_sha256": "04c550964e3e40957f23c5acbf321027dc35c2d854aff07a04a99cf244621a89"
+    },
+    {
+      "index": 13,
+      "name": "07b-lift",
+      "duration_ms": 50,
+      "origin": [
+        1536,
+        144
+      ],
+      "fighters_rgba_sha256": "191797b7117dec0ac8a8f64d9be48de704358ae84d0dbe01b4297acfe297ac35",
+      "scene_rgba_sha256": "be40ad940bc157e461796fc3b6a962b6fd7194508907cfacd47bb82b6a19f443"
+    },
+    {
+      "index": 14,
+      "name": "08-hook",
+      "duration_ms": 80,
+      "origin": [
+        0,
+        288
+      ],
+      "fighters_rgba_sha256": "02085cb550672164638dc8a01ecbbe7aea2a98fb70d254bd450509bd105ca478",
+      "scene_rgba_sha256": "487df464dacf28516984710dd3b28c977a1749e02c4b0cb928c99cf25b5da54e"
+    },
+    {
+      "index": 15,
+      "name": "08b-follow",
+      "duration_ms": 40,
+      "origin": [
+        256,
+        288
+      ],
+      "fighters_rgba_sha256": "f10c3ce8864632f15d0797ca50efad7ea726450fb1da368f7237d230dd7040a5",
+      "scene_rgba_sha256": "b8f5a54cd6944fe136d40e034ae6c4562aecf442616726be655a63fe40d4d110"
+    },
+    {
+      "index": 16,
+      "name": "08c-return",
+      "duration_ms": 40,
+      "origin": [
+        512,
+        288
+      ],
+      "fighters_rgba_sha256": "ecd4d173abbd5180c2f0879126894d553aa6bd69cc588b3e9ebcde8b5ec91c52",
+      "scene_rgba_sha256": "4a58f3ed185ec63c24aed74ae30e91fe18c8394b519b1e66fc69a0c6c19d47ab"
+    },
+    {
+      "index": 17,
+      "name": "09-recoil",
+      "duration_ms": 80,
+      "origin": [
+        768,
+        288
+      ],
+      "fighters_rgba_sha256": "7cba9a247d7fc1eee20f609ea5fef40e571c166a057dd388bdb19bcbfa9d8985",
+      "scene_rgba_sha256": "36a131bf66c5f64253c081c92ee157f2051fa040693553987bc5189f0ed729d0"
+    },
+    {
+      "index": 18,
+      "name": "09b-collect",
+      "duration_ms": 50,
+      "origin": [
+        1024,
+        288
+      ],
+      "fighters_rgba_sha256": "3e35a118ebb057fb311db850aa1a63f84dc5db085844a47001f3c1bd484b9d2c",
+      "scene_rgba_sha256": "11a6de764394528a46e75e1aa24f5a747461f9cfdc926bde3f128cc6032b1365"
+    },
+    {
+      "index": 19,
+      "name": "10-release",
+      "duration_ms": 80,
+      "origin": [
+        1280,
+        288
+      ],
+      "fighters_rgba_sha256": "752405be1e14496c6f35389e85a8dcfad8da2bf67734ccaedaaf882e7bd56a4f",
+      "scene_rgba_sha256": "fc98741b95608d717509f74726fb9c5f4c92b05a29c84d70fd70b14b2e782509"
+    },
+    {
+      "index": 20,
+      "name": "11-reset",
+      "duration_ms": 110,
+      "origin": [
+        1536,
+        288
+      ],
+      "fighters_rgba_sha256": "41d670556102f614d40586ff72bb39e41b3a20cc1b89dec8b1d37f0d9d8325da",
+      "scene_rgba_sha256": "eebae7755e5ff94c5b18240d1d3c1c5578f7d540bef48e4bc22f2feb4ec6fad2"
+    }
+  ]
+}

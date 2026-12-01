@@ -1,0 +1,244 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "status": "pass",
+  "scope": "technical_checks_only_not_artistic_quality",
+  "manifest": {
+    "path": "manifest.json",
+    "path_base": "manifest_directory",
+    "sha256": "ebc3277a2907282715cc4128df97fcddbf6325610f5679e0ce9a5ce161f643cd"
+  },
+  "profile": {
+    "path": "profile.json",
+    "path_base": "manifest_directory",
+    "sha256": "4af011f59d16e4d12f5025844646517b446b404186bc53acc14de7d706b63853"
+  },
+  "contract": {
+    "schema_version": 1,
+    "logical_size": "128x84",
+    "scale": 5,
+    "alpha": "opaque",
+    "max_colors": 15,
+    "allowed_palette": [
+      "#00000000",
+      "#152c36ff",
+      "#213e48ff",
+      "#345969ff",
+      "#557780ff",
+      "#83a698ff",
+      "#476c73ff",
+      "#80a39eff",
+      "#b3c5acff",
+      "#d9dbadff",
+      "#285453ff",
+      "#509382ff",
+      "#926e51ff",
+      "#c18d66ff",
+      "#f7bc6bff",
+      "#fff0ccff"
+    ],
+    "transparent_rgb": "exact"
+  },
+  "composition": {
+    "order": "bottom_to_top",
+    "coordinates": "integer_logical_cells",
+    "alpha": "binary_overwrite",
+    "resize_filter": "nearest_neighbor",
+    "hidden_layers_audited": true,
+    "declared_input_pixels": 1344000
+  },
+  "results": [
+    {
+      "id": "sky",
+      "index": 0,
+      "image": "sky.png",
+      "visible": true,
+      "position": [
+        0,
+        0
+      ],
+      "logical_size": [
+        128,
+        84
+      ],
+      "status": "pass",
+      "report": "layers/0000/qa/report.json",
+      "outputs": {
+        "report": "layers/0000/qa/report.json",
+        "overlay": "layers/0000/qa/grid_overlay.png",
+        "grid_lines": "layers/0000/qa/grid_lines.png",
+        "grid_detail": "layers/0000/qa/grid_detail.png",
+        "logical_preview": "layers/0000/qa/logical_preview.png",
+        "violation_mask": "layers/0000/qa/violation_mask.png",
+        "correction_prompt": "layers/0000/qa/correction_prompt.txt"
+      },
+      "source_sha256": "8d29836ea4535420881703b8d98f0f85704e9e21c3917f3ce272f640b436523c",
+      "report_sha256": "5686df0a0d9f9b4c92b5c0c0a8051dcf4b4ba376aebe960ca99e965c2e7a5009"
+    },
+    {
+      "id": "terrain",
+      "index": 1,
+      "image": "terrain.png",
+      "visible": true,
+      "position": [
+        0,
+        0
+      ],
+      "logical_size": [
+        128,
+        84
+      ],
+      "status": "pass",
+      "report": "layers/0001/qa/report.json",
+      "outputs": {
+        "report": "layers/0001/qa/report.json",
+        "overlay": "layers/0001/qa/grid_overlay.png",
+        "grid_lines": "layers/0001/qa/grid_lines.png",
+        "grid_detail": "layers/0001/qa/grid_detail.png",
+        "logical_preview": "layers/0001/qa/logical_preview.png",
+        "violation_mask": "layers/0001/qa/violation_mask.png",
+        "correction_prompt": "layers/0001/qa/correction_prompt.txt"
+      },
+      "source_sha256": "dccc0b14a40cb1a48b53a06ab4451c595d42a75db493e990aa28641e2c72c43a",
+      "report_sha256": "52198661016fdc63ad740da083e73fba0714d63401f0d8f0405add82ff6823cf"
+    },
+    {
+      "id": "architecture",
+      "index": 2,
+      "image": "architecture.png",
+      "visible": true,
+      "position": [
+        0,
+        0
+      ],
+      "logical_size": [
+        128,
+        84
+      ],
+      "status": "pass",
+      "report": "layers/0002/qa/report.json",
+      "outputs": {
+        "report": "layers/0002/qa/report.json",
+        "overlay": "layers/0002/qa/grid_overlay.png",
+        "grid_lines": "layers/0002/qa/grid_lines.png",
+        "grid_detail": "layers/0002/qa/grid_detail.png",
+        "logical_preview": "layers/0002/qa/logical_preview.png",
+        "violation_mask": "layers/0002/qa/violation_mask.png",
+        "correction_prompt": "layers/0002/qa/correction_prompt.txt"
+      },
+      "source_sha256": "acf80474c8dc361296bc897019995e02f4eaafb84e2409017fe3058aae9f8a22",
+      "report_sha256": "83b1f351dfc7c163e0ed8920aa2be0b841010ab9a1115758b09118023e684326"
+    },
+    {
+      "id": "subject",
+      "index": 3,
+      "image": "subject.png",
+      "visible": false,
+      "position": [
+        0,
+        0
+      ],
+      "logical_size": [
+        128,
+        84
+      ],
+      "status": "pass",
+      "report": "layers/0003/qa/report.json",
+      "outputs": {
+        "report": "layers/0003/qa/report.json",
+        "overlay": "layers/0003/qa/grid_overlay.png",
+        "grid_lines": "layers/0003/qa/grid_lines.png",
+        "grid_detail": "layers/0003/qa/grid_detail.png",
+        "logical_preview": "layers/0003/qa/logical_preview.png",
+        "violation_mask": "layers/0003/qa/violation_mask.png",
+        "correction_prompt": "layers/0003/qa/correction_prompt.txt"
+      },
+      "source_sha256": "78e280bfce9de1c1009754920d110bbb1e06742f7dfc9d9c43ccbd21f2281e7f",
+      "report_sha256": "5569a61566ab99557ab89e0f66db5e070734bcc2b63405d06a2df48af420ecc0"
+    },
+    {
+      "id": "foreground",
+      "index": 4,
+      "image": "foreground.png",
+      "visible": true,
+      "position": [
+        0,
+        0
+      ],
+      "logical_size": [
+        128,
+        84
+      ],
+      "status": "pass",
+      "report": "layers/0004/qa/report.json",
+      "outputs": {
+        "report": "layers/0004/qa/report.json",
+        "overlay": "layers/0004/qa/grid_overlay.png",
+        "grid_lines": "layers/0004/qa/grid_lines.png",
+        "grid_detail": "layers/0004/qa/grid_detail.png",
+        "logical_preview": "layers/0004/qa/logical_preview.png",
+        "violation_mask": "layers/0004/qa/violation_mask.png",
+        "correction_prompt": "layers/0004/qa/correction_prompt.txt"
+      },
+      "source_sha256": "31218041fa02d6414d05f95b4f4f8ea743d95922e4d568979cc9fc7166423a67",
+      "report_sha256": "a0a1973ae8a38cc62f284b3504e2642cb75ce44f26a4f78039b9bb31e54d24a5"
+    }
+  ],
+  "final": {
+    "status": "pass",
+    "report": "final/report.json",
+    "outputs": {
+      "report": "final/report.json",
+      "overlay": "final/grid_overlay.png",
+      "grid_lines": "final/grid_lines.png",
+      "grid_detail": "final/grid_detail.png",
+      "logical_preview": "final/logical_preview.png",
+      "violation_mask": "final/violation_mask.png",
+      "correction_prompt": "final/correction_prompt.txt"
+    },
+    "source_sha256": "420d3586bc20e92bdde38cb113a8a012760b22d017ac02b9fedada89241f0c9c",
+    "report_sha256": "c7d160125339e0300002d084888e10847112a7900176c2d5f704e5dd82d44d41",
+    "acceptance_mode": "strict_final_contract",
+    "accepted": true,
+    "artifacts": {
+      "native": {
+        "path": "native.png",
+        "width": 128,
+        "height": 84,
+        "sha256": "68344caa26448cab37bf3ea0533791f0d6e5dbc72f195580b5cd4685fdee774b",
+        "decoded_rgba_sha256": "2240d9a9b616aebb9a184d437ec201e4b264579c9e3073177584744c97a3f303"
+      },
+      "rendered": {
+        "path": "rendered.png",
+        "width": 640,
+        "height": 420,
+        "sha256": "420d3586bc20e92bdde38cb113a8a012760b22d017ac02b9fedada89241f0c9c",
+        "decoded_rgba_sha256": "b176e9aa00f9d94054327c5c92ab7b07483cccaf63c3489dc07c90ce3b3feaa7"
+      }
+    }
+  },
+  "outputs": {
+    "native": "native.png",
+    "rendered": "rendered.png"
+  },
+  "input_integrity": {
+    "manifest": {
+      "source_path": "manifest.json",
+      "source_path_base": "manifest_directory",
+      "sha256_before": "ebc3277a2907282715cc4128df97fcddbf6325610f5679e0ce9a5ce161f643cd",
+      "sha256_after": "ebc3277a2907282715cc4128df97fcddbf6325610f5679e0ce9a5ce161f643cd",
+      "unchanged_during_checks": true,
+      "check_count": 3
+    },
+    "profile": {
+      "source_path": "profile.json",
+      "source_path_base": "manifest_directory",
+      "sha256_before": "4af011f59d16e4d12f5025844646517b446b404186bc53acc14de7d706b63853",
+      "sha256_after": "4af011f59d16e4d12f5025844646517b446b404186bc53acc14de7d706b63853",
+      "unchanged_during_checks": true,
+      "check_count": 3
+    }
+  },
+  "issues": []
+}

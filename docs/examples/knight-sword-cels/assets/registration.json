@@ -1,0 +1,722 @@
+[
+  {
+    "name": "00-watch",
+    "scale": 0.09371554575523708,
+    "translation": [
+      61.62183020948178,
+      35.84674751929434
+    ],
+    "bounds": [
+      92,
+      38,
+      180,
+      129
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          180.17,
+          50.56
+        ],
+        "nearest_opaque_cell_distance": 1.25
+      },
+      "base": {
+        "xy": [
+          139.12,
+          76.43
+        ],
+        "nearest_opaque_cell_distance": 0.44
+      }
+    }
+  },
+  {
+    "name": "00c-bend",
+    "scale": 0.0934695837175071,
+    "translation": [
+      65.62637678175693,
+      36.838990454538006
+    ],
+    "bounds": [
+      96,
+      44,
+      176,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          176.2,
+          43.19
+        ],
+        "nearest_opaque_cell_distance": 1.45
+      },
+      "base": {
+        "xy": [
+          141.43,
+          74.41
+        ],
+        "nearest_opaque_cell_distance": 0.6
+      }
+    }
+  },
+  {
+    "name": "01-draw",
+    "scale": 0.09020386711595359,
+    "translation": [
+      69.37037204820834,
+      39.517763820974054
+    ],
+    "bounds": [
+      99,
+      41,
+      162,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          161.38,
+          40.15
+        ],
+        "nearest_opaque_cell_distance": 0.93
+      },
+      "base": {
+        "xy": [
+          138.11,
+          70.19
+        ],
+        "nearest_opaque_cell_distance": 0.21
+      }
+    }
+  },
+  {
+    "name": "01a-gather",
+    "scale": 0.08188454466164151,
+    "translation": [
+      77.2938242532429,
+      13.95221475039368
+    ],
+    "bounds": [
+      92,
+      22,
+      148,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          136.58,
+          21.73
+        ],
+        "nearest_opaque_cell_distance": 0.5
+      },
+      "base": {
+        "xy": [
+          123.23,
+          64.72
+        ],
+        "nearest_opaque_cell_distance": 0.36
+      }
+    }
+  },
+  {
+    "name": "01b-upright",
+    "scale": 0.0824053440476543,
+    "translation": [
+      74.83964460116175,
+      13.467707645188682
+    ],
+    "bounds": [
+      89,
+      26,
+      149,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          112.99,
+          25.42
+        ],
+        "nearest_opaque_cell_distance": 0.58
+      },
+      "base": {
+        "xy": [
+          115.71,
+          61.76
+        ],
+        "nearest_opaque_cell_distance": 0.38
+      }
+    }
+  },
+  {
+    "name": "01c-over",
+    "scale": 0.08116934681140824,
+    "translation": [
+      68.37613661003063,
+      27.457147138928306
+    ],
+    "bounds": [
+      79,
+      32,
+      152,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          78.28,
+          30.62
+        ],
+        "nearest_opaque_cell_distance": 1.55
+      },
+      "base": {
+        "xy": [
+          100.28,
+          57.81
+        ],
+        "nearest_opaque_cell_distance": 0.33
+      }
+    }
+  },
+  {
+    "name": "02-wind",
+    "scale": 0.08923719130324333,
+    "translation": [
+      46.34044820994153,
+      40.47670622718263
+    ],
+    "bounds": [
+      63,
+      43,
+      155,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          62.31,
+          42.71
+        ],
+        "nearest_opaque_cell_distance": 0.75
+      },
+      "base": {
+        "xy": [
+          93.73,
+          58.95
+        ],
+        "nearest_opaque_cell_distance": 0.28
+      }
+    }
+  },
+  {
+    "name": "03-crest",
+    "scale": 0.07109919470266582,
+    "translation": [
+      65.31163656079966,
+      57.687507713226196
+    ],
+    "bounds": [
+      69,
+      60,
+      156,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          67.94,
+          68.49
+        ],
+        "nearest_opaque_cell_distance": 1.17
+      },
+      "base": {
+        "xy": [
+          112.24,
+          72.62
+        ],
+        "nearest_opaque_cell_distance": 0.45
+      }
+    }
+  },
+  {
+    "name": "03b-clean",
+    "scale": 0.081197276393068,
+    "translation": [
+      59.69796192253855,
+      49.42666913479336
+    ],
+    "bounds": [
+      80,
+      54,
+      155,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          79.67,
+          56.41
+        ],
+        "nearest_opaque_cell_distance": 0.52
+      },
+      "base": {
+        "xy": [
+          117.75,
+          65.67
+        ],
+        "nearest_opaque_cell_distance": 0.41
+      }
+    }
+  },
+  {
+    "name": "04-rise",
+    "scale": 0.09530160407450054,
+    "translation": [
+      58.89300019034199,
+      33.60309432142496
+    ],
+    "bounds": [
+      92,
+      36,
+      156,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          92.25,
+          35.51
+        ],
+        "nearest_opaque_cell_distance": 0.9
+      },
+      "base": {
+        "xy": [
+          128.08,
+          54.09
+        ],
+        "nearest_opaque_cell_distance": 0.12
+      }
+    }
+  },
+  {
+    "name": "04b-turn",
+    "scale": 0.08581004216727665,
+    "translation": [
+      78.83710601317503,
+      0.8856070442559627
+    ],
+    "bounds": [
+      88,
+      5,
+      156,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          105.01,
+          5.0
+        ],
+        "nearest_opaque_cell_distance": 0.01
+      },
+      "base": {
+        "xy": [
+          127.23,
+          41.56
+        ],
+        "nearest_opaque_cell_distance": 0.5
+      }
+    }
+  },
+  {
+    "name": "04c-apex",
+    "scale": 0.08611081103497902,
+    "translation": [
+      77.99191062856207,
+      19.63926998557666
+    ],
+    "bounds": [
+      93,
+      22,
+      155,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          146.54,
+          20.84
+        ],
+        "nearest_opaque_cell_distance": 1.27
+      },
+      "base": {
+        "xy": [
+          143.35,
+          61.06
+        ],
+        "nearest_opaque_cell_distance": 0.35
+      }
+    }
+  },
+  {
+    "name": "05-crown",
+    "scale": 0.094135713821717,
+    "translation": [
+      61.48927899784209,
+      33.64052189860068
+    ],
+    "bounds": [
+      93,
+      35,
+      173,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          172.29,
+          34.3
+        ],
+        "nearest_opaque_cell_distance": 0.76
+      },
+      "base": {
+        "xy": [
+          152.05,
+          64.71
+        ],
+        "nearest_opaque_cell_distance": 0.3
+      }
+    }
+  },
+  {
+    "name": "05b-flash",
+    "scale": 0.08602523269015012,
+    "translation": [
+      66.66314249146305,
+      44.86732242903318
+    ],
+    "bounds": [
+      77,
+      53,
+      192,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          191.66,
+          55.45
+        ],
+        "nearest_opaque_cell_distance": 0.86
+      },
+      "base": {
+        "xy": [
+          150.8,
+          72.4
+        ],
+        "nearest_opaque_cell_distance": 0.45
+      }
+    }
+  },
+  {
+    "name": "06-streak",
+    "scale": 0.08168466179752952,
+    "translation": [
+      69.90946332156176,
+      47.96881549685072
+    ],
+    "bounds": [
+      77,
+      51,
+      192,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          192.44,
+          67.25
+        ],
+        "nearest_opaque_cell_distance": 1.46
+      },
+      "base": {
+        "xy": [
+          145.71,
+          72.39
+        ],
+        "nearest_opaque_cell_distance": 0.49
+      }
+    }
+  },
+  {
+    "name": "06b-pass",
+    "scale": 0.0788738152323347,
+    "translation": [
+      76.93469247566642,
+      52.255777778938324
+    ],
+    "bounds": [
+      85,
+      56,
+      192,
+      129
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          192.25,
+          103.92
+        ],
+        "nearest_opaque_cell_distance": 1.25
+      },
+      "base": {
+        "xy": [
+          146.11,
+          96.98
+        ],
+        "nearest_opaque_cell_distance": 0.11
+      }
+    }
+  },
+  {
+    "name": "06c-trail",
+    "scale": 0.08165216665480253,
+    "translation": [
+      74.10478917740372,
+      51.26713734462798
+    ],
+    "bounds": [
+      84,
+      57,
+      190,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          189.72,
+          112.42
+        ],
+        "nearest_opaque_cell_distance": 0.84
+      },
+      "base": {
+        "xy": [
+          150.45,
+          99.03
+        ],
+        "nearest_opaque_cell_distance": 0.45
+      }
+    }
+  },
+  {
+    "name": "07-fall",
+    "scale": 0.08107380659568468,
+    "translation": [
+      72.80404438250245,
+      51.81773612090818
+    ],
+    "bounds": [
+      84,
+      58,
+      190,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          190.28,
+          116.43
+        ],
+        "nearest_opaque_cell_distance": 1.35
+      },
+      "base": {
+        "xy": [
+          150.23,
+          100.62
+        ],
+        "nearest_opaque_cell_distance": 0.44
+      }
+    }
+  },
+  {
+    "name": "07d-long",
+    "scale": 0.08513029264317556,
+    "translation": [
+      77.51211769145063,
+      49.999088427133074
+    ],
+    "bounds": [
+      86,
+      58,
+      200,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          199.84,
+          126.02
+        ],
+        "nearest_opaque_cell_distance": 0.84
+      },
+      "base": {
+        "xy": [
+          157.45,
+          101.76
+        ],
+        "nearest_opaque_cell_distance": 0.51
+      }
+    }
+  },
+  {
+    "name": "08-low",
+    "scale": 0.08116934681140824,
+    "translation": [
+      76.81448284639498,
+      48.56117730989445
+    ],
+    "bounds": [
+      92,
+      53,
+      187,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          186.88,
+          117.39
+        ],
+        "nearest_opaque_cell_distance": 0.96
+      },
+      "base": {
+        "xy": [
+          138.1,
+          101.24
+        ],
+        "nearest_opaque_cell_distance": 0.26
+      }
+    }
+  },
+  {
+    "name": "08b-settle",
+    "scale": 0.08646292558532921,
+    "translation": [
+      71.98773569895819,
+      43.83401829845073
+    ],
+    "bounds": [
+      98,
+      46,
+      183,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          183.09,
+          106.61
+        ],
+        "nearest_opaque_cell_distance": 1.25
+      },
+      "base": {
+        "xy": [
+          135.45,
+          94.59
+        ],
+        "nearest_opaque_cell_distance": 0.61
+      }
+    }
+  },
+  {
+    "name": "09-recover",
+    "scale": 0.09237906489545585,
+    "translation": [
+      65.86348081229437,
+      37.45234668860327
+    ],
+    "bounds": [
+      94,
+      39,
+      181,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          181.15,
+          90.85
+        ],
+        "nearest_opaque_cell_distance": 1.16
+      },
+      "base": {
+        "xy": [
+          134.87,
+          84.84
+        ],
+        "nearest_opaque_cell_distance": 0.2
+      }
+    }
+  },
+  {
+    "name": "09b-level",
+    "scale": 0.0954958330886357,
+    "translation": [
+      62.266391865850544,
+      34.841108574605215
+    ],
+    "bounds": [
+      93,
+      37,
+      183,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          182.5,
+          67.12
+        ],
+        "nearest_opaque_cell_distance": 0.51
+      },
+      "base": {
+        "xy": [
+          137.04,
+          77.43
+        ],
+        "nearest_opaque_cell_distance": 0.43
+      }
+    }
+  },
+  {
+    "name": "10-return",
+    "scale": 0.09205160294369914,
+    "translation": [
+      62.609737189110405,
+      38.23711949751265
+    ],
+    "bounds": [
+      93,
+      41,
+      179,
+      130
+    ],
+    "blade": {
+      "tip": {
+        "xy": [
+          178.96,
+          56.92
+        ],
+        "nearest_opaque_cell_distance": 0.97
+      },
+      "base": {
+        "xy": [
+          136.99,
+          78.92
+        ],
+        "nearest_opaque_cell_distance": 0.08
+      }
+    }
+  }
+]

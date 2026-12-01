@@ -1,0 +1,27 @@
+{
+  "reviewer": "Codex visual inspection",
+  "scope": "Native-resolution composition and its nearest-neighbor presentation, bound to logical dimensions and decoded RGBA8 bytes",
+  "reviews": [
+    {
+      "kind": "viaduct",
+      "size": [120, 76],
+      "native_rgba_sha256": "1315466bd8447108dea7e7e31849afa35b4dcaaff58107a5a5e837f7b1651ba5",
+      "status": "accepted",
+      "observations": "앞 소나무를 오른쪽 가장자리로 옮겨 기관차의 굴뚝, 밝은 운전실, 석탄차를 한 줄로 읽을 수 있다. 바퀴가 철로 위에 놓이고 교각 사이로 물과 반사가 보인다. 바퀴 연결봉은 작은 크기에서 한 줄로 단순화된다."
+    },
+    {
+      "kind": "observatory",
+      "size": [152, 92],
+      "native_rgba_sha256": "a41bd9a8e184e59d1c1c8d7428361bca27a63d9060a1a9c6da395a77ce6915b0",
+      "status": "accepted",
+      "observations": "왼쪽 전경 나무 끝과 달 사이에 하늘이 보인다. 수신 접시의 청록 면, 비스듬한 살, 받침이 구분되고 받침이 옥상에 붙어 있다. 절벽은 수면 앞으로 돌출되어 기단과 구분된다."
+    },
+    {
+      "kind": "harbor",
+      "size": [128, 84],
+      "native_rgba_sha256": "17a6c6793bdf983cd469bbd8892800269cb1ca6f3c66a03d4665f416483ef028",
+      "status": "accepted",
+      "observations": "왼쪽 크레인 줄이 비행선 중앙 별 문양과 떨어져 있다. 기낭의 리브, 아래쪽 객실 창, 오른쪽으로 내려가는 계류줄을 따라갈 수 있다. 교각의 사선 버팀대는 객실 아래 수면과 구분된다."
+    }
+  ]
+}

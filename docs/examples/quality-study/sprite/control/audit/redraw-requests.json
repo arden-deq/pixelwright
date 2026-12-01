@@ -1,0 +1,71 @@
+{
+  "walk": {
+    "prompt": "Create new 2D pixel artwork for Meridian Post: A kingfisher-feathered map courier in a teal coat, brass compass and leather boots.\nThe attached selected 2D design is the authority for identity, proportions, colors and details. No 3D model, skeleton, mesh or real-world anatomy is required. Use the object's own visible parts.\nState: walk. Eight-frame rightward march on one floor, each sole planted over half a cycle.\nOne transparent PNG sheet, 4 columns by 2 rows, row-major. Every slot is the same 64x64 logical canvas and the SAME camera and pixel scale. Do not fit, zoom or recenter individual poses. No labels, grid lines, shadows on a backdrop or extra objects. Keep unused final slots transparent. Make stepped pixel contours and deliberate color clusters.\nShared visible RGBA palette: #242336FF, #274659FF, #292B41FF, #315D6AFF, #33324BFF, #378282FF, #405967FF, #42303DFF, #4B4260FF, #595469FF, #633E48FF, #63A68DFF, #65434AFF, #858190FF, #87523EFF, #955047FF, #976444FF, #B0CEB1FF, #BD7254FF, #CCA05EFF, #DD976CFF, #E5B482FF, #E9B564FF, #EAAD7AFF, #EFD189FF, #F5C98BFF, #FDF1C6FF, #FFDFA1FF, #FFE5AAFF.\nPreserve each part's size, characteristic shape, markings and attachment; redraw convincing motion, including weight, contact, anticipation and recovery where relevant.\nPart head: Cap, upper map tube, feather, hair and face above the jaw\nPart gear: Articulated body, uniform, gear, arms and legs below the jaw\nPart compass: Brass dial rim, inset and cream needle\nPart near_sole: Warm brown outsole contact strip on the near boot\nPart far_sole: Cool charcoal outsole contact strip on the far boot\nVisible feature eye: Single pale glint in the visible eye\nVisible feature pin: Center of the chest-mounted compass\nVisible feature near_toe: Leading end of the near outsole\nVisible feature far_toe: Leading end of the far outsole\nMove feature pin relative to eye; whole-object translation alone is insufficient.\nKeep the selected reference's compass_needle motif at pin, in a [5, 5] cell window starting at offset [-2, -2].\nKeep the selected reference's eye_and_nose motif at eye, in a [5, 5] cell window starting at offset [-2, -2].\nKeep the bottom visible cell on logical row 59 (tolerance 0 cells) in every pose.\nPlanted contact rules in logical cells: [{\"landmark\": \"near_toe\", \"frames\": [0, 1, 2, 3, 4], \"max_drift\": 0, \"ground_y\": 59, \"max_ground_error\": 0}, {\"landmark\": \"far_toe\", \"frames\": [4, 5, 6, 7, 0], \"max_drift\": 0, \"ground_y\": 59, \"max_ground_error\": 0}]. Root displacement per pose: [[0, 0], [3, 0], [6, 0], [9, 0], [12, 0], [15, 0], [18, 0], [21, 0]].\nOne loop advances the root by [24, 0] cells.\nPose constraint in native cells (y increases downward): {\"id\": \"far_toe_clearance\", \"landmark\": \"far_toe\", \"axis\": \"y\", \"operation\": \"position\", \"frames\": [2], \"minimum\": 51, \"maximum\": 54}.\nPose constraint in native cells (y increases downward): {\"id\": \"near_toe_clearance\", \"landmark\": \"near_toe\", \"axis\": \"y\", \"operation\": \"position\", \"frames\": [6], \"minimum\": 51, \"maximum\": 54}.\nFrame 0 (100 ms): Near boot lands in front; the far toe finishes support.\nFrame 1 (100 ms): Near knee loads; far heel lifts.\nFrame 2 (100 ms): Far boot passes beneath the cape.\nFrame 3 (100 ms): Far leg extends; near boot leaves behind the hips.\nFrame 4 (100 ms): Far foot lands in front; the near toe finishes support.\nFrame 5 (100 ms): Far knee loads; near heel lifts.\nFrame 6 (100 ms): Near boot passes beneath the cape.\nFrame 7 (100 ms): Near leg extends before stepping back into frame zero.\nThe last frame must continue naturally into the first, without a duplicated endpoint.\n",
+    "findings": [
+      {
+        "code": "GROUND_LINE_MISMATCH",
+        "severity": "fail",
+        "detail": "The bottom visible cell misses the fixed frame-space ground line.",
+        "bottom_y": 57,
+        "y": 59,
+        "max_error": 0,
+        "state": "walk",
+        "frame": 1
+      },
+      {
+        "code": "IDENTITY_PATCH_CHANGED",
+        "severity": "fail",
+        "detail": "The reference motif changed at its observed landmark.",
+        "patch": "compass_needle",
+        "metrics": {
+          "landmark": "pin",
+          "min_match": 1,
+          "compared_cells": 25,
+          "matched_cells": 21,
+          "match": 0.84,
+          "status": "fail"
+        },
+        "state": "walk",
+        "frame": 2
+      },
+      {
+        "code": "CONTACT_SLIDING",
+        "severity": "fail",
+        "detail": "Contact point slides in the declared movement coordinate system.",
+        "state": "walk",
+        "landmark": "near_toe",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "drift": 2.8284271247461903
+      },
+      {
+        "code": "CONTACT_GROUND_MISMATCH",
+        "severity": "fail",
+        "detail": "Contact point leaves the declared ground height.",
+        "state": "walk",
+        "landmark": "near_toe",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "error": 2.0
+      },
+      {
+        "code": "ART_NOT_REVIEWED",
+        "severity": "review",
+        "detail": "Review identity, contours, timing, contact and intended movement separately.",
+        "state": "walk"
+      }
+    ],
+    "raw_sha256": "71b7845b71cc3057ee7d739c9d2430200467c7a36cc6ff8c2d61a375fa70d13e",
+    "new_observations_required_after_replacement": true
+  }
+}

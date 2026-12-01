@@ -1,0 +1,188 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "scope": "technical_checks_only_not_artistic_quality",
+  "status": "pass",
+  "input_size": {
+    "width": 640,
+    "height": 420
+  },
+  "logical_size": {
+    "width": 128,
+    "height": 84
+  },
+  "cell_size": {
+    "width": 5,
+    "height": 5
+  },
+  "strict_grid": true,
+  "acceptance": "exact",
+  "provenance": {
+    "source_sha256": "809d09e667086f8e41e427091369835644b75789bd0b8d30283c3225a06eb9f0",
+    "decoded_rgba_sha256": "45bfb6078285def3783ebcc6fabe4fe262dfdb6682d09c8663575dfba63033a7",
+    "sample_scope": "decoded_rgba8_without_exif_or_color_management",
+    "transparent_rgb": "exact",
+    "source_path": "subject.png",
+    "source_path_base": "manifest_directory",
+    "source_sha256_after_audit": "809d09e667086f8e41e427091369835644b75789bd0b8d30283c3225a06eb9f0",
+    "profile_path": "layers/0003/profile.json",
+    "profile_path_base": "output_directory",
+    "profile_sha256": "3062bd1a1045688fb8ccf0a4b33b82f2cda51750d4787a6745428181e8841909",
+    "pinned_sha256": "809d09e667086f8e41e427091369835644b75789bd0b8d30283c3225a06eb9f0"
+  },
+  "settings": {
+    "difference_tolerance_per_channel": 0,
+    "minimum_grid_score": 100.0,
+    "maximum_source_rgb_colors": 15,
+    "strict_alpha": true,
+    "transparent_rgb": "exact"
+  },
+  "metrics": {
+    "grid_score": 100.0,
+    "grid_measurable": true,
+    "square_cell_geometry": true,
+    "uniform_rgba_cells": 10752,
+    "nonuniform_rgba_cells": 0,
+    "uniform_rgba_cell_fraction": 1.0,
+    "off_grid_source_pixels": 0,
+    "off_grid_logical_cells": 0,
+    "total_logical_cells": 10752,
+    "visible_rgb_colors_source": 7,
+    "visible_rgb_colors_logical_preview": 7,
+    "partial_alpha_source_pixels": 0,
+    "possible_color_isolated_logical_pixels": 8,
+    "outside_palette_source_pixels": 0
+  },
+  "worst_cells": [],
+  "nonuniform_rgba_cell_samples": [],
+  "nonuniform_rgba_cell_samples_truncated": false,
+  "violation_mask": {
+    "file": "violation_mask.png",
+    "coordinate_space": "logical_grid",
+    "encoding": "0=uniform,255=nonuniform",
+    "width": 128,
+    "height": 84
+  },
+  "possible_isolated_pixels_sample": [
+    {
+      "x": 57,
+      "y": 24
+    },
+    {
+      "x": 87,
+      "y": 25
+    },
+    {
+      "x": 88,
+      "y": 32
+    },
+    {
+      "x": 69,
+      "y": 34
+    },
+    {
+      "x": 65,
+      "y": 40
+    },
+    {
+      "x": 65,
+      "y": 49
+    },
+    {
+      "x": 69,
+      "y": 49
+    },
+    {
+      "x": 73,
+      "y": 49
+    }
+  ],
+  "issues": [
+    {
+      "code": "COLOR_ISOLATION_CANDIDATES",
+      "severity": "info",
+      "detail": "8 logical pixels have no immediately adjacent pixel of exactly the same RGBA color. They may be intentional."
+    }
+  ],
+  "visual_review_required": [
+    "Recognizable silhouette at logical resolution",
+    "Intentional pixel clusters, shading, and outline design",
+    "Anatomy, props, anatomy of motion, and style consistency",
+    "Check if any grid projection loses important facial or object detail"
+  ],
+  "geometry": {
+    "status": "pass",
+    "rendered_size": {
+      "width": 640,
+      "height": 420
+    },
+    "logical_size": {
+      "width": 128,
+      "height": 84
+    },
+    "expected_render_size": {
+      "width": 640,
+      "height": 420
+    },
+    "scale_x": 5.0,
+    "scale_y": 5.0,
+    "exact_integer_division": true,
+    "square_logical_pixel": true,
+    "integer_scale": 5,
+    "issues": []
+  },
+  "outside_palette_sample": [],
+  "artistic_status": "not_reviewed",
+  "contract": {
+    "schema_version": 1,
+    "logical_size": "128x84",
+    "scale": 5,
+    "alpha": "binary",
+    "max_colors": 15,
+    "allowed_palette": [
+      "#00000000",
+      "#152c36ff",
+      "#213e48ff",
+      "#345969ff",
+      "#557780ff",
+      "#83a698ff",
+      "#476c73ff",
+      "#80a39eff",
+      "#b3c5acff",
+      "#d9dbadff",
+      "#285453ff",
+      "#509382ff",
+      "#926e51ff",
+      "#c18d66ff",
+      "#f7bc6bff",
+      "#fff0ccff"
+    ],
+    "transparent_rgb": "exact"
+  },
+  "grid_preview": {
+    "sampled": false,
+    "logical_cell_step": {
+      "x": 1,
+      "y": 1
+    },
+    "spacing_px": {
+      "x": 5,
+      "y": 5
+    },
+    "outer_boundary": "right/bottom lie outside the half-open source canvas",
+    "detail": {
+      "file": "grid_detail.png",
+      "logical_box_half_open": [
+        52,
+        30,
+        76,
+        54
+      ],
+      "source_pixel_zoom": 3,
+      "gutter_px": 2,
+      "focus": "canvas_center"
+    }
+  },
+  "acceptance_mode": "strict_layer_contract"
+}

@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "name": "Meridian Post",
+  "frame_size": "64x64",
+  "scale": 4,
+  "description": "A kingfisher-feathered map courier in a teal coat, brass compass and leather boots. The courier carries a coral dispatch pennant on a short brass rod.",
+  "max_colors": 33,
+  "derivation": {
+    "mode": "strict"
+  },
+  "limits": {
+    "edge_margin": 2,
+    "area_ratio": [
+      0.88,
+      1.12
+    ],
+    "color_distance": 0,
+    "max_bad_color_fraction": 0
+  },
+  "parts": {
+    "head": {
+      "description": "Cap, upper map tube, feather, hair and face above the jaw",
+      "area_tolerance": 0,
+      "min_shape_match": 1,
+      "min_color_overlap": 1,
+      "min_design_match": 1
+    },
+    "gear": {
+      "description": "Articulated body, uniform, gear, arms and legs below the jaw",
+      "area_tolerance": 0.24,
+      "min_shape_match": 0.55,
+      "min_color_overlap": 0.75,
+      "min_design_match": 0.4
+    },
+    "compass": {
+      "description": "Brass dial rim, inset and cream needle",
+      "area_tolerance": 0,
+      "min_shape_match": 1,
+      "min_color_overlap": 1,
+      "min_design_match": 1
+    },
+    "near_sole": {
+      "description": "Warm brown outsole contact strip on the near boot",
+      "area_tolerance": 0,
+      "min_shape_match": 1,
+      "min_color_overlap": 1,
+      "min_design_match": 1
+    },
+    "far_sole": {
+      "description": "Cool charcoal outsole contact strip on the far boot",
+      "area_tolerance": 0,
+      "min_shape_match": 1,
+      "min_color_overlap": 1,
+      "min_design_match": 1
+    },
+    "pennant": {
+      "description": "Coral pennant, pip and stitched hem",
+      "area_tolerance": 0,
+      "min_shape_match": 1,
+      "min_color_overlap": 1,
+      "min_design_match": 1
+    }
+  },
+  "landmarks": {
+    "eye": {
+      "description": "Single pale glint in the visible eye",
+      "part": "head"
+    },
+    "pin": {
+      "description": "Center of the chest-mounted compass",
+      "part": "compass"
+    },
+    "near_toe": {
+      "description": "Leading end of the near outsole",
+      "part": "near_sole"
+    },
+    "far_toe": {
+      "description": "Leading end of the far outsole",
+      "part": "far_sole"
+    },
+    "tip": {
+      "description": "Bright pip on the upper corner of the pennant",
+      "part": "pennant"
+    }
+  },
+  "states": {
+    "walk": {
+      "intent": "Eight-frame rightward march on one floor, each sole planted over half a cycle.",
+      "poses": [
+        "Near boot lands in front; the far toe finishes support.",
+        "Near knee loads; far heel lifts.",
+        "Far boot passes beneath the cape.",
+        "Far leg extends; near boot leaves behind the hips.",
+        "Far foot lands in front; the near toe finishes support.",
+        "Far knee loads; near heel lifts.",
+        "Near boot passes beneath the cape.",
+        "Near leg extends before stepping back into frame zero."
+      ],
+      "columns": 4,
+      "loop": true,
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "root_offsets": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          18,
+          0
+        ],
+        [
+          21,
+          0
+        ]
+      ],
+      "cycle_offset": [
+        24,
+        0
+      ],
+      "contacts": [
+        {
+          "landmark": "near_toe",
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "max_drift": 0,
+          "ground_y": 59,
+          "max_ground_error": 0
+        },
+        {
+          "landmark": "far_toe",
+          "frames": [
+            4,
+            5,
+            6,
+            7,
+            0
+          ],
+          "max_drift": 0,
+          "ground_y": 59,
+          "max_ground_error": 0
+        }
+      ],
+      "ground_line": {
+        "y": 59,
+        "max_error": 0
+      },
+      "motion": {
+        "eye": {
+          "min_travel": 2,
+          "max_speed": 11
+        },
+        "pin": {
+          "relative_to": "eye",
+          "min_travel": 0,
+          "max_speed": 0
+        },
+        "near_toe": {
+          "min_travel": 12,
+          "max_speed": 85,
+          "max_acceleration": 1100
+        },
+        "far_toe": {
+          "min_travel": 12,
+          "max_speed": 85,
+          "max_acceleration": 1100
+        },
+        "tip": {
+          "relative_to": "eye",
+          "min_travel": 4,
+          "max_speed": 25
+        }
+      },
+      "phase_checks": [
+        {
+          "id": "far_toe_clearance",
+          "landmark": "far_toe",
+          "axis": "y",
+          "operation": "position",
+          "frames": [
+            2
+          ],
+          "minimum": 51,
+          "maximum": 54
+        },
+        {
+          "id": "near_toe_clearance",
+          "landmark": "near_toe",
+          "axis": "y",
+          "operation": "position",
+          "frames": [
+            6
+          ],
+          "minimum": 51,
+          "maximum": 54
+        }
+      ]
+    },
+    "signal": {
+      "intent": "Stand at double support and rotate the signal pennant from the lower right to temple height and back.",
+      "poses": [
+        "Ready, pennant lowered",
+        "Begin the outward sweep",
+        "Pass horizontal",
+        "Raise the pennant",
+        "Reach the high signal",
+        "Reverse at the wrist",
+        "Sweep down",
+        "Return toward ready"
+      ],
+      "columns": 4,
+      "loop": true,
+      "durations_ms": [
+        140,
+        90,
+        90,
+        100,
+        180,
+        100,
+        100,
+        120
+      ],
+      "ground_line": {
+        "y": 59,
+        "max_error": 0
+      },
+      "contacts": [
+        {
+          "landmark": "near_toe",
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "max_drift": 0,
+          "ground_y": 59,
+          "max_ground_error": 0
+        },
+        {
+          "landmark": "far_toe",
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "max_drift": 0,
+          "ground_y": 59,
+          "max_ground_error": 0
+        }
+      ],
+      "motion": {
+        "eye": {
+          "min_travel": 0,
+          "max_speed": 0
+        },
+        "pin": {
+          "min_travel": 0,
+          "max_speed": 0
+        },
+        "near_toe": {
+          "min_travel": 0,
+          "max_speed": 0
+        },
+        "far_toe": {
+          "min_travel": 0,
+          "max_speed": 0
+        },
+        "tip": {
+          "relative_to": "eye",
+          "min_travel": 22,
+          "max_speed": 120
+        }
+      },
+      "phase_checks": [
+        {
+          "id": "lift",
+          "landmark": "tip",
+          "operation": "delta",
+          "axis": "y",
+          "frames": [
+            0,
+            4
+          ],
+          "minimum": -27,
+          "maximum": -21
+        }
+      ]
+    }
+  },
+  "identity_patches": {
+    "compass_needle": {
+      "landmark": "pin",
+      "offset": [
+        -2,
+        -2
+      ],
+      "size": [
+        5,
+        5
+      ],
+      "min_match": 1
+    },
+    "eye_and_nose": {
+      "landmark": "eye",
+      "offset": [
+        -2,
+        -2
+      ],
+      "size": [
+        5,
+        5
+      ],
+      "min_match": 1
+    }
+  }
+}

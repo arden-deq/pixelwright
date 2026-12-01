@@ -1,0 +1,131 @@
+{
+  "status": "pass",
+  "findings": [],
+  "metrics": {
+    "frames_examined": 36,
+    "contacts": [
+      {
+        "frame": 6,
+        "attacker": "left",
+        "point": [
+          140,
+          53
+        ],
+        "pixel_gap": 0,
+        "overlap_cells_in_contact_window": 12
+      },
+      {
+        "frame": 16,
+        "attacker": "right",
+        "point": [
+          110,
+          76
+        ],
+        "pixel_gap": 0,
+        "overlap_cells_in_contact_window": 44
+      },
+      {
+        "frame": 23,
+        "attacker": "left",
+        "point": [
+          132,
+          45
+        ],
+        "pixel_gap": 0,
+        "overlap_cells_in_contact_window": 9
+      },
+      {
+        "frame": 28,
+        "attacker": "right",
+        "point": [
+          126,
+          50
+        ],
+        "pixel_gap": 0,
+        "overlap_cells_in_contact_window": 5
+      }
+    ],
+    "fighters": {
+      "left": {
+        "distinct_rendered_poses": 35,
+        "distinct_registered_crowns": 1,
+        "max_center_step": 6.552,
+        "loop_center_step": 1.262,
+        "foot_y_range": [
+          124,
+          130
+        ],
+        "bottom_y_range": [
+          127,
+          130
+        ],
+        "sole_errors": [],
+        "minimum_badge_cells": 6,
+        "glove_xy_travel": [
+          [
+            36,
+            23
+          ],
+          [
+            26,
+            21
+          ]
+        ],
+        "loop_glove_steps": [
+          1.414,
+          1.0
+        ],
+        "planted_intervals_checked": 52,
+        "max_planted_sole_drift": 0.0
+      },
+      "right": {
+        "distinct_rendered_poses": 34,
+        "distinct_registered_crowns": 1,
+        "max_center_step": 8.783,
+        "loop_center_step": 2.282,
+        "foot_y_range": [
+          124,
+          130
+        ],
+        "bottom_y_range": [
+          127,
+          130
+        ],
+        "sole_errors": [],
+        "minimum_badge_cells": 4,
+        "glove_xy_travel": [
+          [
+            47,
+            25
+          ],
+          [
+            34,
+            33
+          ]
+        ],
+        "loop_glove_steps": [
+          2.0,
+          4.243
+        ],
+        "planted_intervals_checked": 53,
+        "max_planted_sole_drift": 0.0
+      }
+    },
+    "effect_frames": [
+      6,
+      7,
+      8,
+      16,
+      17,
+      18,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30
+    ],
+    "gif_total_ms": 2890,
+    "poster_uniform_cells": 36864
+  }
+}

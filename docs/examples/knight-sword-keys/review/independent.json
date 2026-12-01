@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "findings": [],
+  "metrics": {
+    "frames": [
+      {
+        "index": 0,
+        "name": "00-watch",
+        "source_index": 0,
+        "duration_ms": 170,
+        "source_body_rgba_sha256": "32a909db46469fae2125e98fbfae255d65d89010b91980d0dbae1c288acb8108",
+        "boot_marks": [
+          {
+            "source_target_xy": [
+              100.79492833517088,
+              129.0
+            ],
+            "nearest_body_cell": 1.021,
+            "local_bottom_y": 128
+          },
+          {
+            "source_target_xy": [
+              138.0,
+              127.50055126791621
+            ],
+            "nearest_body_cell": 0.501,
+            "local_bottom_y": 127
+          }
+        ],
+        "tip_to_body_cells": 1.25,
+        "fx": {
+          "registered_tip_xy": [
+            180.17,
+            50.56
+          ],
+          "raw_cells": 0,
+          "visible_cells": 0,
+          "behind_body_cells": 0,
+          "component_count": 0,
+          "largest_component_cells": 0,
+          "nearest_raw_to_tip": null,
+          "nearest_overlap_to_tip": null,
+          "nearest_major_to_tip": null,
+          "nearest_visible_major_to_tip": null
+        }
+      },
+      {
+        "index": 1,
+        "name": "03-crest",
+        "source_index": 7,
+        "duration_ms": 150,
+        "source_body_rgba_sha256": "a08bfff738915e0df1937bcde6a70293aebd2b9fcef687cc8aa8f9bf26a5942b",
+        "boot_marks": [
+          {
+            "source_target_xy": [
+              98.87045646045792,
+              129.0
+            ],
+            "nearest_body_cell": 0.87,
+            "local_bottom_y": 129
+          },
+          {
+            "source_target_xy": [
+              148.0,
+              127.50691691124402
+            ],
+            "nearest_body_cell": 0.507,
+            "local_bottom_y": 127
+          }
+        ],
+        "tip_to_body_cells": 1.176,
+        "fx": {
+          "registered_tip_xy": [
+            67.94,
+            68.49
+          ],
+          "raw_cells": 0,
+          "visible_cells": 0,
+          "behind_body_cells": 0,
+          "component_count": 0,
+          "largest_component_cells": 0,
+          "nearest_raw_to_tip": null,
+          "nearest_overlap_to_tip": null,
+          "nearest_major_to_tip": null,
+          "nearest_visible_major_to_tip": null
+        }
+      },
+      {
+        "index": 2,
+        "name": "05-crown",
+        "source_index": 12,
+        "duration_ms": 60,
+        "source_body_rgba_sha256": "2d2e35c711ff1aa5be5bacb6273e22f971d82354a0387525a7d2e8fb40901ba5",
+        "boot_marks": [
+          {
+            "source_target_xy": [
+              98.48461452977686,
+              129.0
+            ],
+            "nearest_body_cell": 0.485,
+            "local_bottom_y": 129
+          },
+          {
+            "source_target_xy": [
+              148.0,
+              126.64660715445707
+            ],
+            "nearest_body_cell": 0.647,
+            "local_bottom_y": 126
+          }
+        ],
+        "tip_to_body_cells": 0.758,
+        "fx": {
+          "registered_tip_xy": [
+            172.29,
+            34.3
+          ],
+          "raw_cells": 1266,
+          "visible_cells": 1265,
+          "behind_body_cells": 1,
+          "component_count": 5,
+          "largest_component_cells": 1218,
+          "nearest_raw_to_tip": 1.324,
+          "nearest_overlap_to_tip": 1.725,
+          "nearest_major_to_tip": 1.324,
+          "nearest_visible_major_to_tip": 1.324
+        }
+      },
+      {
+        "index": 3,
+        "name": "07d-long",
+        "source_index": 18,
+        "duration_ms": 100,
+        "source_body_rgba_sha256": "0bd95199c6e5a047e6c7315ce2d243b91c3798a16a95e524edec86ce885b4da2",
+        "boot_marks": [
+          {
+            "source_target_xy": [
+              90.62218275849966,
+              129.0
+            ],
+            "nearest_body_cell": 0.378,
+            "local_bottom_y": 129
+          },
+          {
+            "source_target_xy": [
+              148.0,
+              129.0
+            ],
+            "nearest_body_cell": 0.0,
+            "local_bottom_y": 129
+          }
+        ],
+        "tip_to_body_cells": 0.84,
+        "fx": {
+          "registered_tip_xy": [
+            199.84,
+            126.02
+          ],
+          "raw_cells": 550,
+          "visible_cells": 549,
+          "behind_body_cells": 1,
+          "component_count": 3,
+          "largest_component_cells": 483,
+          "nearest_raw_to_tip": 2.104,
+          "nearest_overlap_to_tip": 2.104,
+          "nearest_major_to_tip": 2.104,
+          "nearest_visible_major_to_tip": 2.188
+        }
+      },
+      {
+        "index": 4,
+        "name": "09-recover",
+        "source_index": 21,
+        "duration_ms": 120,
+        "source_body_rgba_sha256": "cdd2643ffb318a098a10adc69f4bc0ed700b4bcd0ca6c83648a132eb39cde7c8",
+        "boot_marks": [
+          {
+            "source_target_xy": [
+              103.83127648432672,
+              129.0
+            ],
+            "nearest_body_cell": 0.169,
+            "local_bottom_y": 129
+          },
+          {
+            "source_target_xy": [
+              143.0,
+              127.61431402656817
+            ],
+            "nearest_body_cell": 0.614,
+            "local_bottom_y": 127
+          }
+        ],
+        "tip_to_body_cells": 1.16,
+        "fx": {
+          "registered_tip_xy": [
+            181.15,
+            90.85
+          ],
+          "raw_cells": 0,
+          "visible_cells": 0,
+          "behind_body_cells": 0,
+          "component_count": 0,
+          "largest_component_cells": 0,
+          "nearest_raw_to_tip": null,
+          "nearest_overlap_to_tip": null,
+          "nearest_major_to_tip": null,
+          "nearest_visible_major_to_tip": null
+        }
+      }
+    ],
+    "decoded_gif_pixels": 1658880,
+    "gif_total_ms": 600,
+    "scene_colors": 161,
+    "poster_uniform_cells": 36864,
+    "source_example": "knight-sword-cels",
+    "active_fx_indices": [
+      2,
+      3
+    ],
+    "clean_indices": [
+      0,
+      1,
+      4
+    ]
+  },
+  "checked_utc": "2026-12-01T04:43:25.483693+00:00",
+  "file_path_base": "docs/examples/knight-sword-keys",
+  "file_sha256": {
+    "cut.json": "b584390945ae0f0d13730ca3c8ba4e593f5ef5873e540336073d634094664338",
+    "assets/body.png": "cb92fd0b7fb6b5bf77184cfd4c9922eb7df5fe9fccada4ccb15f176f8b67436f",
+    "assets/fx.png": "832addc82b7ed8b9b89cccd3b6ea7b9dc907bb872578a94f9f8736ac5553b9af",
+    "assets/knight.png": "e50da2971fa12ab6e7ba679ce823feb51a8afa37ef5aa15266717a9dc7c5e703",
+    "assets/scene.png": "de149f7d7c5c371fc435979d5857246ced6b5a22d0c37797c2ace7413079a89c",
+    "assets/swing.gif": "8bd7fcaf668520fffbd6d587fcd67649a93f9f72b57f915a4b32bac951861ba7",
+    "assets/timing.json": "4c0a21b13b9de376e22bb867dcb5f6909db10edea0feb5538db063ae9f07a525"
+  },
+  "input_file_sha256": {
+    "../knight-sword-cels/assets/knight.png": "ea98963f09524cc595b0bd38cf151b06f5744a75452fc077d39930c5621d00e2",
+    "../knight-sword-cels/assets/timing.json": "2544272a291c46d03e70d0d01230ffb54abc945f607f7bbdf7b458c2c786a06e",
+    "../knight-sword-cels/stage/native.png": "a65c4bdf737c11e5ea6d5831025fb0ade211301d76492ceda9c7c90e6a82f00b",
+    "fx/arc.png": "941f5c151f1224aef591a7f9355be5bb7e238b62b584819f9625b6bad3ee3495",
+    "fx/wake.png": "eb81b7156eb48ceda7d011beb51c8769196a61a43014bbecb7e52f10740220d0"
+  },
+  "independent_checks": {
+    "source_body_matches": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "raw_fx_inputs_match": true,
+    "clean_scene_hashes_match": true,
+    "original_rechecked_after_negative_controls": true
+  },
+  "visual_review": {
+    "reviewer": "Codex visual review of the five frames decoded from swing.gif and enlarged frames 3 and 4",
+    "observations": [
+      "The first two keys show guard and a lower, wider windup with no trail.",
+      "The third key has a thick mint-white crest overhead. Its taper and separated teal strokes are visible to the left. Its bright leading edge meets the raised blade on the right.",
+      "The fourth key keeps a thinner, darker wake to the knight\u2019s right. It ends at the lowered blade tip. The preceding thick overhead crest has cleared.",
+      "The fifth key restores the upright body and clean scene. The boot silhouettes remain readable throughout."
+    ],
+    "scope": "Pixel-space reconstruction and visual observations; localized lower silhouettes measure the registered sole marks."
+  },
+  "negative_controls": [
+    {
+      "fault": "effect_on_first_cel",
+      "target_diagnostic": "00-watch: FX on wrong key or missing",
+      "observed": [
+        "00-watch: FX on wrong key or missing",
+        "00-watch: combined differs from body over FX",
+        "00-watch: scene differs from clean stage, body shadow and layers",
+        "00-watch: scene changed outside the visible effect"
+      ]
+    },
+    {
+      "fault": "missing_afterimage",
+      "target_diagnostic": "07d-long: FX on wrong key or missing",
+      "observed": [
+        "07d-long: FX on wrong key or missing",
+        "07d-long: combined differs from body over FX",
+        "07d-long: scene differs from clean stage, body shadow and layers",
+        "07d-long: scene changed outside the visible effect",
+        "07d-long: effect has insufficient exposed cells",
+        "07d-long: main effect misses registered blade tip",
+        "07d-long: exposed effect misses registered blade tip",
+        "07d-long: effect does not touch the rendered blade tip"
+      ]
+    },
+    {
+      "fault": "detached_arc_and_decoy_tip_pixel",
+      "target_diagnostic": "main effect misses registered blade tip",
+      "observed": [
+        "05-crown: combined differs from body over FX",
+        "05-crown: scene differs from clean stage, body shadow and layers",
+        "05-crown: scene changed outside the visible effect",
+        "05-crown: main effect misses registered blade tip",
+        "05-crown: exposed effect misses registered blade tip",
+        "05-crown: effect does not touch the rendered blade tip"
+      ]
+    },
+    {
+      "fault": "effect_in_front_of_blade",
+      "target_diagnostic": "combined differs from body over FX",
+      "observed": [
+        "Frame 2: knight differs from scene",
+        "Frame 2: invalid knight_rgba_sha256",
+        "05-crown: combined differs from body over FX"
+      ]
+    },
+    {
+      "fault": "shifted_boot_baseline",
+      "target_diagnostic": "body misses registered boot baseline",
+      "observed": [
+        "00-watch: body differs from clean source cel",
+        "00-watch: combined differs from body over FX",
+        "00-watch: scene differs from clean stage, body shadow and layers",
+        "00-watch: body misses registered boot baseline",
+        "00-watch: body misses registered boot baseline",
+        "00-watch: registered tip misses body"
+      ]
+    },
+    {
+      "fault": "changed_recovery_background",
+      "target_diagnostic": "09-recover: clean hold differs from its source",
+      "observed": [
+        "Frame 4: invalid scene_rgba_sha256",
+        "GIF frame 4: pixels differ from exact 3x native cells",
+        "Decoded palette differs from timing.json",
+        "09-recover: scene differs from clean stage, body shadow and layers",
+        "09-recover: scene changed outside the visible effect",
+        "09-recover: clean hold differs from its source"
+      ]
+    },
+    {
+      "fault": "partial_effect_alpha",
+      "target_diagnostic": "partial alpha in fx",
+      "observed": [
+        "05-crown: partial alpha in fx",
+        "05-crown: combined differs from body over FX",
+        "05-crown: scene differs from clean stage, body shadow and layers"
+      ]
+    },
+    {
+      "fault": "edge_clipped_effect",
+      "target_diagnostic": "fx meets stage border",
+      "observed": [
+        "05-crown: fx meets stage border",
+        "05-crown: combined differs from body over FX",
+        "05-crown: scene differs from clean stage, body shadow and layers",
+        "05-crown: scene changed outside the visible effect"
+      ]
+    },
+    {
+      "fault": "changed_third_duration",
+      "target_diagnostic": "GIF frame 2: duration differs",
+      "observed": [
+        "GIF frame 2: duration differs",
+        "Five-key variable pose timing differs"
+      ]
+    }
+  ]
+}

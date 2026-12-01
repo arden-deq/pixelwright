@@ -1,0 +1,1129 @@
+{
+  "name": "Moonwatch",
+  "frame_size": [
+    256,
+    144
+  ],
+  "columns": 6,
+  "foreground_colors": 80,
+  "alpha_threshold": 128,
+  "sharpen": 0.35,
+  "stage": {
+    "source": "stage/native.png",
+    "sha256": "a65c4bdf737c11e5ea6d5831025fb0ade211301d76492ceda9c7c90e6a82f00b"
+  },
+  "frames": [
+    {
+      "name": "00-watch",
+      "source": "originals/00-watch.png",
+      "sha256": "2838f3b2d91d763f7497be3e69d62c58f723a10970ee1c4930603a819f23d511",
+      "duration_ms": 160,
+      "source_landmarks": [
+        [
+          418.0,
+          994.0
+        ],
+        [
+          815.0,
+          978.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          100.79492833517088,
+          129.0
+        ],
+        [
+          138.0,
+          127.50055126791621
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          575.0,
+          135.0
+        ],
+        [
+          688.0,
+          185.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1265,
+          157
+        ],
+        "base": [
+          827,
+          433
+        ]
+      }
+    },
+    {
+      "name": "00c-bend",
+      "source": "originals/00c-bend.png",
+      "sha256": "204e14513595ff8f932164878750bfffa887f05ccc4c577ff4d68c63fb98d103",
+      "duration_ms": 80,
+      "source_landmarks": [
+        [
+          403.0,
+          986.0
+        ],
+        [
+          785.0,
+          977.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          103.29461901991229,
+          129.0
+        ],
+        [
+          139.0,
+          128.15877374654244
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          605.0,
+          217.0
+        ],
+        [
+          724.0,
+          268.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1183,
+          68
+        ],
+        "base": [
+          811,
+          402
+        ]
+      }
+    },
+    {
+      "name": "01-draw",
+      "source": "originals/01-draw.png",
+      "sha256": "b39631673d1965fe08f0b60d28fc5cea58bada48223e08b42703446cff77b759",
+      "duration_ms": 60,
+      "source_landmarks": [
+        [
+          402.0,
+          992.0
+        ],
+        [
+          783.0,
+          979.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          105.63232662882169,
+          129.0
+        ],
+        [
+          140.0,
+          127.8273497274926
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          616.0,
+          252.0
+        ],
+        [
+          732.0,
+          307.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1020,
+          7
+        ],
+        "base": [
+          762,
+          340
+        ]
+      }
+    },
+    {
+      "name": "01a-gather",
+      "source": "originals/01a-gather.png",
+      "sha256": "741b1e72b5f2a6fc61808b89b9e3642e9fda11622fc7501d2c4b11a72e8a1236",
+      "duration_ms": 50,
+      "source_landmarks": [
+        [
+          249.0,
+          1405.0
+        ],
+        [
+          778.0,
+          1397.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          97.68307587399164,
+          129.0
+        ],
+        [
+          141.0,
+          128.34492364270687
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          492.0,
+          536.0
+        ],
+        [
+          616.0,
+          604.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          724,
+          95
+        ],
+        "base": [
+          561,
+          620
+        ]
+      }
+    },
+    {
+      "name": "01b-upright",
+      "source": "originals/01b-upright.png",
+      "sha256": "4d5bc41bc3e1c435cca7c1b6b76641d81af38ae08abae5bbdb65796fd6bcc084",
+      "duration_ms": 50,
+      "source_landmarks": [
+        [
+          262.0,
+          1402.0
+        ],
+        [
+          815.0,
+          1392.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          96.42984474164717,
+          129.0
+        ],
+        [
+          142.0,
+          128.17594655952348
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          567.0,
+          560.0
+        ],
+        [
+          695.0,
+          618.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          463,
+          145
+        ],
+        "base": [
+          496,
+          586
+        ]
+      }
+    },
+    {
+      "name": "01c-over",
+      "source": "originals/01c-over.png",
+      "sha256": "6386d85d6bb70f0a34f5cad08cfe5da672738f15ae440e6b5d6a13782065a515",
+      "duration_ms": 60,
+      "source_landmarks": [
+        [
+          317.0,
+          1251.0
+        ],
+        [
+          944.0,
+          1238.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          94.10681954924704,
+          129.0
+        ],
+        [
+          145.0,
+          127.94479849145169
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          693.0,
+          375.0
+        ],
+        [
+          820.0,
+          440.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          122,
+          39
+        ],
+        "base": [
+          393,
+          374
+        ]
+      }
+    },
+    {
+      "name": "02-wind",
+      "source": "originals/02-wind.png",
+      "sha256": "66d3a1975f4ffe9257dc5f23cfa64d1cc05efe359b71bcf0d3b517a98a062ac2",
+      "duration_ms": 70,
+      "source_landmarks": [
+        [
+          518.0,
+          992.0
+        ],
+        [
+          1128.0,
+          978.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          92.56531330502158,
+          129.0
+        ],
+        [
+          147.0,
+          127.75067932175459
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          851.0,
+          187.0
+        ],
+        [
+          965.0,
+          249.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          179,
+          25
+        ],
+        "base": [
+          531,
+          207
+        ]
+      }
+    },
+    {
+      "name": "03-crest",
+      "source": "originals/03-crest.png",
+      "sha256": "12477708237ca92418db16111d95d371979651784e833ee71555e9711c3f8c71",
+      "duration_ms": 120,
+      "source_landmarks": [
+        [
+          472.0,
+          1003.0
+        ],
+        [
+          1163.0,
+          982.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          98.87045646045792,
+          129.0
+        ],
+        [
+          148.0,
+          127.50691691124402
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          1001.0,
+          229.0
+        ],
+        [
+          1149.0,
+          297.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          37,
+          152
+        ],
+        "base": [
+          660,
+          210
+        ]
+      }
+    },
+    {
+      "name": "03b-clean",
+      "source": "originals/03b-clean.png",
+      "sha256": "cd998afa6790e27551a2139b60bdde2bd180aafaed6b65327eb034a31452ef4b",
+      "duration_ms": 50,
+      "source_landmarks": [
+        [
+          518.0,
+          980.0
+        ],
+        [
+          1087.5,
+          964.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          101.75815109414778,
+          129.0
+        ],
+        [
+          148.0,
+          127.70084357771091
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          936.0,
+          225.0
+        ],
+        [
+          1068.0,
+          279.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          246,
+          86
+        ],
+        "base": [
+          715,
+          200
+        ]
+      }
+    },
+    {
+      "name": "04-rise",
+      "source": "originals/04-rise.png",
+      "sha256": "5b1ec2a92484a2db7902a8100483ed0d326b991708263141225ebf6877a51a50",
+      "duration_ms": 50,
+      "source_landmarks": [
+        [
+          422.0,
+          1001.0
+        ],
+        [
+          935.0,
+          969.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          99.11027710978122,
+          129.0
+        ],
+        [
+          148.0,
+          125.95034866961599
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          697.0,
+          335.0
+        ],
+        [
+          815.0,
+          364.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          350,
+          20
+        ],
+        "base": [
+          726,
+          215
+        ]
+      }
+    },
+    {
+      "name": "04b-turn",
+      "source": "originals/04b-turn.png",
+      "sha256": "45f654e51d94104726b9cfe997ac579e3db1b3505951d473ddb31c73fa9daf11",
+      "duration_ms": 40,
+      "source_landmarks": [
+        [
+          189.0,
+          1493.0
+        ],
+        [
+          806.0,
+          1460.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          95.0552039827903,
+          129.0
+        ],
+        [
+          148.0,
+          126.16826860847986
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          476.0,
+          671.0
+        ],
+        [
+          610.0,
+          687.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          305,
+          48
+        ],
+        "base": [
+          564,
+          474
+        ]
+      }
+    },
+    {
+      "name": "04c-apex",
+      "source": "originals/04c-apex.png",
+      "sha256": "c83430eb7b9b86af849f4d6835e6e35336802b80a7276904ae0c602886bf50ba",
+      "duration_ms": 30,
+      "source_landmarks": [
+        [
+          249.0,
+          1270.0
+        ],
+        [
+          813.0,
+          1243.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          99.43350257627183,
+          129.0
+        ],
+        [
+          148.0,
+          126.67500810205557
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          553.0,
+          579.0
+        ],
+        [
+          679.0,
+          626.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          796,
+          14
+        ],
+        "base": [
+          759,
+          481
+        ]
+      }
+    },
+    {
+      "name": "05-crown",
+      "source": "originals/05-crown.png",
+      "sha256": "a412508dbadb87d4d52209958648186a7d14763aa7a2ed28021c91cb8e20d6a9",
+      "duration_ms": 30,
+      "source_landmarks": [
+        [
+          393.0,
+          1013.0
+        ],
+        [
+          919.0,
+          988.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          98.48461452977686,
+          129.0
+        ],
+        [
+          148.0,
+          126.64660715445707
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          694.0,
+          402.0
+        ],
+        [
+          811.0,
+          440.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1177,
+          7
+        ],
+        "base": [
+          962,
+          330
+        ]
+      }
+    },
+    {
+      "name": "05b-flash",
+      "source": "originals/05b-flash.png",
+      "sha256": "8e6560ecd4e8bf0edf7e6c12444c93f5f3d91ef3396dba4731bdc0e69640d3a2",
+      "duration_ms": 30,
+      "source_landmarks": [
+        [
+          185.5,
+          978.0
+        ],
+        [
+          945.5,
+          961.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          82.62082315548591,
+          129.0
+        ],
+        [
+          148.0,
+          127.53757104426745
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          634.0,
+          250.0
+        ],
+        [
+          754.0,
+          311.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1453,
+          123
+        ],
+        "base": [
+          978,
+          320
+        ]
+      }
+    },
+    {
+      "name": "06-streak",
+      "source": "originals/06-streak.png",
+      "sha256": "50ca973d44dccf1446a3529b6aced57902dce90717b7e265a844a609a6217423",
+      "duration_ms": 50,
+      "source_landmarks": [
+        [
+          156.0,
+          992.0
+        ],
+        [
+          956.0,
+          965.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          82.65227056197638,
+          129.0
+        ],
+        [
+          148.0,
+          126.7945141314667
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          575.0,
+          186.0
+        ],
+        [
+          702.0,
+          249.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1500,
+          236
+        ],
+        "base": [
+          928,
+          299
+        ]
+      }
+    },
+    {
+      "name": "06b-pass",
+      "source": "originals/06b-pass.png",
+      "sha256": "64523b58839f2716481b6abda83d8925e3f7ce68847fc820836b6d035e34cea0",
+      "duration_ms": 40,
+      "source_landmarks": [
+        [
+          176.0,
+          973.0
+        ],
+        [
+          901.0,
+          960.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          90.81648395655733,
+          129.0
+        ],
+        [
+          148.0,
+          127.97464040197966
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          628.0,
+          228.0
+        ],
+        [
+          744.0,
+          318.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1462,
+          655
+        ],
+        "base": [
+          877,
+          567
+        ]
+      }
+    },
+    {
+      "name": "06c-trail",
+      "source": "originals/06c-trail.png",
+      "sha256": "a314bbef5ef6d8bee5518b611427dc52ad6dd8bbd05107a1e098610fbf3214ae",
+      "duration_ms": 40,
+      "source_landmarks": [
+        [
+          194.0,
+          952.0
+        ],
+        [
+          905.0,
+          949.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          89.9453095084354,
+          129.0
+        ],
+        [
+          148.0,
+          128.75504350003558
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          716.0,
+          248.0
+        ],
+        [
+          831.0,
+          331.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1416,
+          749
+        ],
+        "base": [
+          935,
+          585
+        ]
+      }
+    },
+    {
+      "name": "07-fall",
+      "source": "originals/07-fall.png",
+      "sha256": "8f9066593c235ba13e4fcf4e86e5de0aa6afc90018f87d48dba7b739465d6431",
+      "duration_ms": 50,
+      "source_landmarks": [
+        [
+          211.0,
+          952.0
+        ],
+        [
+          927.5,
+          949.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          89.91061757419193,
+          129.0
+        ],
+        [
+          148.0,
+          128.75677858021294
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          707.0,
+          246.0
+        ],
+        [
+          826.0,
+          325.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1449,
+          797
+        ],
+        "base": [
+          955,
+          602
+        ]
+      }
+    },
+    {
+      "name": "07d-long",
+      "source": "originals/07d-long.png",
+      "sha256": "e7a32b991017c89ff794e415cbed3bdea551c009ed01b711556e13eb2470e145",
+      "duration_ms": 80,
+      "source_landmarks": [
+        [
+          154.0,
+          928.0
+        ],
+        [
+          828.0,
+          928.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          90.62218275849966,
+          129.0
+        ],
+        [
+          148.0,
+          129.0
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          789.0,
+          331.0
+        ],
+        [
+          879.0,
+          433.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1437,
+          893
+        ],
+        "base": [
+          939,
+          608
+        ]
+      }
+    },
+    {
+      "name": "08-low",
+      "source": "originals/08-low.png",
+      "sha256": "5b3df6224cd737b074dd302b077878e006107764c0cb274d258106129b1a74a3",
+      "duration_ms": 60,
+      "source_landmarks": [
+        [
+          266.0,
+          991.0
+        ],
+        [
+          877.0,
+          972.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          98.40552909822956,
+          129.0
+        ],
+        [
+          148.0,
+          127.45778241058323
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          762.0,
+          237.0
+        ],
+        [
+          889.0,
+          302.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1356,
+          848
+        ],
+        "base": [
+          755,
+          649
+        ]
+      }
+    },
+    {
+      "name": "08b-settle",
+      "source": "originals/08b-settle.png",
+      "sha256": "1763f50cd4d9ff09e230a04d145a8ce8ffdab234ad3948d790bd8cc3f9ff82f5",
+      "duration_ms": 70,
+      "source_landmarks": [
+        [
+          369.0,
+          985.0
+        ],
+        [
+          856.0,
+          972.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          103.89255523994467,
+          129.0
+        ],
+        [
+          146.0,
+          127.87598196739073
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          731.0,
+          187.0
+        ],
+        [
+          854.0,
+          240.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1285,
+          726
+        ],
+        "base": [
+          734,
+          587
+        ]
+      }
+    },
+    {
+      "name": "09-recover",
+      "source": "originals/09-recover.png",
+      "sha256": "664d2752ff2ad3b8ec3a2047a5bc6b5345bde382ba0b3c8659a97af5fde69201",
+      "duration_ms": 70,
+      "source_landmarks": [
+        [
+          411.0,
+          991.0
+        ],
+        [
+          835.0,
+          976.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          103.83127648432672,
+          129.0
+        ],
+        [
+          143.0,
+          127.61431402656817
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          577.0,
+          141.0
+        ],
+        [
+          694.0,
+          186.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1248,
+          578
+        ],
+        "base": [
+          747,
+          513
+        ]
+      }
+    },
+    {
+      "name": "09b-level",
+      "source": "originals/09b-level.png",
+      "sha256": "4659b8befd1274df71ecbe1170f70359a3cb8dc29a0be34a613aa8149f754c5e",
+      "duration_ms": 60,
+      "source_landmarks": [
+        [
+          418.0,
+          986.0
+        ],
+        [
+          814.0,
+          974.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          102.18365009690027,
+          129.0
+        ],
+        [
+          140.0,
+          127.85405000293638
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          586.0,
+          143.0
+        ],
+        [
+          699.0,
+          187.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1259,
+          338
+        ],
+        "base": [
+          783,
+          446
+        ]
+      }
+    },
+    {
+      "name": "10-return",
+      "source": "originals/10-return.png",
+      "sha256": "749b83c0654ddc81bce6c48bba9b4f42f015959fc77063d93a866135a44b07be",
+      "duration_ms": 110,
+      "source_landmarks": [
+        [
+          416.0,
+          986.0
+        ],
+        [
+          819.0,
+          974.0
+        ]
+      ],
+      "target_landmarks": [
+        [
+          100.90320401368925,
+          129.0
+        ],
+        [
+          138.0,
+          127.89538076467562
+        ]
+      ],
+      "helmet_ruler": [
+        [
+          576.0,
+          142.0
+        ],
+        [
+          691.0,
+          193.0
+        ]
+      ],
+      "blade": {
+        "tip": [
+          1264,
+          203
+        ],
+        "base": [
+          808,
+          442
+        ]
+      }
+    }
+  ],
+  "optical_registration": {
+    "00c-bend": {
+      "scale_multiplier_relative_to_helmet_ruler": 1.045,
+      "anchor": "lead boot",
+      "reason": "Balance opening visor descent. The 11.58-cell reference ruler becomes 12.10 native cells."
+    }
+  },
+  "poster_index": 14
+}

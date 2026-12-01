@@ -1,0 +1,11 @@
+{"utc": "2026-12-01T02:04:11.176081+00:00", "stage": "plan_frozen", "sha256": "a9fa81ffb6bb3e58d817168f6a37d1e0dec277c0a7f778278ad3c7a20df12d47"}
+{"utc": "2026-12-01T02:04:11.176298+00:00", "stage": "suite_started", "suite": "contracts"}
+{"utc": "2026-12-01T02:04:12.265786+00:00", "stage": "suite_generated", "suite": "contracts", "status": "pass", "sha256": "a139a293f75e3e8e18f641f7038c056d9b8d367eaca2f3c14133b8d059b2842b"}
+{"utc": "2026-12-01T02:04:12.307638+00:00", "stage": "suite_replayed", "suite": "contracts", "status": "pass"}
+{"utc": "2026-12-01T02:04:12.307761+00:00", "stage": "suite_started", "suite": "scenes"}
+{"utc": "2026-12-01T02:04:24.347032+00:00", "stage": "suite_generated", "suite": "scenes", "status": "pass", "sha256": "244c0f949346ee21c1dcc60c88b793c99a664a668ea19a1837bab5ab564bf832"}
+{"utc": "2026-12-01T02:04:24.948895+00:00", "stage": "suite_replayed", "suite": "scenes", "status": "pass"}
+{"utc": "2026-12-01T02:04:24.949000+00:00", "stage": "suite_started", "suite": "sprite"}
+{"utc": "2026-12-01T02:04:27.430269+00:00", "stage": "suite_generated", "suite": "sprite", "status": "pass", "sha256": "0e98167bdde28d831cdea4bfecb40376bf9a72e256219ba18721bb9553bd2eeb"}
+{"utc": "2026-12-01T02:04:28.699594+00:00", "stage": "suite_replayed", "suite": "sprite", "status": "pass"}
+{"utc": "2026-12-01T02:04:28.778354+00:00", "stage": "evidence_indexed", "files": 799, "sha256": "9c08671d68874ac6bc1163576d98a2bb216bb5525e670c6b669ddc9ecf321636"}

@@ -1,0 +1,64 @@
+{
+  "kind": "harbor",
+  "coordinate_space": "authored logical cells before optional horizontal mirror",
+  "size": [
+    120,
+    76
+  ],
+  "scale": 3,
+  "theme": "amber-fog",
+  "palette": {
+    "ink": "#182438ff",
+    "deep": "#26354bff",
+    "shadow": "#38475cff",
+    "rock": "#56647aff",
+    "edge": "#8d8190ff",
+    "sky": "#585b86ff",
+    "haze": "#a27d91ff",
+    "cloud": "#deb39fff",
+    "moon": "#f9d6a1ff",
+    "pine": "#254857ff",
+    "teal": "#458382ff",
+    "brass": "#b78256ff",
+    "copper": "#d89862ff",
+    "lamp": "#f9c36dff",
+    "white": "#fff3ccff"
+  },
+  "focus": [
+    57,
+    53
+  ],
+  "mirror": true,
+  "landscape_seed": 3599208244,
+  "foreground_axis": 41,
+  "moon_x": 23,
+  "star_count": 16,
+  "signature": [
+    [
+      56,
+      28
+    ],
+    [
+      57,
+      28
+    ]
+  ],
+  "joints": [
+    [
+      [
+        82,
+        50
+      ],
+      "copper",
+      [
+        82,
+        51
+      ],
+      "ink"
+    ]
+  ],
+  "min_subject_visible": 0.9,
+  "min_exposed_cells_per_layer": 12,
+  "min_foreground_overlap": 10,
+  "min_moon_center_distance": 9
+}

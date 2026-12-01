@@ -1,0 +1,10 @@
+{
+  "sha256": "363d3de21db935707d40916356a5f81935d89f9839faa9db25e4104fe0851275",
+  "contract_sha256": "4b544a0f5ab84e7a07d2eaaee81a602906534adb815c7aa9bb1a4072f943f635",
+  "reference_sha256": "0d9fd0443812958e98814f5676627c2a2765ecc3cb01c27b452ed7e0884daee9",
+  "prompt_sha256": "0bd67396e82f21859d1d5d507613b5cfb952bb61b7a4ad46c5615f0b7b1645f9",
+  "producer": {
+    "method": "Meridian Post indexed cell recipe"
+  },
+  "history": []
+}

@@ -1,0 +1,22 @@
+{
+  "purpose": "Historical calibration on the two native sheets, before bounded integer translation was added to the appearance checker.",
+  "findings": [
+    "In the first drawing the forward end of the far sole disappeared under the near shin in frame 2.",
+    "After a targeted two-frame boot redraw, the gear still failed the color-pattern gate despite measured color overlap above 0.96. Its centroid moved relative to the static garment details. The registration assumed separate centroid rounding was an adequate translation search.",
+    "Re-measure the same PNG and frozen spec using the current checker. Its added zero-rotation local integer translation search recovers exact alignment for the garment while the disappearing sole still fails in the initial drawing."
+  ],
+  "art_review_at_capture": "Both old reports record pending review. Current submission binds the independent visual review to the same decoded sheets.",
+  "sha256": {
+    "draft.png": "52ee1ddd56c709a7ae9cc22f1f6f41edac6f7c392227e212185654e1e5c2091f",
+    "draft-before.json": "70c4168d754fc2f396eef0d43ea1f95c283c198c333eee4afdc1a3dfc9b1b241",
+    "draft-observations.json": "99bd3b71c71c5ecd4da71425cb0bbb921a8535e0d91422fc764205daca2a3158",
+    "redraw.png": "39b813c2a89c92699ca9f8bfbd8b9a55c81dc5ffbbf97df44ec691616b1f6549",
+    "redraw-before.json": "9f597d216831a301a225c9b00241e010ae6c1c39d5cd848bb6d365064a380607",
+    "redraw-observations.json": "615fcedc5ced641864bf8f9556fb738b48c12c613951a80916e2e7e538778397",
+    "contract.json": "fde23e4cd608dcfe5f02f0b0cef672743107e77f093594629bfc85b46d202d03"
+  },
+  "current_comparisons": {
+    "draft": "../../sprite/draft/audit/report.json",
+    "redraw": "../../sprite/redraw/audit/report.json"
+  }
+}

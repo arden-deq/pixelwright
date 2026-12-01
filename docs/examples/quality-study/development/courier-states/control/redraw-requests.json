@@ -1,0 +1,459 @@
+{
+  "signal": {
+    "prompt": "Create new 2D pixel artwork for Meridian Post: A kingfisher-feathered map courier in a teal coat, brass compass and leather boots. The courier carries a coral dispatch pennant on a short brass rod.\nThe attached selected 2D design is the authority for identity, proportions, colors and details. No 3D model, skeleton, mesh or real-world anatomy is required. Use the object's own visible parts.\nState: signal. Stand at double support and rotate the signal pennant from the lower right to temple height and back.\nOne transparent PNG sheet, 4 columns by 2 rows, row-major. Every slot is the same 64x64 logical canvas and the SAME camera and pixel scale. Do not fit, zoom or recenter individual poses. No labels, grid lines, shadows on a backdrop or extra objects. Keep unused final slots transparent. Make stepped pixel contours and deliberate color clusters.\nShared visible RGBA palette: #242336FF, #274659FF, #292B41FF, #315D6AFF, #33324BFF, #378282FF, #405967FF, #42303DFF, #4B4260FF, #595469FF, #633E48FF, #63A68DFF, #65434AFF, #6F313EFF, #858190FF, #87523EFF, #955047FF, #976444FF, #B0CEB1FF, #BD7254FF, #CCA05EFF, #D05244FF, #DD976CFF, #E5B482FF, #E9B564FF, #EAAD7AFF, #EFD189FF, #F5C98BFF, #F79962FF, #FDF1C6FF, #FFDE95FF, #FFDFA1FF, #FFE5AAFF.\nPreserve each part's size, characteristic shape, markings and attachment; redraw convincing motion, including weight, contact, anticipation and recovery where relevant.\nPart head: Cap, upper map tube, feather, hair and face above the jaw\nPart gear: Articulated body, uniform, gear, arms and legs below the jaw\nPart compass: Brass dial rim, inset and cream needle\nPart near_sole: Warm brown outsole contact strip on the near boot\nPart far_sole: Cool charcoal outsole contact strip on the far boot\nPart pennant: Coral pennant, pip and stitched hem\nVisible feature eye: Single pale glint in the visible eye\nVisible feature pin: Center of the chest-mounted compass\nVisible feature near_toe: Leading end of the near outsole\nVisible feature far_toe: Leading end of the far outsole\nVisible feature tip: Bright pip on the upper corner of the pennant\nMove feature tip relative to eye; whole-object translation alone is insufficient.\nKeep the selected reference's compass_needle motif at pin, in a [5, 5] cell window starting at offset [-2, -2].\nKeep the selected reference's eye_and_nose motif at eye, in a [5, 5] cell window starting at offset [-2, -2].\nKeep the bottom visible cell on logical row 59 (tolerance 0 cells) in every pose.\nPlanted contact rules in logical cells: [{\"landmark\": \"near_toe\", \"frames\": [0, 1, 2, 3, 4, 5, 6, 7], \"max_drift\": 0, \"ground_y\": 59, \"max_ground_error\": 0}, {\"landmark\": \"far_toe\", \"frames\": [0, 1, 2, 3, 4, 5, 6, 7], \"max_drift\": 0, \"ground_y\": 59, \"max_ground_error\": 0}]. Root displacement per pose: [[0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]].\nPose constraint in native cells (y increases downward): {\"id\": \"lift\", \"landmark\": \"tip\", \"operation\": \"delta\", \"axis\": \"y\", \"frames\": [0, 4], \"minimum\": -27, \"maximum\": -21}.\nFrame 0 (140 ms): Ready, pennant lowered\nFrame 1 (90 ms): Begin the outward sweep\nFrame 2 (90 ms): Pass horizontal\nFrame 3 (100 ms): Raise the pennant\nFrame 4 (180 ms): Reach the high signal\nFrame 5 (100 ms): Reverse at the wrist\nFrame 6 (100 ms): Sweep down\nFrame 7 (120 ms): Return toward ready\nThe last frame must continue naturally into the first, without a duplicated endpoint.\n",
+    "findings": [
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "eye",
+        "frame": 0,
+        "next_frame": 1,
+        "speed": 7.142857142857142,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "eye",
+        "frame": 1,
+        "next_frame": 2,
+        "speed": 11.11111111111111,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "eye",
+        "frame": 2,
+        "next_frame": 3,
+        "speed": 11.11111111111111,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "eye",
+        "frame": 3,
+        "next_frame": 4,
+        "speed": 10.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "eye",
+        "frame": 4,
+        "next_frame": 5,
+        "speed": 5.555555555555555,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "eye",
+        "frame": 5,
+        "next_frame": 6,
+        "speed": 10.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "eye",
+        "frame": 6,
+        "next_frame": 7,
+        "speed": 10.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "eye",
+        "frame": 7,
+        "next_frame": 0,
+        "speed": 8.333333333333334,
+        "loop_boundary": true
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "pin",
+        "frame": 0,
+        "next_frame": 1,
+        "speed": 7.142857142857142,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "pin",
+        "frame": 1,
+        "next_frame": 2,
+        "speed": 11.11111111111111,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "pin",
+        "frame": 2,
+        "next_frame": 3,
+        "speed": 11.11111111111111,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "pin",
+        "frame": 3,
+        "next_frame": 4,
+        "speed": 10.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "pin",
+        "frame": 4,
+        "next_frame": 5,
+        "speed": 5.555555555555555,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "pin",
+        "frame": 5,
+        "next_frame": 6,
+        "speed": 10.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "pin",
+        "frame": 6,
+        "next_frame": 7,
+        "speed": 10.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "pin",
+        "frame": 7,
+        "next_frame": 0,
+        "speed": 8.333333333333334,
+        "loop_boundary": true
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frame": 0,
+        "next_frame": 1,
+        "speed": 21.428571428571427,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frame": 1,
+        "next_frame": 2,
+        "speed": 33.333333333333336,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frame": 2,
+        "next_frame": 3,
+        "speed": 33.333333333333336,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frame": 3,
+        "next_frame": 4,
+        "speed": 30.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frame": 4,
+        "next_frame": 5,
+        "speed": 22.22222222222222,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frame": 5,
+        "next_frame": 6,
+        "speed": 58.309518948453004,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frame": 6,
+        "next_frame": 7,
+        "speed": 58.309518948453004,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frame": 7,
+        "next_frame": 0,
+        "speed": 37.2677996249965,
+        "loop_boundary": true
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frame": 0,
+        "next_frame": 1,
+        "speed": 28.57142857142857,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frame": 1,
+        "next_frame": 2,
+        "speed": 35.13641844631533,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frame": 2,
+        "next_frame": 3,
+        "speed": 84.61970117626565,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frame": 3,
+        "next_frame": 4,
+        "speed": 56.568542494923804,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frame": 4,
+        "next_frame": 5,
+        "speed": 16.666666666666668,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frame": 5,
+        "next_frame": 6,
+        "speed": 30.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frame": 6,
+        "next_frame": 7,
+        "speed": 30.0,
+        "loop_boundary": false
+      },
+      {
+        "code": "MOTION_SPEED_EXCEEDED",
+        "severity": "fail",
+        "detail": "Time-aware landmark speed exceeds the contract.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frame": 7,
+        "next_frame": 0,
+        "speed": 25.0,
+        "loop_boundary": true
+      },
+      {
+        "code": "REQUIRED_MOTION_MISSING",
+        "severity": "fail",
+        "detail": "This feature did not move through its required range.",
+        "state": "signal",
+        "landmark": "tip",
+        "measured": 5.0
+      },
+      {
+        "code": "CONTACT_SLIDING",
+        "severity": "fail",
+        "detail": "Contact point slides in the declared movement coordinate system.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "drift": 12.649110640673518
+      },
+      {
+        "code": "CONTACT_GROUND_MISMATCH",
+        "severity": "fail",
+        "detail": "Contact point leaves the declared ground height.",
+        "state": "signal",
+        "landmark": "near_toe",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "error": 7.0
+      },
+      {
+        "code": "CONTACT_SLIDING",
+        "severity": "fail",
+        "detail": "Contact point slides in the declared movement coordinate system.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "drift": 13.038404810405298
+      },
+      {
+        "code": "CONTACT_GROUND_MISMATCH",
+        "severity": "fail",
+        "detail": "Contact point leaves the declared ground height.",
+        "state": "signal",
+        "landmark": "far_toe",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "error": 7.0
+      },
+      {
+        "code": "PHASE_CONSTRAINT_FAILED",
+        "severity": "fail",
+        "detail": "Observed signed phase motion violates the frozen interval.",
+        "state": "signal",
+        "phase": "lift",
+        "measured": [
+          0.0
+        ],
+        "minimum": -27,
+        "maximum": -21
+      },
+      {
+        "code": "ART_NOT_REVIEWED",
+        "severity": "review",
+        "detail": "Review identity, contours, timing, contact and intended movement separately.",
+        "state": "signal"
+      }
+    ],
+    "raw_sha256": "363d3de21db935707d40916356a5f81935d89f9839faa9db25e4104fe0851275",
+    "new_observations_required_after_replacement": true
+  }
+}

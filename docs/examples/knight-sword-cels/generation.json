@@ -1,0 +1,254 @@
+{
+  "model_key": "Create one exceptional hand-pixelled animation model key for a new premium late-1990s arcade fantasy action RPG: a SINGLE full-body knight in ornate but readable cobalt-steel full plate, side three-quarter view facing screen RIGHT. Full enclosed beaked armet with one narrow dark visor slit and a striking short deep crimson horsehair plume flowing back left. Indigo-blue steel shadows, icy silver metal edges, warm brass rim on prominent near pauldron, fluted breastplate with central ridge, flared faulds, crimson split waist sash, fully armored legs, articulated pointy steel boots. Solid, heroic human proportions, 6 heads tall, muscular stocky silhouette. Holds just ONE distinctive straight pale glacial cyan fantasy sword with both armored hands: simple long tapering diamond blade with cyan edge and dark navy fuller, a restrained short straight gold crossguard and dark grip, approx three quarters his standing height in blade length. In the resting pose the gauntlets are in front of waist, sword points diagonally upward to screen right at about 35 degrees from horizontal, clear space between blade and face. Feet apart, front boot toward the right. Keep everything including entire plume, full sword tip and both soles inside the frame with generous margin on every side. Strong old-school Japanese pixel art draftsmanship: intentional angular pixel clusters, controlled metal reflections, selective dark outlines, a tight palette, cool upper-left silver light with a few warm edge glints. No blur or gradients. Surfaces feel forged. Character centered slightly left on a WIDE transparent canvas, exact level side-view camera, no floor or shadow, no background, lettering, border, shields, magic trails, extra weapons or other characters. One sprite only, not a multi-cell sheet.",
+  "common": "Use the provided sprite as the EXACT identity and pixel-art style key. Re-draw a single whole-body cel for a whimsical original fantasy videogame sword-swing animation. Same beaked closed cobalt-and-silver armet, crimson plume, same broad gold-trimmed spiral pauldron and fluted cuirass, gold edged red split cloth, pointed plate boots, one straight glacial cyan-and-white blade with navy fuller + short gold guard; keep blade length and width comparable to the reference, including its very tip. Both gauntlets and sword are drawn together as part of the whole new pose. Knight always faces SCREEN RIGHT, same fixed eye-level side/three-quarter camera, scale, highlights and proportions. ONE knight with both full boots visible and ONE blade, all points and plumes comfortably INSIDE the canvas with transparent margin. Pure transparent background without glows, floor, shadows, motion traces, opponent, text, panels or effects. Redraw the anatomy, folds and overlapping plates as a coherent pose; expressive changes in the whole silhouette, not a rotated rigid idle drawing. The following is the exact single cinematic game animation moment; clock angles describe the direction from the golden guard to the sword TIP in the image plane (12 is screen top, 3 is screen right): ",
+  "poses": {
+    "01-draw": "Anticipation starts: sink slightly into the stance, red sash drops vertically. Gauntlets come upward and in toward chest. The sword points steeply upward and a little RIGHT (1 o’clock). Boots stay in their familiar places. Armor plates overlap as the upper body turns slightly away.",
+    "02-wind": "The dramatic wind-up drawing. The gauntlets have moved near the LEFT/back shoulder and lift. The bright sword blade, clearly behind the knight on the LEFT side of the canvas, points diagonally UP AND LEFT (10 o’clock). Torso twists left while the helmet still glances to the right. Left rear leg bears weight, red cloth hangs forward.",
+    "03-crest": "Extreme held anticipation. Knight crouches lower, shoulders draw back powerfully, gauntlets near the back of helmet. The sword trails almost horizontally LEFT, slightly upwards (9:35 o’clock) with the blade TIP far to the left of the plume. Full helmet readable and still looking RIGHT, torso well turned. The wide feet stay on the ground. Strong arcade silhouette.",
+    "04-rise": "Initial release of a broad stylized clockwise animated slash. Shifting body forward; raised hands are clearly OVER the head. Sword still points diagonally UP-LEFT (11 o’clock; tip to the upper-left of the gauntlets). Compress the stance slightly so the ENTIRE blade appears with transparent margin; if necessary allow wider composition. Sash and plume lag behind, front knee bends under the weight.",
+    "05-crown": "Fast high passing drawing: gauntlets move to just above and slightly ahead of helmet, point the ONE sword very steeply UP and a little RIGHT (12:50 on the clock). The tip lies clearly ABOVE and to the RIGHT of the visor. Silhouette now extends forward over bending front knee, helmet faces right, plume streams left. Full shining blade. Frame the whole sword, allow headroom.",
+    "06-streak": "Broad outward sweeping drawing. Both arms in front of chest, right of visor, shoulders rotate significantly, body and hips lean forward in a wide grounded pose; plume and red waist cloth trail LEFT. The one sword runs from the gauntlets **nearly HORIZONTALLY to screen RIGHT** (about 2:55). Show the entire long cyan blade cleanly against transparent space, no extra shape, no motion streaks.",
+    "07-fall": "The low follow-through silhouette of the same swing. Gauntlets now extended forward between belt and lower chest, helm and shoulder follow forward, front knee deeply flexed, rear heel rolls up. Blade points DOWN and RIGHT (4:10), its tip extending in front of the knight well above the floor. Rear boot stays in frame.",
+    "08-low": "Lowest passing beat: settled forward with the long cyan blade still pointing diagonally DOWN-RIGHT (4:45), tip now a small distance ABOVE the plane of the toes, both gauntlets close in at the front hip. Red split cloth and plume continue drifting slightly after body slows. Show a strong bent forward knee and helmet directed right.",
+    "09-recover": "Recovery up from low arc. Gauntlets draw back toward waist, torso becoming upright, front knee straightens partway, visor stays directed right. Sword points outward to the RIGHT with a shallow DOWNWARD angle (3:25); it is still below the idle diagonal. Red cloth is settling, decorative plate silhouette and grounded boots consistent.",
+    "10-return": "Ease back into beginning watch stance. Body shoulders almost square as in the model key, hips over the same grounded feet. Hands at belt, long ice-blue blade pointing UP-RIGHT at a shallow angle (2:18), almost the model key but a few degrees lower. Red plume settles, warm gold trim catches the same key light."
+  },
+  "generator": "ImageGen",
+  "model_key_output": "originals/00-watch.png",
+  "primary_reference": "originals/00-watch.png",
+  "refinement_batches": [
+    {
+      "id": "batch-wind",
+      "common": "Draw ONE unique, clean, whole-body in-between cel of the knight for an arcade game animation. The FIRST reference shows the exact previous cel, the SECOND the next cel. Preserve the full enclosing helmet, red crest and split red tabard, gold edged spiral pauldron, blue steel plates, plated boots and ONE glacial pale cyan straight sword with dark fuller and single gold crossguard. Same character, size, dominant lighting and beautiful controlled pixel clusters. Compose the full body, both boots and full blade TIP inside one transparent frame with air on every edge. Same locked side camera facing screen RIGHT. One pose only. No glow, ground shadow, effects, motion trails or double images. Draw a coherent whole figure and the in-between blade position, with fresh armor overlaps, cloth and plume. Do not blend the two images. ",
+      "jobs": [
+        {
+          "name": "00b-lift",
+          "refs": [
+            "00-watch",
+            "01-draw"
+          ],
+          "pose": "The sword has started to rise with the tip halfway along the arc between the two references: blade points diagonally upper-right roughly 45 degrees. The paired gauntlets have lifted from belt to lower ribs. Hips sink just a little."
+        },
+        {
+          "name": "01b-upright",
+          "refs": [
+            "01-draw",
+            "02-wind"
+          ],
+          "pose": "Exactly the upright transition through twelve o’clock as the knight draws the blade back: the one sword rises VERTICALLY (tip straight ABOVE the grip, slight left lean of no more than 5 degrees) in front of the upper body, gauntlets near the upper chest. Shoulders still intermediate and visor looks right. Leave an ample margin above the single blade tip, take the camera wide enough for whole knight and sword."
+        },
+        {
+          "name": "01c-over",
+          "refs": [
+            "01-draw",
+            "02-wind"
+          ],
+          "pose": "Late phase in the transition toward the rear shoulder: BOTH hands near the front edge of the far pauldron, one sword clearly angled diagonally UP-LEFT ~11 o’clock, blade visible in the space just over and to the left of the helmet, not horizontal. Lateral stance halfway toward the wider wind-up, plume drifts left. Both boots and very tip fully framed."
+        }
+      ]
+    },
+    {
+      "id": "batch-pass",
+      "common": "Create a single new in-between drawing using the first reference as the prior pose and the second reference as the next pose. Draw the same entire fully armored knight and single sword as a coherent original arcade pixel cel. Preserve beaked visor, red plume and tassets, gold shoulder edging and gold crossguard, glacial cyan blade and tiny navy fuller, one complete figure and sword only. Keep lighting, side camera, size and boot placement; true transparent canvas with full silhouette in frame and clear space around the tip. No VFX, captions, environments, floor or shadows. ",
+      "jobs": [
+        {
+          "name": "06b-pass",
+          "refs": [
+            "06-streak",
+            "07-fall"
+          ],
+          "pose": "Rightward sweep continuing from chest height towards a low follow-through. Hands are midway down, in front of the lower chest. One straight sword leans just slightly toward the ground, about 8 degrees BELOW the horizontal to screen right. Front knee remains compressed as weight flows into it and the crimson cloth drifts left. Exactly one single readable blade, same length, whole boots."
+        }
+      ]
+    },
+    {
+      "id": "batch-arc",
+      "common": "Draw ONE unique, clean, whole-body in-between cel of the knight for an arcade game animation. The FIRST reference shows the exact previous cel, the SECOND the next cel. Preserve the full enclosing helmet, red crest and split red tabard, gold edged spiral pauldron, blue steel plates, plated boots and ONE glacial pale cyan straight sword with dark fuller and single gold crossguard. Same character, size, dominant lighting and beautiful controlled pixel clusters. Compose the full body, both boots and full blade TIP inside one transparent frame with air on every edge. Same locked side camera facing screen RIGHT. One pose only. No glow, ground shadow, effects, motion trails or double images. Draw a coherent whole figure and the in-between blade position, with fresh armor overlaps, cloth and plume. Do not blend the two images. ",
+      "jobs": [
+        {
+          "name": "04b-turn",
+          "refs": [
+            "04-rise",
+            "05-crown"
+          ],
+          "pose": "Early fast over-the-top rotation between the two reference poses. The tip swings toward the top of the screen: show a distinctly STEEP upper-LEFT blade, about 11 o’clock, 30 degrees LEFT of the vertical, tip to the LEFT and very far ABOVE the gold guard. The paired gauntlets sit just above the visor, shoulders pushing forward. Crimson waist cloth still streams back. Full steel edge and entire tip INSIDE the frame, give generous vertical margin."
+        },
+        {
+          "name": "04c-apex",
+          "refs": [
+            "04-rise",
+            "05-crown"
+          ],
+          "pose": "Midway over the crown, blade passes almost STRAIGHT VERTICAL ABOVE the grip (at twelve o’clock, a very slight lean RIGHT). Hands forward and near visor height, body compressing into wide athletic stance, front knee bends, near shoulder foreshortens. Single complete long straight sword tip against transparent sky, maintain room above it. Helm clearly behind the hands, looking right. Match comparable sword length from shoulder to tip with the two references."
+        },
+        {
+          "name": "05b-flash",
+          "refs": [
+            "05-crown",
+            "06-streak"
+          ],
+          "pose": "In-between on the downward rightward sweep. Sword is now diagonally UP AND RIGHT about 28 degrees above horizontal; tip is well to the right and still ABOVE the hands. Both gauntlets passing forward from forehead height toward shoulder height. Hips and shoulders swing with the new pose, sash now trails behind. There is a clear gap between helmet and blade. Wide from full sabatons to farthest tip."
+        }
+      ]
+    },
+    {
+      "id": "batch-cloth",
+      "common": "Draw ONE unique, clean, whole-body in-between cel of the knight for an arcade game animation. The FIRST reference shows the exact previous cel, the SECOND the next cel. Preserve the full enclosing helmet, red crest and split red tabard, gold edged spiral pauldron, blue steel plates, plated boots and ONE glacial pale cyan straight sword with dark fuller and single gold crossguard. Same character, size, dominant lighting and beautiful controlled pixel clusters. Compose the full body, both boots and full blade TIP inside one transparent frame with air on every edge. Same locked side camera facing screen RIGHT. One pose only. No glow, ground shadow, effects, motion trails or double images. Draw a coherent whole figure and the in-between blade position, with fresh armor overlaps, cloth and plume. Do not blend the two images. ",
+      "jobs": [
+        {
+          "name": "06c-trail",
+          "refs": [
+            "06b-pass",
+            "07-fall"
+          ],
+          "pose": "A new late in-between frame just before the second pose. The two red, gold-edged tabard tails are VERY IMPORTANT in this pose: one hangs diagonally DOWN and BACK-LEFT at 45 degrees, midway between the sideways streaming cloth of image 1 and the nearly vertical drape of image 2; the other hangs halfway back with the tip visibly below the waist. The blade continues a little down-right at about 15 degrees below horizontal. Hands at lower chest ribs, front knee loaded, back heel partly lifted. Show the cloth catching up with the body in this drawing. Keep helmet and single blade distinct."
+        }
+      ]
+    },
+    {
+      "id": "batch-launch-return",
+      "common": "Draw ONE unique, clean, whole-body in-between cel of the knight for an arcade game animation. The FIRST reference shows the exact previous cel, the SECOND the next cel. Preserve the full enclosing helmet, red crest and split red tabard, gold edged spiral pauldron, blue steel plates, plated boots and ONE glacial pale cyan straight sword with dark fuller and single gold crossguard. Same character, size, dominant lighting and beautiful controlled pixel clusters. Compose the full body, both boots and full blade TIP inside one transparent frame with air on every edge. Same locked side camera facing screen RIGHT. One pose only. No glow, ground shadow, effects, motion trails or double images. Draw a coherent whole figure and the in-between blade position, with fresh armor overlaps, cloth and plume. Do not blend the two images. ",
+      "jobs": [
+        {
+          "name": "03b-launch",
+          "refs": [
+            "03-crest",
+            "04-rise"
+          ],
+          "pose": "Bridge the held rearward pose and its first upward release. Arms-and-shoulders halfway between the two provided images; one gauntlet cluster rises from beside the visor toward its upper edge. Sword still directed LEFT and only 15 degrees UP from the horizontal; single straight azure tip high on the left. Body begins unfolding forward, cape tails just start streaming left. Place the knight fully on the transparent plane."
+        },
+        {
+          "name": "09b-level",
+          "refs": [
+            "09-recover",
+            "10-return"
+          ],
+          "pose": "The return to watch, with the blade slightly ABOVE horizontal to screen right, about 9 degrees up. Hands have settled at waist; body between the slight stoop in the prior frame and the erect model pose, red tabard settles with its lower tip drifting to the left. Right-facing entire figure, both pointed boots and full sword visible."
+        }
+      ]
+    },
+    {
+      "id": "revision-lowpoint",
+      "common": "Create one fully redrawn premium pixel-art arcade fantasy knight cel of the exact knight in the reference images. Preserve his plate armor, plume, brass pauldron and crossguard, one ice-blue sword and two gauntlets. Keep the fixed side camera and full-body view. All artwork isolated on a real transparent canvas with wide clear margins. ",
+      "jobs": [
+        {
+          "name": "07d-lowpoint",
+          "refs": [
+            "07-fall",
+            "08-low"
+          ],
+          "pose": "Re-draw the LOW EXTREME pose for this fantasy animation. The main visual change is a much steeper diagonal: in both references the blade is still near horizontal, about 20 degrees down. In this NEW drawing the cyan sword must point DRASTICALLY MORE DOWNWARD, about 48 to 55 degrees BELOW the horizontal, diagonally toward the lower right. The fully visible single silver-blue blade should read like a long slanted backslash from the gold guard to its tip. Put the gold crossguard several inches in front of the belt at hip height, and the very TIP at BOOT-ANKLE HEIGHT, slightly ABOVE the floor and about one boot length to the RIGHT of the front toe. The tip must be lower than both knees and far lower than either gauntlet in image coordinates. Because the blade drops steeply, the tip is LESS FAR to the right than in the references. Arms forward, deep bent leading knee in a magnificent whole-body follow-through, torso tipped forward, helmet looking right/down, burgundy cloth catches up behind his knee. Include all of one connected straight full-length blade and two boots, no glowing marks or trails."
+        }
+      ]
+    },
+    {
+      "id": "batch-settle",
+      "common": "Draw ONE unique, clean, whole-body in-between cel of the knight for an arcade game animation. The FIRST reference shows the exact previous cel, the SECOND the next cel. Preserve the full enclosing helmet, red crest and split red tabard, gold edged spiral pauldron, blue steel plates, plated boots and ONE glacial pale cyan straight sword with dark fuller and single gold crossguard. Same character, size, dominant lighting and beautiful controlled pixel clusters. Compose the full body, both boots and full blade TIP inside one transparent frame with air on every edge. Same locked side camera facing screen RIGHT. One pose only. No glow, ground shadow, effects, motion trails or double images. Draw a coherent whole figure and the in-between blade position, with fresh armor overlaps, cloth and plume. Do not blend the two images. ",
+      "jobs": [
+        {
+          "name": "08b-settle",
+          "refs": [
+            "08-low",
+            "09-recover"
+          ],
+          "pose": "A half-rise in recovery. The armored knight is visibly HALFWAY between the wide, low crouch of the first drawing and the tall narrow stance of the second. Knees still partly flexed, hips still lower than the final pose, front boot remains set, rear boot halfway on the path home, shoulders beginning to open. Hands draw back toward the far edge of the hip. The one cyan blade points slightly downward to the right, about 12 degrees below horizontal; its tip is still in front. Scarlet waist tails relax near knees. Show the entire coherent silhouette, visor facing right."
+        }
+      ]
+    },
+    {
+      "id": "revision-plume",
+      "common": "Make this one localized correction to the supplied pixel-art game animation drawing. ",
+      "jobs": [
+        {
+          "name": "03b-clean",
+          "refs": [
+            "03b-launch"
+          ],
+          "pose": "Correct a single drawing mistake. The sprite currently has TWO bright red hair-like tufts in its upper half. KEEP the higher crimson crest attached to the crown of the closed helmet. Completely REMOVE the lower, extra hair tuft that is emerging from the gold sword hilt behind the raised gloves, leaving clean empty transparent space where this stray tuft was. The sword guard, grip and pommel are bare plain metal with no tassel. There must be exactly ONE red helmet plume, solely at the top of the knight’s helmet, and the red/gold split waist cloth below his belt. Preserve the existing full-body pose, silhouette of boots, hands near brow, leftward near-horizontal sword direction, blade length, gold spiral pauldron, detailed pixel style and all other proportions. One isolated full figure on true transparent canvas with all endpoints visible."
+        }
+      ]
+    },
+    {
+      "id": "batch-gather",
+      "common": "Draw ONE unique, clean, whole-body in-between cel of the knight for an arcade game animation. The FIRST reference shows the exact previous cel, the SECOND the next cel. Preserve the full enclosing helmet, red crest and split red tabard, gold edged spiral pauldron, blue steel plates, plated boots and ONE glacial pale cyan straight sword with dark fuller and single gold crossguard. Same character, size, dominant lighting and beautiful controlled pixel clusters. Compose the full body, both boots and full blade TIP inside one transparent frame with air on every edge. Same locked side camera facing screen RIGHT. One pose only. No glow, ground shadow, effects, motion trails or double images. Draw a coherent whole figure and the in-between blade position, with fresh armor overlaps, cloth and plume. Do not blend the two images. ",
+      "jobs": [
+        {
+          "name": "01a-gather",
+          "refs": [
+            "01-draw",
+            "01b-upright"
+          ],
+          "pose": "Fill the slow preparatory arc halfway between these exact two sword positions: place blade tip above and slightly RIGHT of its gold guard, the straight blade tilted only 16 degrees to the RIGHT of vertical, about 12:32 on a clock, about -74° from horizontal screen-right. The blade is clearly steeper than image 1 but not yet vertical as image 2. Hands close together at upper chest, gold spiral pauldron visible, armored body and leading knee midway in their turn. The helmet bears exactly ONE red plume, the gold crossguard has no tassel. Leave ample transparent headroom at tip; both boots visible."
+        }
+      ]
+    },
+    {
+      "id": "revision-continuity",
+      "common": "Create one corrected original cel of the same plate-armored fantasy knight in the supplied references. Redraw the complete figure and the single prop in the exact classic arcade pixel style, with transparent margins, cool silver plate edges, dark cobalt shadows, a restrained palette and one intact red helmet plume. These are whole-body videogame animation drawings. No shadow, floor, extra shapes, captions or effects. ",
+      "jobs": [
+        {
+          "name": "00b-soft",
+          "refs": [
+            "00-watch",
+            "00b-lift"
+          ],
+          "pose": "Replace the second drawing with a genuinely halfway pose for the opening of the animation. The old second cel already crouches markedly lower than the upright knight in the first; the abrupt drop of his visor is the problem. In the new cel keep the legs nearly as straight as the FIRST, hips only gently sunk, closed helmet just a modest distance lower and slightly forward, about halfway down between the two visors when boots line up. Lifting hands approach his lower ribs and the one sword is between the two diagonals, about 40 degrees above horizontal to screen right. Helmet proportions, body mass and sword length match the model key. Preserve gold rims, subtle engraved pauldron and single crimson crest and sash. Fully visible on transparent canvas, both boots in their natural stance."
+        },
+        {
+          "name": "07d-long",
+          "refs": [
+            "07d-lowpoint",
+            "07-fall"
+          ],
+          "pose": "Correct the sword model continuity of the FIRST image. Keep its expressive low forward body and down-right slash silhouette with a single oblique blade pointing down about forty to forty-five degrees. In the first image the steel blade looks too short. Draw the proper straight sword, about THIRTY PERCENT LONGER from guard to tip, matching the long prop visible in the second image. To accommodate the full visible length with its tip still a little ABOVE the floor, RAISE the two gauntlets and the gold crossguard about one forearm thickness, to LOWER RIBCAGE height, extending forward rather than hanging at the belt. Tip now should reach down and notably farther right than the front foot. Keep one complete long tapering ice-blue blade with the navy fuller; tip must not enter the ground. Do not change the helmet design, short single red plume, plated boots, or gold trimmed shoulder. Entire figure and single sword in frame."
+        }
+      ]
+    },
+    {
+      "id": "revision-anticipation",
+      "common": "Use the input drawings as model references. Draw ONE NEW entire side-three-quarter full-body fantasy arcade animation cel, with a single long sword, right-facing knight, transparent background. Match the exact hard-edged hand-pixel artwork, single crimson crest, silver and indigo full plate with gold filigree, closed beaked helm and one long split red tabard. Keep dark clean silhouettes, full plume, both soles and tip inside transparent margins.",
+      "jobs": [
+        {
+          "name": "00c-bend",
+          "refs": [
+            "01-draw",
+            "00-watch"
+          ],
+          "pose": "Key in-between of an actor bending both knees to prepare an action. Start with the FIRST image (the bent-knee drawing) as your main pose and straighten his legs PARTWAY. Keep the size of the head, torso and boots as in the first reference. His visor should be about HALF A HELMET higher above the ground than in the first reference; it should remain distinctly LOWER than the second, straight-backed model key when aligned on the footwear. Give both knees a light bend, let his hips still sit back slightly, and hold his gauntlets halfway between belt and lower sternum so they are moving upward, shoulder relaxes into the lift. The two hands hold one identical slender longsword, its long blade rising diagonally to the right at 43 DEGREES above horizontal, halfway between the drawings. Make the legs' stance, height of hands, and tilt of sword clearly distinct from BOTH reference poses. Keep the camera locked, no change of angle, no foreshortening, no background or floor. Side-on view same as the references. Render a single complete hood-to-toe pose. No motion lines or second blade."
+        }
+      ]
+    }
+  ],
+  "original_sha256": {
+    "00-watch": "2838f3b2d91d763f7497be3e69d62c58f723a10970ee1c4930603a819f23d511",
+    "00b-lift": "56d1d8a88673a9b21cd5b6d0008ac07d88f3d7cb4a4bf9617afbaa34d9e318f3",
+    "00b-soft": "97c55a6e1009c169a9c43f259c3d84c598f750be4799c0b90fd7e0b2320dccb5",
+    "01-draw": "b39631673d1965fe08f0b60d28fc5cea58bada48223e08b42703446cff77b759",
+    "01a-gather": "741b1e72b5f2a6fc61808b89b9e3642e9fda11622fc7501d2c4b11a72e8a1236",
+    "01b-upright": "4d5bc41bc3e1c435cca7c1b6b76641d81af38ae08abae5bbdb65796fd6bcc084",
+    "01c-over": "6386d85d6bb70f0a34f5cad08cfe5da672738f15ae440e6b5d6a13782065a515",
+    "02-wind": "66d3a1975f4ffe9257dc5f23cfa64d1cc05efe359b71bcf0d3b517a98a062ac2",
+    "03-crest": "12477708237ca92418db16111d95d371979651784e833ee71555e9711c3f8c71",
+    "03b-clean": "cd998afa6790e27551a2139b60bdde2bd180aafaed6b65327eb034a31452ef4b",
+    "03b-launch": "4b3f34a14917b6ec03151d90f9f4be94250ccec0c278460b1a7f502b59b1de32",
+    "04-rise": "5b1ec2a92484a2db7902a8100483ed0d326b991708263141225ebf6877a51a50",
+    "04b-turn": "45f654e51d94104726b9cfe997ac579e3db1b3505951d473ddb31c73fa9daf11",
+    "04c-apex": "c83430eb7b9b86af849f4d6835e6e35336802b80a7276904ae0c602886bf50ba",
+    "05-crown": "a412508dbadb87d4d52209958648186a7d14763aa7a2ed28021c91cb8e20d6a9",
+    "05b-flash": "8e6560ecd4e8bf0edf7e6c12444c93f5f3d91ef3396dba4731bdc0e69640d3a2",
+    "06-streak": "50ca973d44dccf1446a3529b6aced57902dce90717b7e265a844a609a6217423",
+    "06b-pass": "64523b58839f2716481b6abda83d8925e3f7ce68847fc820836b6d035e34cea0",
+    "06c-trail": "a314bbef5ef6d8bee5518b611427dc52ad6dd8bbd05107a1e098610fbf3214ae",
+    "07-fall": "8f9066593c235ba13e4fcf4e86e5de0aa6afc90018f87d48dba7b739465d6431",
+    "07d-long": "e7a32b991017c89ff794e415cbed3bdea551c009ed01b711556e13eb2470e145",
+    "07d-lowpoint": "33e51837933feef87452777ca1a11af5d787e97c12047434e08621534d34fadf",
+    "08-low": "5b3df6224cd737b074dd302b077878e006107764c0cb274d258106129b1a74a3",
+    "08b-settle": "1763f50cd4d9ff09e230a04d145a8ce8ffdab234ad3948d790bd8cc3f9ff82f5",
+    "09-recover": "664d2752ff2ad3b8ec3a2047a5bc6b5345bde382ba0b3c8659a97af5fde69201",
+    "09b-level": "4659b8befd1274df71ecbe1170f70359a3cb8dc29a0be34a613aa8149f754c5e",
+    "10-return": "749b83c0654ddc81bce6c48bba9b4f42f015959fc77063d93a866135a44b07be",
+    "00c-bend": "204e14513595ff8f932164878750bfffa887f05ccc4c577ff4d68c63fb98d103"
+  },
+  "selection": "cels.json",
+  "backdrop": "stage/provenance.json"
+}

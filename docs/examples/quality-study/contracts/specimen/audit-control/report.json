@@ -1,0 +1,105 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "status": "fail",
+  "scope": "geometry_check_only",
+  "acceptance": "exact",
+  "provenance": {
+    "source_sha256": "59f03d4cf7bd6b57d4e1760876f2692c031172f7cbb6d3de0573a0496f5b8a7e",
+    "decoded_rgba_sha256": "353d085aa8ca314cfbd96111730530af5a981a839adcded13bc80218ae03dd48",
+    "sample_scope": "decoded_rgba8_without_exif_or_color_management",
+    "profile_sha256": "0c2952943f912096038f1808ca6bc6297d260d4ae599464a0284d4b94e306a6b",
+    "source_path": "control.png",
+    "profile_path": "profile.json"
+  },
+  "geometry": {
+    "status": "fail",
+    "rendered_size": {
+      "width": 20,
+      "height": 140
+    },
+    "logical_size": {
+      "width": 4,
+      "height": 28
+    },
+    "expected_render_size": {
+      "width": 16,
+      "height": 112
+    },
+    "scale_x": 5.0,
+    "scale_y": 5.0,
+    "exact_integer_division": true,
+    "square_logical_pixel": true,
+    "integer_scale": 5,
+    "issues": [
+      {
+        "code": "RENDER_SIZE_MISMATCH",
+        "severity": "fail",
+        "detail": "Expected 16x112 px, got 20x140 px."
+      }
+    ]
+  },
+  "input_size": {
+    "width": 20,
+    "height": 140
+  },
+  "logical_size": {
+    "width": 4,
+    "height": 28
+  },
+  "grid_preview": {
+    "kind": "approximate",
+    "rounded_boundaries_can_coincide": true
+  },
+  "metrics": {
+    "grid_measurable": false,
+    "grid_score": null,
+    "uniform_rgba_cells": null,
+    "nonuniform_rgba_cells": null
+  },
+  "issues": [
+    {
+      "code": "RENDER_SIZE_MISMATCH",
+      "severity": "fail",
+      "detail": "Expected 16x112 px, got 20x140 px."
+    }
+  ],
+  "note": "No resampling performed; grid lines show proposed boundaries only.",
+  "contract": {
+    "schema_version": 1,
+    "name": "Generated contract 1",
+    "logical_size": "4x28",
+    "scale": 4,
+    "alpha": "binary",
+    "transparent_rgb": "exact",
+    "max_colors": 22,
+    "allowed_palette": [
+      "#00000000",
+      "#8638F4FF",
+      "#0D106DFF",
+      "#665176FF",
+      "#439E35FF",
+      "#3E2FF6FF",
+      "#FCFA2EFF",
+      "#632504FF",
+      "#B9D72AFF",
+      "#8F3593FF",
+      "#80746AFF",
+      "#7BD3C5FF",
+      "#7496CEFF",
+      "#67BAA5FF",
+      "#705B97FF",
+      "#CDEA81FF",
+      "#4656A9FF",
+      "#85BA38FF",
+      "#3BFD5DFF",
+      "#277764FF",
+      "#53F666FF",
+      "#432BC8FF",
+      "#5E0F35FF"
+    ]
+  },
+  "artistic_status": "not_reviewed",
+  "acceptance_mode": "strict_profile"
+}

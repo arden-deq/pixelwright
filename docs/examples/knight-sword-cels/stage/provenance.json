@@ -1,0 +1,86 @@
+{
+  "generator": "ImageGen built-in",
+  "generation_id": "exec-14ee73f3-0538-4e92-a0a5-1d09665aeb69",
+  "prompt": {
+    "path": "prompt.txt",
+    "sha256": "9bc8abf9119c8077b82ba4ce7e64d558f1f21f642c5366cbb5363b2dccb55eda"
+  },
+  "original": {
+    "path": "original.png",
+    "file_sha256": "325c60b4ccf0fa1ffec864980e66d086aea87204797851c226aa09037e76c83c",
+    "native_rgba_sha256": "d9a648eaced13b60588cec72b06151b66928d6af7d03cd707d92c115f2fb1f95",
+    "dimensions": [
+      1672,
+      941
+    ]
+  },
+  "target": {
+    "logical_size": [
+      256,
+      144
+    ],
+    "max_colors": 72,
+    "alpha": "opaque",
+    "floor_contact_band_y": [
+      124,
+      128
+    ]
+  },
+  "attempts": [
+    {
+      "image": {
+        "path": "rejected-median-cut.png",
+        "file_sha256": "2751861d310ddb40d89915c31609815dac9814a79e827c2f2c36ccdb33a42247",
+        "native_rgba_sha256": "f63d04c7da5d8f56790014b528237bb1ab0d92332d69ba21ef620442bdde2c36",
+        "dimensions": [
+          256,
+          144
+        ]
+      },
+      "status": "changes_needed",
+      "method": "One BOX projection, then global 72-color median cut without dithering.",
+      "measurements": {
+        "crescent_brightest_rgb": [
+          147,
+          133,
+          136
+        ],
+        "window_highest_red_rgb": [
+          147,
+          133,
+          136
+        ]
+      },
+      "diagnosis": "The two stained-glass windows and the ivory crescent received the same gray representative highlight."
+    },
+    {
+      "image": {
+        "path": "native.png",
+        "file_sha256": "a65c4bdf737c11e5ea6d5831025fb0ade211301d76492ceda9c7c90e6a82f00b",
+        "native_rgba_sha256": "ce0ad03cd2d630987ea0a8579b28c2c911750e581975e7c7d8cf64e824fe05b3",
+        "dimensions": [
+          256,
+          144
+        ]
+      },
+      "status": "accepted",
+      "method": "One BOX projection. Allocate 60 median-cut inks to the whole image and up to 12 max-coverage inks to bright, green and warm cells. Select the nearest RGB entry without dithering.",
+      "measurements": {
+        "crescent_brightest_rgb": [
+          250,
+          240,
+          209
+        ],
+        "window_highest_red_rgb": [
+          218,
+          165,
+          109
+        ]
+      },
+      "actual_color_count": 72,
+      "review": "Inspected the native plate at 3x and composited the newly drawn watch pose. Pale crescent and amber lancets remain at opposite edges. The plume, guard and silver blade read over the dark open court. The flanking pillars and foreground flagstone seams remain legible."
+    }
+  ],
+  "reproduction": "tools/knight_sword_cels/stage.py project_stage(original)",
+  "shadow": "Render from the cel sole silhouettes on the flagstones using the existing plate inks."
+}

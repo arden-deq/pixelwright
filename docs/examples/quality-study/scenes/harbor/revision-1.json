@@ -1,0 +1,14 @@
+{
+  "failed_checks": [
+    "signature",
+    "subject_readability"
+  ],
+  "diagnosis": "The foreground overlaps the subject's locked features or required visible area.",
+  "change": {
+    "foreground_axis": [
+      54,
+      3
+    ]
+  },
+  "brief_sha256": "ad18a48d805afd97da2286453450d78653d38119da4227f1c12359235ae6fffb"
+}

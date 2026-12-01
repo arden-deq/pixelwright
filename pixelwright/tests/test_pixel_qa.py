@@ -160,6 +160,68 @@ class GridAuditTests(unittest.TestCase):
             changed = np.any(displayed != plain, axis=2)
             np.testing.assert_array_equal(np.flatnonzero(changed[1, :]), np.arange(0, source.width, scale))
             np.testing.assert_array_equal(np.flatnonzero(changed[:, 1]), np.arange(0, source.height, scale))
+            with Image.open(paths["grid_detail"]) as detail:
+                self.assertLessEqual(max(detail.size), 434)
+
+    def test_grid_stays_visible_on_cyan_and_dark_teal_sources(self):
+        source = Image.new("RGBA", (8, 4), (0, 215, 245, 255))
+        source.paste((0, 55, 69, 255), (4, 0, 8, 4))
+        audit = pqa.inspect_image(source, (2, 1))
+        with tempfile.TemporaryDirectory() as td:
+            paths = pqa.write_audit(audit, Path(td))
+            with Image.open(paths["grid_lines"]) as lines, Image.open(paths["overlay"]) as overlay:
+                np.testing.assert_array_equal(
+                    np.array(overlay), np.array(Image.alpha_composite(source, lines).convert("RGB")))
+                self.assertLess(overlay.getpixel((0, 1))[1], 150)
+                self.assertGreater(overlay.getpixel((4, 1))[1], 150)
+                self.assertEqual(overlay.getpixel((7, 3)), (0, 55, 69))
+
+    def test_native_detail_preserves_each_cell_with_both_exterior_edges(self):
+        source = Image.new("RGBA", (2, 1), (11, 99, 133, 255))
+        source.putpixel((1, 0), (72, 0, 31, 255))
+        audit = pqa.inspect_image(source, (2, 1))
+        with tempfile.TemporaryDirectory() as td:
+            paths = pqa.write_audit(audit, Path(td))
+            report = json.loads(Path(paths["report"]).read_text())
+            self.assertFalse(report["metrics"]["grid_measurable"])
+            crop = report["grid_preview"]["detail"]
+            self.assertEqual(crop["logical_box_half_open"], [0, 0, 2, 1])
+            self.assertEqual(crop["gutter_px"], 2)
+            self.assertEqual(crop["source_pixel_zoom"], 12)
+            with Image.open(paths["grid_detail"]) as photo:
+                detail = np.array(photo)
+            self.assertEqual(detail.shape, (16, 30, 3))
+            for x in (0, 14, 28):
+                self.assertFalse(np.array_equal(detail[4, x], detail[4, x+1]))
+            for y in (0, 14):
+                self.assertFalse(np.array_equal(detail[y, 4], detail[y+1, 4]))
+            self.assertTrue(np.all(detail[2:14, 2:14] == source.getpixel((0, 0))[:3]))
+            self.assertTrue(np.all(detail[2:14, 16:28] == source.getpixel((1, 0))[:3]))
+
+    def test_detail_follows_exact_failure_to_last_cell(self):
+        source = Image.new("RGBA", (140, 20), (20, 20, 20, 255))
+        source.putpixel((139, 19), (21, 20, 20, 255))
+        audit = pqa.inspect_image(source, (70, 10), tolerance=8)
+        with tempfile.TemporaryDirectory() as td:
+            paths = pqa.write_audit(audit, Path(td))
+            crop = audit.result["grid_preview"]["detail"]
+            self.assertEqual(crop["focus"], "first_nonuniform_cell")
+            self.assertEqual(crop["logical_box_half_open"], [46, 0, 70, 10])
+            with Image.open(paths["grid_detail"]) as detail:
+                self.assertGreater(detail.getpixel((detail.width-3, detail.height-3))[0], 100)
+
+    def test_tiny_geometry_failure_does_not_hide_proposed_lines_under_a_banner(self):
+        source = Image.new("RGBA", (7, 5), (245, 155, 40, 255))
+        geometry = pqa.grid_geometry(source.size, (4, 2))
+        with tempfile.TemporaryDirectory() as td:
+            paths = pqa.write_geometry_failure(source, (4, 2), Path(td), geometry)
+            with Image.open(paths["grid_lines"]) as lines, Image.open(paths["overlay"]) as overlay:
+                np.testing.assert_array_equal(
+                    np.array(overlay), np.array(Image.alpha_composite(source, lines).convert("RGB")))
+                self.assertNotEqual(overlay.getpixel((2, 1)), source.getpixel((2, 1))[:3])
+            self.assertFalse((Path(td) / "grid_detail.png").exists())
+            report = json.loads(Path(paths["report"]).read_text())
+            self.assertEqual(report["grid_preview"]["kind"], "approximate")
 
     def test_geometry_mismatch_creates_overlay_and_error_report(self):
         with tempfile.TemporaryDirectory() as td:
@@ -253,7 +315,7 @@ class GridAuditTests(unittest.TestCase):
             out = td / "output"
             status = pqa.run_cli(["inspect", str(image), "--logical-size", "8x8", "--out-dir", str(out)])
             self.assertEqual(status, 0)
-            for name in ("report.json", "grid_overlay.png", "grid_lines.png", "logical_preview.png", "violation_mask.png", "correction_prompt.txt"):
+            for name in ("report.json", "grid_overlay.png", "grid_lines.png", "grid_detail.png", "logical_preview.png", "violation_mask.png", "correction_prompt.txt"):
                 self.assertTrue((out / name).is_file())
             obj = json.loads((out / "report.json").read_text())
             self.assertEqual(obj["status"], "pass")

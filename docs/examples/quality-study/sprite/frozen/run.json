@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "frozen": {
+    "contract.json": "4da99284b2137ae5ba2faabd341b78e00b099182aeac4be1f96b1ed6822c23e4",
+    "reference-source.png": "4a64b5b5b21429bf545394eb3415554a8e151f6148cd1856f4f0b89a56dd8936",
+    "reference-native.png": "4a64b5b5b21429bf545394eb3415554a8e151f6148cd1856f4f0b89a56dd8936",
+    "source-spec.json": "03ad1cc7c242be3d67986e51e57bd1193cdbdc4f140c3b4132d662ceaec893b9",
+    "prompts/walk.txt": "49708106cb477e9877df8d7488c2f62e1b4057f2e591685defabda6611776924"
+  },
+  "states": {
+    "walk": {
+      "sha256": "39b813c2a89c92699ca9f8bfbd8b9a55c81dc5ffbbf97df44ec691616b1f6549",
+      "contract_sha256": "4da99284b2137ae5ba2faabd341b78e00b099182aeac4be1f96b1ed6822c23e4",
+      "reference_sha256": "4a64b5b5b21429bf545394eb3415554a8e151f6148cd1856f4f0b89a56dd8936",
+      "prompt_sha256": "49708106cb477e9877df8d7488c2f62e1b4057f2e591685defabda6611776924",
+      "producer": {
+        "method": "Meridian Post indexed-cell authoring recipe"
+      },
+      "history": [
+        {
+          "path": "history/walk/90d5e2e6a644447fb79a6f8fd496145b",
+          "sha256": "52ee1ddd56c709a7ae9cc22f1f6f41edac6f7c392227e212185654e1e5c2091f"
+        },
+        {
+          "path": "history/walk/4b96d1f4da194a829ac5b951a57ca70b",
+          "sha256": "71b7845b71cc3057ee7d739c9d2430200467c7a36cc6ff8c2d61a375fa70d13e"
+        }
+      ]
+    }
+  }
+}
