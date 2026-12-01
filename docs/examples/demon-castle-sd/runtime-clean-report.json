@@ -1,0 +1,39 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "mode": "game_screen",
+  "artistic_status": "not_reviewed",
+  "issues": [],
+  "viewport": {
+    "window": [
+      1664,
+      1280
+    ],
+    "scale": 4,
+    "fits": true,
+    "viewport": [
+      64,
+      64,
+      1536,
+      1152
+    ],
+    "bars": {
+      "left": 64,
+      "right": 64,
+      "top": 64,
+      "bottom": 64
+    }
+  },
+  "metrics": {
+    "scale": 4,
+    "nonuniform_cells": 0,
+    "cells": 110592
+  },
+  "status": "pass",
+  "provenance": {
+    "source_path": "docs/examples/demon-castle-sd/runtime-clean.png",
+    "source_sha256": "fbb63e69838c519b52c1b108793421e4d8da6552f1d8f8e932dc7fdcfb8f8558",
+    "contract_sha256": "fad806311aff010f79fa72942e02cf4289b5e35ea92b394ef11d07bba3d8c229"
+  }
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Execute a trusted Pixelwright ZIP's builder, palettes, sprites, and strict gate.
+"""Execute a trusted Pixelwright ZIP's builder, palettes, sprites, game checks, and strict gate.
 
 Only use archives built from reviewed source. Manifest hashes check consistency,
 not authenticity; this tool executes the extracted Python scripts.
@@ -445,6 +445,59 @@ def verify_sequence_workflow(skill, out):
             "sequence_example_observer_rejects_changed_art": True, "sequence_inputs_unchanged": True}
 
 
+def verify_game_workflow(skill, out):
+    """Check the installed example game's 1x assets, then an enlarged copy and a shifted screenshot."""
+    tool = skill / "scripts" / "pixel_game.py"
+    example = skill / "examples" / "game"
+    contract = example / "game.json"
+    results = {}
+    for name, category in (("grass", "tile"), ("tree", "object"), ("pond", "terrain"), ("hero", "character")):
+        run(tool, ["asset", example / "build" / f"{name}.png", "--category", category, "--contract", contract,
+                   "--out-dir", out / f"game-{name}"], 0)
+        results[name] = read_json(out / f"game-{name}" / "report.json")["status"]
+    with Image.open(example / "build" / "hero.png") as hero, Image.open(example / "build" / "grass.png") as grass:
+        hero, grass = hero.convert("RGBA"), grass.convert("RGBA")
+    enlarged = out / "game-hero-2x.png"
+    hero.resize((hero.width * 2, hero.height * 2), Image.Resampling.NEAREST).save(enlarged)
+    run(tool, ["asset", enlarged, "--contract", contract, "--out-dir", out / "game-hero-2x"], 2)
+    coarse = read_json(out / "game-hero-2x" / "report.json")
+    if "COARSE_PIXELS" not in {issue["code"] for issue in coarse["issues"]}:
+        raise ValueError("An enlarged game asset must report COARSE_PIXELS")
+    base_w, base_h = map(int, read_json(contract)["base_resolution"].split("x"))
+    base = Image.new("RGBA", (base_w, base_h))
+    for y in range(0, base_h, 16):
+        for x in range(0, base_w, 16):
+            base.alpha_composite(grass, (x, y))
+    base.alpha_composite(hero, (100, 100))
+    scale = 4
+    screen = Image.new("RGBA", (base_w * scale + 40, base_h * scale + 20), (0, 0, 0, 255))
+    screen.paste(base.resize((base_w * scale, base_h * scale), Image.Resampling.NEAREST), (20, 10))
+    screen.save(out / "game-screen.png")
+    run(tool, ["screen", out / "game-screen.png", "--contract", contract, "--out-dir", out / "game-screen"], 0)
+    big = hero.resize((hero.width * scale, hero.height * scale), Image.Resampling.NEAREST)
+    screen.alpha_composite(big, (20 + 200 * scale + 2, 10 + 100 * scale))
+    screen.save(out / "game-screen-shifted.png")
+    run(tool, ["screen", out / "game-screen-shifted.png", "--contract", contract,
+               "--out-dir", out / "game-screen-shifted"], 2)
+    shifted = read_json(out / "game-screen-shifted" / "report.json")
+    if "CELL_NOT_UNIFORM" not in {issue["code"] for issue in shifted["issues"]}:
+        raise ValueError("A sprite drawn between game pixels must break screen cells")
+    field = skill / "examples" / "demon-castle"
+    field_results = {}
+    for name, category in (("stone", "tile"), ("moss", "tile"), ("castle", "building"),
+                           ("knight", "character"), ("princess", "character"), ("demon-king", "boss")):
+        target = out / f"castle-{name}"
+        run(tool, ["asset", field / "build" / f"{name}.png", "--category", category,
+                   "--contract", field / "game.json", "--out-dir", target], 0)
+        field_results[name] = read_json(target / "report.json")["status"]
+    for name in ("index.html", "field.js", "field.json", "README.md"):
+        if not (field / name).is_file():
+            raise ValueError(f"Installed field demo is missing {name}")
+    return {"game_assets_status": results, "game_enlarged_asset_status": coarse["status"],
+            "game_screen_status": "pass", "game_shifted_screen_status": shifted["status"],
+            "castle_assets_status": field_results, "castle_demo_packaged": True}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive", type=Path, required=True)
@@ -498,6 +551,7 @@ def main():
         sprite_summary = verify_sprite_workflow(skill, out)
         atlas_summary = verify_external_atlas_workflow(skill, out)
         sequence_summary = verify_sequence_workflow(skill, out)
+        game_summary = verify_game_workflow(skill, out)
         original_layer = scene.parent / "layers" / "title.png"
         original_layer_hash = hashlib.sha256(original_layer.read_bytes()).hexdigest()
         broken_input = out / "broken-layer-input"
@@ -530,7 +584,7 @@ def main():
                    "layered_uniform_cells": json.loads((layer_output / "final/report.json").read_text(encoding="utf-8"))["metrics"]["uniform_rgba_cells"],
                    "hidden_damaged_layer_status": rejected["status"], "rejected_final_status": rejected["final"]["status"],
                    "original_layer_unchanged": True, **palette_summary, **grid_summary, **sprite_summary,
-                   **atlas_summary, **sequence_summary}
+                   **atlas_summary, **sequence_summary, **game_summary}
         (out / "release-check.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
         print(json.dumps(summary, indent=2))
         return 0

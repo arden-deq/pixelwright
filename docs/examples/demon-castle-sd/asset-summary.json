@@ -1,0 +1,106 @@
+{
+  "castle": {
+    "status": "pass",
+    "size": [
+      192,
+      128
+    ],
+    "sha256": "2fbd8628796ab1e956b10d75c5916e8b2cb6070afa9154f33a1f0db8f2ca6fd8"
+  },
+  "knight": {
+    "status": "pass",
+    "size": [
+      32,
+      64
+    ],
+    "sha256": "43ef42217353f97d9bc2ea25a7e7a250df8333dbc261f302bf57b7da9cef0941"
+  },
+  "princess": {
+    "status": "pass",
+    "size": [
+      32,
+      64
+    ],
+    "sha256": "6bcc4d89d2ecd57994beacbe8d10d21abbf78da352871cdf9882d0809a5f5de2"
+  },
+  "demon-king": {
+    "status": "pass",
+    "size": [
+      32,
+      64
+    ],
+    "sha256": "f6436e246896066d6d5d514b647c76fddd9f05bbff6d2166c40470a8aeb241df"
+  },
+  "shadow": {
+    "status": "pass",
+    "size": [
+      28,
+      6
+    ],
+    "sha256": "51196ddbf7ca7b0a97ae04579351ea329477777a32fe5dfb94884d1b09d44f03"
+  },
+  "stone0": {
+    "status": "pass",
+    "size": [
+      32,
+      32
+    ],
+    "sha256": "7a8fc9ab4c2c30fb62f56630957e013cafe4c20e52aa300a98d40264072dfd0a"
+  },
+  "stone1": {
+    "status": "pass",
+    "size": [
+      32,
+      32
+    ],
+    "sha256": "cefaf1f498dd985a851a81112fb38df5164832fb6c32d8659b2b725b265e51e8"
+  },
+  "stone2": {
+    "status": "pass",
+    "size": [
+      32,
+      32
+    ],
+    "sha256": "b0032bd98ad958b6e965aadef45976b4d6c4e57d34e6e5cfd90447ad2f946d2a"
+  },
+  "stone3": {
+    "status": "pass",
+    "size": [
+      32,
+      32
+    ],
+    "sha256": "d4e092ae8dc86e44c4dca5fa0748c961e2a9936514722423491dd09478f52db1"
+  },
+  "moss0": {
+    "status": "pass",
+    "size": [
+      32,
+      32
+    ],
+    "sha256": "0beba3ccac79900048319b2623c2a34caebd85c9d7f84680a0c6052ed5d23d3e"
+  },
+  "moss1": {
+    "status": "pass",
+    "size": [
+      32,
+      32
+    ],
+    "sha256": "9e873e4d041ea9310ac2dc49ba6c03537017c753eb192b3e26202e6bd8d6fd7e"
+  },
+  "moss2": {
+    "status": "pass",
+    "size": [
+      32,
+      32
+    ],
+    "sha256": "f32363a0917bb4abf09ea1344be1fc9d95e3a9a8c89c19e19be068df7735dfc5"
+  },
+  "moss3": {
+    "status": "pass",
+    "size": [
+      32,
+      32
+    ],
+    "sha256": "16458c80176e5c8be333c89db2c599e78b8a30e4a547685cd120a8619437f7f7"
+  }
+}

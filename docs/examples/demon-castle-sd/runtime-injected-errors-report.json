@@ -1,0 +1,214 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "mode": "game_screen",
+  "artistic_status": "not_reviewed",
+  "issues": [
+    {
+      "code": "CELL_NOT_UNIFORM",
+      "severity": "fail",
+      "detail": "754 of 110592 game pixels are not one color across their 4x4 screen block. Usual causes: positions or camera off whole pixels, runtime rotation or non-integer scaling, linear filtering or mipmaps, or lossy capture.",
+      "sample": [
+        {
+          "x": 311,
+          "y": 173
+        },
+        {
+          "x": 314,
+          "y": 173
+        },
+        {
+          "x": 309,
+          "y": 174
+        },
+        {
+          "x": 311,
+          "y": 174
+        },
+        {
+          "x": 314,
+          "y": 174
+        },
+        {
+          "x": 316,
+          "y": 174
+        },
+        {
+          "x": 309,
+          "y": 175
+        },
+        {
+          "x": 310,
+          "y": 175
+        },
+        {
+          "x": 315,
+          "y": 175
+        },
+        {
+          "x": 316,
+          "y": 175
+        },
+        {
+          "x": 318,
+          "y": 175
+        },
+        {
+          "x": 298,
+          "y": 176
+        },
+        {
+          "x": 309,
+          "y": 176
+        },
+        {
+          "x": 315,
+          "y": 176
+        },
+        {
+          "x": 317,
+          "y": 176
+        },
+        {
+          "x": 318,
+          "y": 176
+        },
+        {
+          "x": 319,
+          "y": 176
+        },
+        {
+          "x": 297,
+          "y": 177
+        },
+        {
+          "x": 298,
+          "y": 177
+        },
+        {
+          "x": 308,
+          "y": 177
+        }
+      ]
+    },
+    {
+      "code": "COLOR_OUTSIDE_PALETTE",
+      "severity": "fail",
+      "detail": "96 game pixels show colors outside the palette (#A3A0ADFF); translucent or additive effects, tinting or color grading mix new colors.",
+      "sample": [
+        {
+          "x": 266,
+          "y": 215
+        },
+        {
+          "x": 267,
+          "y": 215
+        },
+        {
+          "x": 268,
+          "y": 215
+        },
+        {
+          "x": 269,
+          "y": 215
+        },
+        {
+          "x": 270,
+          "y": 215
+        },
+        {
+          "x": 271,
+          "y": 215
+        },
+        {
+          "x": 272,
+          "y": 215
+        },
+        {
+          "x": 273,
+          "y": 215
+        },
+        {
+          "x": 274,
+          "y": 215
+        },
+        {
+          "x": 275,
+          "y": 215
+        },
+        {
+          "x": 276,
+          "y": 215
+        },
+        {
+          "x": 277,
+          "y": 215
+        },
+        {
+          "x": 266,
+          "y": 216
+        },
+        {
+          "x": 267,
+          "y": 216
+        },
+        {
+          "x": 268,
+          "y": 216
+        },
+        {
+          "x": 269,
+          "y": 216
+        },
+        {
+          "x": 270,
+          "y": 216
+        },
+        {
+          "x": 271,
+          "y": 216
+        },
+        {
+          "x": 272,
+          "y": 216
+        },
+        {
+          "x": 273,
+          "y": 216
+        }
+      ]
+    }
+  ],
+  "viewport": {
+    "window": [
+      1664,
+      1280
+    ],
+    "scale": 4,
+    "fits": true,
+    "viewport": [
+      64,
+      64,
+      1536,
+      1152
+    ],
+    "bars": {
+      "left": 64,
+      "right": 64,
+      "top": 64,
+      "bottom": 64
+    }
+  },
+  "metrics": {
+    "scale": 4,
+    "nonuniform_cells": 754,
+    "cells": 110592
+  },
+  "status": "fail",
+  "provenance": {
+    "source_path": "docs/examples/demon-castle-sd/runtime-injected-errors.png",
+    "source_sha256": "7889cc3e70b6792c689a67177a290fac9a15c3b27f72bc29938877c281538616",
+    "contract_sha256": "fad806311aff010f79fa72942e02cf4289b5e35ea92b394ef11d07bba3d8c229"
+  }
+}

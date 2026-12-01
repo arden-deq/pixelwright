@@ -1,0 +1,167 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "mode": "game_intake",
+  "status": "fail",
+  "artistic_status": "not_reviewed",
+  "category": "character",
+  "issues": [
+    {
+      "code": "CATEGORY_SIZE",
+      "severity": "fail",
+      "detail": "character assets must be 32x64; this one is 64x128."
+    },
+    {
+      "code": "COARSE_PIXELS",
+      "severity": "fail",
+      "detail": "Every color edge keeps a 2x2 spacing: the asset is drawn with 2x2 dots, not 1x game pixels. Redraw at 1x; do not shrink it with interpolation."
+    },
+    {
+      "code": "PIXEL_SIZE_DIFFERS",
+      "severity": "fail",
+      "detail": "The new asset's dots measure 2x2; the references measure 1x1, 1x1, 1x1, 1x1, 1x1."
+    }
+  ],
+  "asset": {
+    "size": [
+      64,
+      128
+    ],
+    "visible_colors": 20,
+    "effective_pixel_size": {
+      "x": 2,
+      "y": 2,
+      "size": 2,
+      "column_edges": 31,
+      "row_edges": 62,
+      "measurable": true,
+      "conclusive": true
+    },
+    "dither_pixels": 0
+  },
+  "references": [
+    {
+      "path": "pixelwright/examples/demon-castle-sd/build/stone0.png",
+      "sha256": "7a8fc9ab4c2c30fb62f56630957e013cafe4c20e52aa300a98d40264072dfd0a",
+      "metrics": {
+        "size": [
+          32,
+          32
+        ],
+        "visible_colors": 3,
+        "effective_pixel_size": {
+          "x": 1,
+          "y": 1,
+          "size": 1,
+          "column_edges": 14,
+          "row_edges": 8,
+          "measurable": true,
+          "conclusive": true
+        },
+        "dither_pixels": 0
+      }
+    },
+    {
+      "path": "pixelwright/examples/demon-castle-sd/build/castle.png",
+      "sha256": "2fbd8628796ab1e956b10d75c5916e8b2cb6070afa9154f33a1f0db8f2ca6fd8",
+      "metrics": {
+        "size": [
+          192,
+          128
+        ],
+        "visible_colors": 22,
+        "effective_pixel_size": {
+          "x": 1,
+          "y": 1,
+          "size": 1,
+          "column_edges": 176,
+          "row_edges": 118,
+          "measurable": true,
+          "conclusive": true
+        },
+        "dither_pixels": 0
+      }
+    },
+    {
+      "path": "pixelwright/examples/demon-castle-sd/build/knight.png",
+      "sha256": "43ef42217353f97d9bc2ea25a7e7a250df8333dbc261f302bf57b7da9cef0941",
+      "metrics": {
+        "size": [
+          32,
+          64
+        ],
+        "visible_colors": 20,
+        "effective_pixel_size": {
+          "x": 1,
+          "y": 1,
+          "size": 1,
+          "column_edges": 31,
+          "row_edges": 62,
+          "measurable": true,
+          "conclusive": true
+        },
+        "dither_pixels": 0
+      }
+    },
+    {
+      "path": "pixelwright/examples/demon-castle-sd/build/princess.png",
+      "sha256": "6bcc4d89d2ecd57994beacbe8d10d21abbf78da352871cdf9882d0809a5f5de2",
+      "metrics": {
+        "size": [
+          32,
+          64
+        ],
+        "visible_colors": 17,
+        "effective_pixel_size": {
+          "x": 1,
+          "y": 1,
+          "size": 1,
+          "column_edges": 31,
+          "row_edges": 61,
+          "measurable": true,
+          "conclusive": true
+        },
+        "dither_pixels": 0
+      }
+    },
+    {
+      "path": "pixelwright/examples/demon-castle-sd/build/demon-king.png",
+      "sha256": "f6436e246896066d6d5d514b647c76fddd9f05bbff6d2166c40470a8aeb241df",
+      "metrics": {
+        "size": [
+          32,
+          64
+        ],
+        "visible_colors": 18,
+        "effective_pixel_size": {
+          "x": 1,
+          "y": 1,
+          "size": 1,
+          "column_edges": 31,
+          "row_edges": 62,
+          "measurable": true,
+          "conclusive": true
+        },
+        "dither_pixels": 0
+      }
+    }
+  ],
+  "side_by_side": {
+    "order": [
+      "pixelwright/examples/demon-castle-sd/build/stone0.png",
+      "pixelwright/examples/demon-castle-sd/build/castle.png",
+      "pixelwright/examples/demon-castle-sd/build/knight.png",
+      "pixelwright/examples/demon-castle-sd/build/princess.png",
+      "pixelwright/examples/demon-castle-sd/build/demon-king.png",
+      "docs/examples/demon-castle-sd/knight-2x-rejected.png"
+    ],
+    "scale": 1,
+    "gap": 4
+  },
+  "provenance": {
+    "source_path": "docs/examples/demon-castle-sd/knight-2x-rejected.png",
+    "source_sha256": "ffaf0aa88a06b7702f6010c7ae69ee3a4c70de264a18527093190b57ee013135",
+    "contract_sha256": "fad806311aff010f79fa72942e02cf4289b5e35ea92b394ef11d07bba3d8c229"
+  }
+}

@@ -2,13 +2,13 @@
 
 ![기사·물약·방패 아이콘으로 소개하는 Pixelwright 배너](docs/images/pixelwright-header.png)
 
-[English](README.md) · [한국어](README.ko.md) · 버전 0.6.2 · [Apache License 2.0](LICENSE)
+[English](README.md) · [한국어](README.ko.md) · 버전 0.7.0 · [Apache License 2.0](LICENSE)
 
 **정적 PNG 픽셀아트의 격자·색상·투명도를 검수합니다.**
 
 Pixelwright는 실제 이미지의 픽셀을 선언한 품질 프로필과 비교하고, JSON 판정과 시각적 검사 자료를 만듭니다. 캐릭터·아이템·UI 아이콘을 검수하거나 여러 에셋에 같은 기준을 적용할 수 있습니다. Python 도구와 함께 GPT 계열 호스트·Claude에서 사용할 수 있는 공통 AI 스킬을 제공합니다.
 
-현재 핵심 기능은 정적 PNG 검수입니다. 생성·보정·팔레트 편집·레이어·애니메이션은 [개발 중 기능](#개발-중-기능)으로 소개합니다.
+현재 핵심 기능은 정적 PNG 검수입니다. [게임 계약](#게임-계약-게임-전체를-하나의-픽셀-크기로)은 1× 에셋부터 실행 중인 게임 화면까지 게임 전체를 하나의 픽셀 크기와 스타일로 맞춥니다. 생성·보정·팔레트 편집·레이어·애니메이션은 [개발 중 기능](#개발-중-기능)으로 소개합니다.
 
 ## 핵심 기능: 픽셀아트 검수
 
@@ -102,6 +102,78 @@ python pixelwright/scripts/pixelwright.py batch item-a.png item-b.png --profile 
 
 격자 크기가 맞지 않으면 셀 색상 통과 판정을 진행하지 않습니다. 상태·정확한 위반 수·미리보기를 함께 확인합니다. 단일 검사에는 `report.json`과 격자 진단 이미지가, 일괄 검사에는 `batch.json`과 번호별 출력 폴더가 생성됩니다. 출력물별 설명은 [품질 규격](pixelwright/references/quality-contract.md)에 있습니다.
 
+## 게임 계약: 게임 전체를 하나의 픽셀 크기로
+
+0.7.0에서 추가했습니다. 프로필은 PNG 한 장을 검사하고, **게임 계약**(`game.json`)은 게임 전체의 공통 격자·팔레트·크기·스타일 브리프를 선언합니다. 기술 검사와 미술 검수는 각각 판정합니다.
+
+<picture>
+  <source media="(max-width: 1279px)" srcset="docs/examples/demon-castle-sd/field-native.png">
+  <img src="docs/images/game-native-field-preview.png" alt="깨끗한 384×288 SD RPG Maker 필드: 마왕성 앞의 2등신 기사·공주·마왕">
+</picture>
+
+[확대용 PNG: 2304×1728, 6배](docs/images/game-native-field-6x.png). 넓은 창은 2배, 좁은 창은 1배 미리보기이며 모든 내보내기는 같은 논리 도트를 유지합니다.
+
+[그리기 전에 최종 규격과 배치를 고정](docs/examples/demon-castle-sd/design-contract.json)했습니다. **타일 32×32, 캐릭터 32×64(1×2타일), 성 192×128(6×4타일), 맵 384×288(12×9타일)**입니다. 모든 에셋을 64색과 투명색을 공유하는 최종 논리 셀에서 직접 작성합니다. 눈동자·하이라이트·눈썹·입도 실제 게임 해상도에서 설계했습니다. [편집 가능한 원본과 검증 기록](docs/examples/demon-castle-sd/)에 제작 과정을 남깁니다.
+
+<picture>
+  <source media="(max-width: 479px)" srcset="docs/examples/demon-castle-sd/characters-2x.png">
+  <source media="(max-width: 959px)" srcset="docs/examples/demon-castle-sd/characters-3x.png">
+  <source media="(max-width: 1279px)" srcset="docs/examples/demon-castle-sd/characters-4x.png">
+  <img src="docs/examples/demon-castle-sd/characters-6x.png" alt="최종 32×64 셀에서 표정을 설계한 SD 기사·공주·마왕의 6배 확대">
+</picture>
+
+캐릭터 확대는 같은 논리 셀을 6배로 표시합니다(작은 창에서는 4배·3배·2배). [독립 에셋 비교 보드](docs/images/game-sd-assets-preview.png) · [확대본의 실제 검사 격자](docs/examples/demon-castle-sd/characters-grid_overlay.png).
+
+<picture>
+  <source media="(max-width: 959px)" srcset="docs/examples/demon-castle-sd/faces-3x.png">
+  <img src="docs/examples/demon-castle-sd/faces-6x.png" alt="직접 작성한 얼굴 도트: 기사의 잔잔한 미소, 공주의 연결된 U자 미소, 마왕의 자신 있는 웃음">
+</picture>
+
+얼굴 비교는 작성한 **20×18 얼굴 영역·4×6 눈·5×3 입 배치**를 그대로 보여줍니다. [표정 보존 검사](docs/examples/demon-castle-sd/face-preservation.json)는 설계 셀·1× PNG·합성 맵·실제 브라우저 픽셀을 대조하며, 미술의 완성도를 점수화하지 않습니다. 이번 제작에는 고해상도 그림의 축소나 자동 팔레트 치환을 사용하지 않습니다. 이전 이미지 생성 시안은 과거 참고 자료로 보존합니다.
+
+**384×288 필드**는 독립 1× PNG 13개를 합성합니다. 캐릭터 3종, 192×128 성, 32×32 바닥 변형 8종, 28×6 접촉 그림자로 구성됩니다. 최종 에셋의 4배 PNG·캐릭터의 6배 확대·필드의 2배 미리보기도 별도로 검사합니다. [미술 검수](docs/examples/demon-castle-sd/art-review.json)는 가독성과 조화를 기술 PASS와 구분해서 기록합니다.
+
+저장소 루트에서 `python -m http.server 8000`을 실행하고 [SD 필드 데모](http://localhost:8000/pixelwright/examples/demon-castle-sd/)를 엽니다. 방향키는 정적 기사의 위치를 옮기고 **R**은 초기화, **F**는 전체 화면 전환입니다. 걷기 애니메이션 프레임은 없는 합성 예제입니다. [브라우저 검증](docs/examples/demon-castle-sd/runtime-verification.json)은 로딩·이동·충돌·앞뒤 가림·정수 배율을 확인합니다. 실제 실행 화면은 [독립 논리 합성과 일치](docs/examples/demon-castle-sd/composition-verification.json)하고 [화면 검사도 통과](docs/examples/demon-castle-sd/runtime-clean-report.json)합니다.
+
+계약에는 다음을 담습니다.
+
+- **화면:** 기본 해상도 하나(예제는 384×288). 정수 배율로 키우고 남는 공간은 여백 색으로 채웁니다.
+- **픽셀 크기:** 스프라이트·타일·이펙트·UI·폰트를 모두 1×로 그려 이미지 픽셀 하나를 게임 픽셀 하나로 유지합니다.
+- **색과 크기:** 팔레트 명암 단계, 색 수, 투명도, 에셋 종류별 캔버스
+- **스타일 브리프:** 시점, 광원, 음영, 외곽선, 디더링, 안티앨리어싱, 분위기와 기준 에셋. 실제 미술 표현은 시각 검수가 필요합니다.
+- **실행:** 폰트 크기, 애니메이션 속도, 회전 정책, 이펙트 혼합과 엔진
+
+`brief`는 이 계약을 사람과 이미지 생성 프롬프트가 따를 규칙으로 바꿉니다. 모든 항목을 선언한 [예제 게임](pixelwright/examples/demon-castle-sd/)이 들어 있습니다.
+
+```sh
+python pixelwright/scripts/pixel_game.py brief --contract pixelwright/examples/demon-castle-sd/game.json
+python pixelwright/scripts/pixel_game.py asset pixelwright/examples/demon-castle-sd/build/knight.png --category character --contract pixelwright/examples/demon-castle-sd/game.json --out-dir runs/knight-v1
+python pixelwright/scripts/pixel_game.py intake new_enemy.png --category character --contract pixelwright/examples/demon-castle-sd/game.json --out-dir runs/intake-v1
+python pixelwright/scripts/pixel_game.py screen capture.png --contract pixelwright/examples/demon-castle-sd/game.json --out-dir runs/screen-v1
+```
+
+**에셋을 추가하기 전에** `intake`가 새 그림을 논리 원본 옆에 놓습니다. [크기가 잘못된 기사 비교](docs/images/game-sd-intake.png)는 1× 대신 2× 에셋을 의도적으로 넣은 대조입니다. [`COARSE_PIXELS`, `PIXEL_SIZE_DIFFERS`, `CATEGORY_SIZE`로 실패](docs/examples/demon-castle-sd/intake-report.json)합니다.
+
+**실행 중인 게임에서는** `screen`이 무손실 스크린샷을 기본 해상도 격자로 검사합니다. 위 대표 그림은 진단 색상이 없는 정상 화면입니다. [실제 격자 진단](docs/examples/demon-castle-sd/scene-preview-grid_overlay.png)은 별도 파일로 제공합니다.
+
+<details>
+<summary>의도적인 실패 대조: 빨간 캐릭터는 무엇인가요?</summary>
+
+`?fault=1`은 두 번째 기사를 격자에서 화면 픽셀 2개만큼 어긋나게 그리고, 투명도 50%인 사각형을 추가합니다. [검사 오버레이](docs/examples/demon-castle-sd/runtime-injected-errors-overlay.png)는 비균일 셀을 빨강, 팔레트 밖 픽셀을 자홍색으로 표시합니다. 빨간 캐릭터는 검사기의 오류 표시이며 완성 아트의 일부가 아닙니다. [실패 검사 기록](docs/examples/demon-castle-sd/runtime-injected-errors-report.json)을 함께 제공합니다.
+
+</details>
+
+| 게임에서 잘못된 것 | 코드 |
+| --- | --- |
+| 확대해서 내보내거나 한 방향으로 늘린 에셋 | `COARSE_PIXELS` |
+| 에셋 일부, 또는 화면 안의 스프라이트·폰트·UI를 2배 이상으로 그림 | `COARSE_REGION` (검토) |
+| 소수점 좌표·카메라, 실행 중 회전, 선형 필터, 밉맵, 비정수 배율 | `CELL_NOT_UNIFORM` |
+| 반투명·가산 이펙트, 틴트, 색 보정 | `COLOR_OUTSIDE_PALETTE` |
+| 여백 색이 아닌 여백 | `LETTERBOX_NOT_UNIFORM` |
+| 스타일과 다른 색·투명도·종류별 크기·디더링·외곽선 | `COLOR_OUTSIDE_PALETTE`, `PARTIAL_ALPHA`, `CATEGORY_SIZE`, `DITHERING_FOUND`, `OUTLINE_*` |
+
+`viewport`는 창 크기별 정수 배율과 여백을 알려 줍니다. 항목과 코드 전체는 [게임 계약 문서](pixelwright/references/game.md)에 있고, Unity·Godot 4·Phaser 3·PixiJS·웹 캔버스·LÖVE·GameMaker 설정은 [엔진 설정](pixelwright/references/engines.md)에 있습니다. 점 크기는 색 경계로 측정하므로, 경계가 적은 단순한 1× 그림은 실패가 아니라 검토로 보고합니다. 광원, 음영의 질, 분위기는 측정하지 않으니 나란히 놓은 비교 그림을 보고 판단합니다.
+
 ## AI 스킬로 사용하기
 
 스크립트·참조 문서·예제를 포함한 **`pixelwright/` 폴더 전체**를 설치합니다.
@@ -114,6 +186,10 @@ python pixelwright/scripts/pixelwright.py batch item-a.png item-b.png --profile 
 호스트에서 원본 PNG에 접근하고, 의존성을 설치한 Python을 실행할 수 있어야 합니다. 스킬을 불러온 뒤 다음과 같이 요청할 수 있습니다.
 
 > 이 PNG를 24×24 논리 픽셀·8배 배율, 가시 색상 10개 이하, 이진 투명도로 검사해 줘. 원본과 격자 미리보기, 실제 PASS/FAIL 보고서를 보여 줘.
+
+게임이라면 스타일부터 정합니다.
+
+> 384×288 SD RPG Maker풍 필드야. 타일은 32×32, 캐릭터와 보스는 32×64의 2등신이고, 외곽선은 선택적으로 넣는 어두운 1픽셀이야. 그리기 전에 최종 규격을 고정하고 표정은 논리 셀에서 설계해 줘. 마왕성 예제의 공통 팔레트와 기준 에셋을 써 줘. 브리프를 보여 준 다음, 새 1× 적을 기사·공주·마왕 옆에 놓고 검사해 줘.
 
 원본 파일과 성공한 검사 실행이 없으면 **미검증**입니다. 설치와 실행 조건은 [SKILL.md](pixelwright/SKILL.md)와 [플랫폼 호환성 안내](docs/COMPATIBILITY_ko.md)를 참고합니다.
 
@@ -129,17 +205,17 @@ python pixelwright/scripts/pixelwright.py batch item-a.png item-b.png --profile 
 | 외부 스프라이트 시트 검증 | sprite-gen PNG·manifest의 팔레트·여백·외곽 크기 일관성 검사 | [시트 규격](pixelwright/references/external-atlases.md) · [검증 기록](docs/VALIDATION_external_atlases_ko.md) |
 | 애니메이션·동작 검증 | 선택한 2D 시안·관찰 부위·프레임 일관성·선택적 3D 자세 가이드 | [2D 경로](docs/SPRITE_2D_ko.md) · [3D 경로](docs/SPRITE_3D_ko.md) · [진행 상황](docs/SPRITE_REQUIREMENTS_AND_STATUS_ko.md) |
 
-시트 연동은 [sprite-gen](https://github.com/aldegad/sprite-gen)의 출력 규격을 따릅니다. [패키지 출처 선언](pixelwright/upstream-integrations.json)에 원본 저장소·라이선스·확인한 버전/커밋, `data_format` 관계와 `runtime_required: false`를 기록합니다. 개발 기능의 구현이 생성 작화의 완성도나 자연스러운 움직임의 승인을 뜻하지는 않습니다. 기존 v0.6.2 배포 파일은 그대로이며, 현재 소스에서 빌드한 패키지에는 개발 도구가 포함될 수 있습니다.
+시트 연동은 [sprite-gen](https://github.com/aldegad/sprite-gen)의 출력 규격을 따릅니다. [패키지 출처 선언](pixelwright/upstream-integrations.json)에 원본 저장소·라이선스·확인한 버전/커밋, `data_format` 관계와 `runtime_required: false`를 기록합니다. 개발 기능의 구현이 생성 작화의 완성도나 자연스러운 움직임의 승인을 뜻하지는 않습니다. 기존 v0.7.0 배포 파일은 그대로이며, 현재 소스에서 빌드한 패키지에는 개발 도구가 포함될 수 있습니다.
 
 ## 검증과 패키징
 
 ```sh
 python -m unittest discover -s pixelwright/tests -v
 python tools/package_skill.py --out-dir dist
-python tools/package_skill.py --verify dist/pixelwright-v0.6.2.zip
+python tools/package_skill.py --verify dist/pixelwright-v0.7.0.zip
 ```
 
-패키징은 설치 ZIP과 개발 키트 ZIP을 만듭니다. 패키지 검증기는 ZIP 구조와 SHA-256 목록을 검사합니다. 정사각형 격자 진단의 [검증 기록](docs/VALIDATION_v051_ko.md)과 구현 근거를 담은 [설계 문서](docs/DESIGN_ko.md)도 확인할 수 있습니다.
+패키징은 설치 ZIP과 개발 키트 ZIP을 만듭니다. 패키지 검증기는 ZIP 구조와 SHA-256 목록을 검사합니다. 이번 릴리스는 [v0.7.0 검증 기록](docs/VALIDATION_v070_ko.md)에, 정사각형 격자 진단은 [이전 검증 기록](docs/VALIDATION_v051_ko.md)에 있습니다. 이 밖에 구현 근거를 담은 [설계 문서](docs/DESIGN_ko.md)도 확인할 수 있습니다.
 
 ## 라이선스와 보안
 

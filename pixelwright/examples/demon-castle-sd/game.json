@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "name": "Native-cell SD Demon Castle — one by two tile characters",
+  "base_resolution": "384x288",
+  "tile_size": 32,
+  "palette_file": "palette.json",
+  "max_colors": 64,
+  "alpha": "binary",
+  "letterbox": "#10101C",
+  "categories": {
+    "tile": {
+      "size": "32x32",
+      "outline": false
+    },
+    "building": {
+      "size": "192x128",
+      "outline": false,
+      "notes": "Independent castle object. Footprint determines collision; roofs may overlap the map."
+    },
+    "character": {
+      "size": "32x64",
+      "notes": "Authored at native32x64: exactly1x2 tiles, two-head anatomy,20x18 face and y62 foot baseline."
+    },
+    "boss": {
+      "size": "32x64",
+      "notes": "Authored at native32x64: exactly1x2 tiles, two-head anatomy,20x18 face and y62 foot baseline."
+    },
+    "shadow": {
+      "size": "28x6",
+      "outline": false,
+      "notes": "Shared binary-alpha ground contact shadow, composed as an independent native PNG."
+    }
+  },
+  "style": {
+    "genre": "RPG Maker-style top-down dark-fantasy field map",
+    "perspective": "three-quarter",
+    "light_direction": "upper-left",
+    "shading": "cel",
+    "outline": {
+      "mode": "selective",
+      "width": 1,
+      "colors": [
+        "ink0",
+        "ink1",
+        "ink2"
+      ]
+    },
+    "dithering": "none",
+    "anti_aliasing": "none",
+    "mood": "Readable warm 16-bit SD characters in a violet demon-castle courtyard.",
+    "notes": "Every asset authored at final native cell resolution. No raster reduction or palette conversion. Static field sprites; arrows translate fixed poses.",
+    "references": [
+      "build/stone0.png",
+      "build/castle.png",
+      "build/knight.png",
+      "build/princess.png",
+      "build/demon-king.png"
+    ]
+  },
+  "font": {
+    "name": "project bitmap font",
+    "size_px": 8,
+    "line_height_px": 12
+  },
+  "animation": {
+    "fps": 8
+  },
+  "rotation": {
+    "mode": "prerendered",
+    "directions": 4
+  },
+  "effects": {
+    "blending": "opaque"
+  },
+  "engine": "web"
+}

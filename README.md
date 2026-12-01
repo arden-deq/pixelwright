@@ -2,13 +2,13 @@
 
 ![Pixelwright banner with a knight, potion, and shield icon](docs/images/pixelwright-header.png)
 
-[English](README.md) · [한국어](README.ko.md) · Version 0.6.2 · [Apache License 2.0](LICENSE)
+[English](README.md) · [한국어](README.ko.md) · Version 0.7.0 · [Apache License 2.0](LICENSE)
 
 **Audit the grid, colors, and transparency of static PNG pixel art.**
 
 Pixelwright checks actual image pixels against a declared quality profile and produces a JSON verdict and visual diagnostics. Use it to review characters, items, and UI icons, or to apply the same acceptance rules to a batch of assets. Its Python tools also work through the shared AI skill for GPT-powered hosts and Claude.
 
-Static PNG inspection is the main feature. Generation, repair, palette editing, layers, and animation workflows are currently presented as [features in development](#features-in-development).
+Static PNG inspection is the main feature. [Game contracts](#game-contracts-one-pixel-size-for-a-whole-game) keep a whole game on one pixel size and style, from 1× assets to screenshots of the running game. Generation, repair, palette editing, layers, and animation workflows are currently presented as [features in development](#features-in-development).
 
 ## Main feature: pixel-art inspection
 
@@ -102,6 +102,78 @@ python pixelwright/scripts/pixelwright.py batch item-a.png item-b.png --profile 
 
 Geometry failures stop cell-color acceptance. Inspect the status, exact violation counts, and previews together. Each single-image audit writes `report.json` and grid diagnostics; a batch adds `batch.json` and separate numbered directories. Full artifact descriptions are in the [quality contract](pixelwright/references/quality-contract.md).
 
+## Game contracts: one pixel size for a whole game
+
+New in 0.7.0. A profile checks one PNG; a **game contract** (`game.json`) declares the shared grid, palette, sizes and style brief for a whole game. Technical checks and visual art review have separate results.
+
+<picture>
+  <source media="(max-width: 1279px)" srcset="docs/examples/demon-castle-sd/field-native.png">
+  <img src="docs/images/game-native-field-preview.png" alt="Clean 384x288 SD RPG Maker field: a two-head knight, princess and demon king outside their castle">
+</picture>
+
+[Full-size PNG: 2304×1728, 6×](docs/images/game-native-field-6x.png). Wide screens use a 2× preview and narrower screens use 1×; all exports preserve the same native dots.
+
+The [production sizes and layout were fixed before drawing](docs/examples/demon-castle-sd/design-contract.json): **32×32 tiles, 32×64 characters (1×2 tiles), a 192×128 castle (6×4 tiles), and a 384×288 map (12×9 tiles)**. Every asset is authored directly as native indexed cells using one 64-color palette plus transparency. Eyes, highlights, eyebrows and mouths are designed at their final game resolution. [Editable sources and validation record](docs/examples/demon-castle-sd/) document the native workflow.
+
+<picture>
+  <source media="(max-width: 479px)" srcset="docs/examples/demon-castle-sd/characters-2x.png">
+  <source media="(max-width: 959px)" srcset="docs/examples/demon-castle-sd/characters-3x.png">
+  <source media="(max-width: 1279px)" srcset="docs/examples/demon-castle-sd/characters-4x.png">
+  <img src="docs/examples/demon-castle-sd/characters-6x.png" alt="Native-cell SD knight, princess and demon king at 6x: distinct expressions designed at 32x64">
+</picture>
+
+The character close-up enlarges the same native cells by 6× (4×, 3× or 2× in smaller windows). [Independent assets](docs/images/game-sd-assets-preview.png) · [Actual checker grid](docs/examples/demon-castle-sd/characters-grid_overlay.png).
+
+<picture>
+  <source media="(max-width: 959px)" srcset="docs/examples/demon-castle-sd/faces-3x.png">
+  <img src="docs/examples/demon-castle-sd/faces-6x.png" alt="Authored facial cells: the knight's calm smile, princess's continuous U-shaped smile and demon king's smirk">
+</picture>
+
+These face crops preserve the authored **20×18 facial regions, 4×6 eyes and 5×3 mouth layouts**. The [expression preservation check](docs/examples/demon-castle-sd/face-preservation.json) compares authored cells, native PNGs, the composed map and actual browser pixels. It does not score artistic quality. This production path uses no high-resolution raster reduction or automatic palette remapping; the previous generated concepts remain historical references.
+
+Thirteen independent 1× PNGs compose the **384×288 field**: three characters, a 192×128 castle, eight 32×32 terrain variants and a 28×6 contact shadow. The final 4× assets, 6× character close-up and 2× field preview are also audited as enlarged PNGs. [Visual review](docs/examples/demon-castle-sd/art-review.json) evaluates readability and coherence separately from technical PASS.
+
+Run `python -m http.server 8000` from the repository root and open the [SD field demo](http://localhost:8000/pixelwright/examples/demon-castle-sd/). Arrow keys translate the static knight sprite; **R** resets and **F** toggles fullscreen. This is a composition example without walking animation frames. The [browser verification](docs/examples/demon-castle-sd/runtime-verification.json) covers asset loading, movement, collision, depth ordering and integer scaling. The actual browser image [matches the independent native composition](docs/examples/demon-castle-sd/composition-verification.json) and [passes the screen check](docs/examples/demon-castle-sd/runtime-clean-report.json).
+
+The contract fixes:
+
+- **Screen:** one base resolution (384×288 here), enlarged by whole numbers, with letterbox bars filling the rest of the window.
+- **Pixel size:** every sprite, tile, effect, UI element and font drawn at 1×, so one image pixel is one game pixel.
+- **Colors and sizes:** palette ramps, color budget, transparency and a canvas per kind of asset.
+- **Style brief:** perspective, light direction, shading, outline, dithering, anti-aliasing, mood and reference assets. Artistic execution still needs visual review.
+- **Runtime:** font size, animation rate, rotation policy, effect blending and engine.
+
+`brief` turns the contract into rules for artists and image-generation prompts. The [example game](pixelwright/examples/demon-castle-sd/) declares every field.
+
+```sh
+python pixelwright/scripts/pixel_game.py brief --contract pixelwright/examples/demon-castle-sd/game.json
+python pixelwright/scripts/pixel_game.py asset pixelwright/examples/demon-castle-sd/build/knight.png --category character --contract pixelwright/examples/demon-castle-sd/game.json --out-dir runs/knight-v1
+python pixelwright/scripts/pixel_game.py intake new_enemy.png --category character --contract pixelwright/examples/demon-castle-sd/game.json --out-dir runs/intake-v1
+python pixelwright/scripts/pixel_game.py screen capture.png --contract pixelwright/examples/demon-castle-sd/game.json --out-dir runs/screen-v1
+```
+
+**Before adding an asset**, `intake` places it beside native references. The [enlarged-knight comparison](docs/images/game-sd-intake.png) deliberately supplies a 2× export instead of a 1× asset; it [fails with `COARSE_PIXELS`, `PIXEL_SIZE_DIFFERS` and `CATEGORY_SIZE`](docs/examples/demon-castle-sd/intake-report.json).
+
+**In the running game**, `screen` checks a lossless screenshot against the base-resolution grid. The representative field above is clean artwork. Its [actual grid diagnostic](docs/examples/demon-castle-sd/scene-preview-grid_overlay.png) is a separate image.
+
+<details>
+<summary>Intentional failure example: what the red character means</summary>
+
+`?fault=1` deliberately draws a duplicate knight two screen pixels off the grid and adds a 50%-transparent rectangle. The [checker overlay](docs/examples/demon-castle-sd/runtime-injected-errors-overlay.png) fills nonuniform cells red and marks out-of-palette pixels magenta. The red character is a diagnostic highlight, not part of the clean artwork. See the [negative audit](docs/examples/demon-castle-sd/runtime-injected-errors-report.json).
+
+</details>
+
+| What the game got wrong | Code |
+| --- | --- |
+| An asset exported enlarged, or stretched in one direction | `COARSE_PIXELS` |
+| Part of an asset, or a sprite, font or UI element on screen, drawn at 2× or more | `COARSE_REGION` (review) |
+| Sub-pixel positions or camera, runtime rotation, linear filtering, mipmaps, fractional scaling | `CELL_NOT_UNIFORM` |
+| Translucent or additive effects, tinting, color grading | `COLOR_OUTSIDE_PALETTE` |
+| Bars that are not the letterbox color | `LETTERBOX_NOT_UNIFORM` |
+| Colors, transparency, category size, dithering or outline against the style | `COLOR_OUTSIDE_PALETTE`, `PARTIAL_ALPHA`, `CATEGORY_SIZE`, `DITHERING_FOUND`, `OUTLINE_*` |
+
+`viewport` prints the whole-number scale and bars for any window size. The [game contract reference](pixelwright/references/game.md) lists every field and code. [Engine settings](pixelwright/references/engines.md) covers Unity, Godot 4, Phaser 3, PixiJS, web canvas, LÖVE and GameMaker. Dot size is measured from color edges, so plain 1× art with only a few edges is reported for review rather than failed. Light, shading quality and mood are not measured; judge them from the side-by-side image.
+
 ## Use as an AI skill
 
 Install the **entire `pixelwright/` folder**, including scripts, references, and examples:
@@ -114,6 +186,10 @@ Install the **entire `pixelwright/` folder**, including scripts, references, and
 The host needs access to the original PNG and a Python environment with the dependencies installed. After loading the skill, a review request can be:
 
 > Inspect this PNG as 24×24 logical pixels at 8× scale, with at most 10 visible colors and binary transparency. Show the original, grid overlay, and actual PASS/FAIL report.
+
+For a game, start with the style:
+
+> We're making a 384×288 SD RPG Maker-style field, with 32×32 tiles, 32×64 two-head characters and selective 1-pixel dark contours. Fix the final sizes before drawing and design expressions in native cells. Use the SD demon-castle game's shared palette and references. Show me the brief, then inspect a new 1× enemy beside the knight, princess and demon king.
 
 Without the original file and a successful checker run, the result remains **unverified**. See [SKILL.md](pixelwright/SKILL.md) and the [platform compatibility guide](docs/COMPATIBILITY_ko.md) for installation and execution details.
 
@@ -129,17 +205,17 @@ The following workflows remain in development. This README introduces them brief
 | External sprite-sheet validation | Palette, margin, and silhouette-size checks from sprite-gen PNGs and manifests. | [Atlas contract](pixelwright/references/external-atlases.md) · [Validation record](docs/VALIDATION_external_atlases_ko.md) |
 | Animation and motion validation | Selected 2D designs, observed parts, frame consistency, and optional 3D pose guides. | [2D workflow](docs/SPRITE_2D_ko.md) · [3D workflow](docs/SPRITE_3D_ko.md) · [Progress](docs/SPRITE_REQUIREMENTS_AND_STATUS_ko.md) |
 
-The sprite-sheet integration follows [sprite-gen](https://github.com/aldegad/sprite-gen)'s output contract. The [packaged upstream declaration](pixelwright/upstream-integrations.json) records its repository, license, tested version/commit, and `data_format` relationship with `runtime_required: false`. These development features do not imply production acceptance of generated artwork or natural motion. Published v0.6.2 archives remain unchanged; source builds may include these tools.
+The sprite-sheet integration follows [sprite-gen](https://github.com/aldegad/sprite-gen)'s output contract. The [packaged upstream declaration](pixelwright/upstream-integrations.json) records its repository, license, tested version/commit, and `data_format` relationship with `runtime_required: false`. These development features do not imply production acceptance of generated artwork or natural motion. Published v0.7.0 archives remain unchanged; source builds may include these tools.
 
 ## Validation and packaging
 
 ```sh
 python -m unittest discover -s pixelwright/tests -v
 python tools/package_skill.py --out-dir dist
-python tools/package_skill.py --verify dist/pixelwright-v0.6.2.zip
+python tools/package_skill.py --verify dist/pixelwright-v0.7.0.zip
 ```
 
-Packaging produces an installation ZIP and a development-kit ZIP. The package verifier checks archive layout and SHA-256 coverage. The [validation records](docs/VALIDATION_v051_ko.md) document square-grid diagnostics; the [design notes](docs/DESIGN_ko.md) explain the implementation.
+Packaging produces an installation ZIP and a development-kit ZIP. The package verifier checks archive layout and SHA-256 coverage. The [v0.7.0 validation record](docs/VALIDATION_v070_ko.md) covers this release, earlier [validation records](docs/VALIDATION_v051_ko.md) document square-grid diagnostics, and the [design notes](docs/DESIGN_ko.md) explain the implementation.
 
 ## License and security
 
