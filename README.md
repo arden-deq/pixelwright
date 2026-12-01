@@ -68,6 +68,18 @@ python pixelwright/scripts/pixelwright.py inspect docs/examples/knight/4px/rende
 
 This checks an existing **1024×1536 PNG** against a **256×384 logical canvas at 4× scale**, with 31 visible colors plus transparency. It does not generate or repair an image. Open `report.json` and `grid_overlay.png` in the output directory alongside the input PNG. Output directories must be new or empty; use a different name for each run.
 
+## Pixelate a photo with a fixed palette
+
+![NASA astronaut portrait on the left and the same portrait on a 64×64 grid on the right](docs/images/photo-pixelation.png)
+
+The 512×512 photo on the left becomes 4,096 solid cells on the right. Each 8×8 block takes the palette color closest to its average RGB. The saved result uses all 16 colors in the example palette, with zero pixels outside it. [Original NASA photograph](https://github.com/scikit-image/scikit-image/blob/v0.25.2/skimage/data/astronaut.png) · [Example palette](pixelwright/examples/photo-palette.json)
+
+```sh
+python pixelwright/scripts/pixelwright.py pixelate photo.jpg --cell-size 8 --palette pixelwright/examples/photo-palette.json --out-dir runs/photo-8px
+```
+
+Open `native.png` for the one-pixel-per-cell image, `rendered.png` for the enlarged artwork, and `audit/grid_overlay.png` to inspect the grid. Partial cells at the right and bottom use all remaining source pixels. Set `--scale` to change the output cell size independently. [Color selection and output rules](pixelwright/references/photo-pixelation.md)
+
 ## Inspection example: one knight, two grids
 
 ![The same knight checked at 4×4 and 8×8 dots, with enlarged grid cells, a shared palette, and actual QA results](docs/images/knight-conditions.png)

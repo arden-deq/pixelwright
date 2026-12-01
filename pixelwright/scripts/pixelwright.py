@@ -171,8 +171,14 @@ def run_cli(argv: list[str] | None = None) -> int:
     import pixel_atlas
     atlas = sub.add_parser("sprite-gen", help="Check a sprite-gen atlas and runtime manifest")
     pixel_atlas.add_arguments(atlas)
+    import pixel_photo
+    pixel_photo.add_arguments(sub.add_parser("pixelate", help="Convert a photo to uniform cells in a fixed palette"))
     args = parser.parse_args(argv)
     try:
+        if args.action == "pixelate":
+            result = pixel_photo.pixelate(args.image, args.palette, args.out_dir, cell_size=args.cell_size, scale=args.scale)
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+            return 0
         if args.action == "sprite-gen":
             report = pixel_atlas.check_arguments(args)
             print(json.dumps({"status": report["status"], "checks": report["checks"],

@@ -1,6 +1,6 @@
 ---
 name: pixelwright
-description: Create and audit PNG pixel art with declared square cells and exact single-color RGBA blocks. Use for sprites, items, UI icons, palettes, pixel-grid repairs, layers, and consistent sprite animations of characters or imaginary objects. Generate from a selected 2D design and check independently observed parts, proportions, colors, features and timed motion without requiring a skeleton; declared rigs remain optional. Apply a shared game contract to native assets and screenshots.
+description: Create and audit PNG pixel art with declared square cells and exact single-color RGBA blocks. Use for fixed-palette photo pixelation, sprites, items, UI icons, palettes, pixel-grid repairs, layers, and consistent sprite animations of characters or imaginary objects. Generate from a selected 2D design and check independently observed parts, proportions, colors, features and timed motion without requiring a skeleton; declared rigs remain optional. Apply a shared game contract to native assets and screenshots.
 ---
 
 # Pixelwright
@@ -64,6 +64,10 @@ python scripts/pixel_game.py screen capture.png --contract game.json --out-dir s
 ```
 
 `COARSE_PIXELS` means the asset's dots are larger than one game pixel; redraw it at 1× rather than shrinking it with interpolation. Screen failures name runtime causes (sub-pixel positions, rotation, filtering, fractional scale, blended effects); fix the engine setting or the drawing code, then capture again. The bundled example is `examples/game/`.
+
+### Pixelate a photograph
+
+Run `scripts/pixelwright.py pixelate` with the source photo, the source cell size and a named palette. Each cell takes one exact palette entry. Return the native PNG, its integer enlargement and the saved grid and palette audit. [Photo pixelation](references/photo-pixelation.md)
 
 ### Extract or apply a palette
 

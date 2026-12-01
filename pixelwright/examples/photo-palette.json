@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "name": "Portrait in flight colors",
+  "colors": {
+    "ink": "#171521",
+    "slate": "#373644",
+    "blue": "#344A73",
+    "steel": "#738397",
+    "silver": "#AAB0B6",
+    "chalk": "#E6E1DC",
+    "cream": "#FFEAD4",
+    "pale_skin": "#EDC4A7",
+    "ochre": "#C59A7F",
+    "umber": "#927266",
+    "shadow": "#584045",
+    "brick": "#813938",
+    "rust": "#AB482E",
+    "orange": "#D1663F",
+    "coral": "#EB8B58",
+    "tan": "#B7ACA0"
+  }
+}
