@@ -1,0 +1,77 @@
+{
+  "kind": "viaduct",
+  "coordinate_space": "authored logical cells before optional horizontal mirror",
+  "size": [
+    120,
+    76
+  ],
+  "scale": 4,
+  "theme": "blue-hour",
+  "palette": {
+    "ink": "#171c37ff",
+    "deep": "#272c50ff",
+    "shadow": "#393f67ff",
+    "rock": "#526589ff",
+    "edge": "#8897aaff",
+    "sky": "#364269ff",
+    "haze": "#727da0ff",
+    "cloud": "#a4afbcff",
+    "moon": "#deeedcff",
+    "pine": "#245160ff",
+    "teal": "#459298ff",
+    "brass": "#9b6759ff",
+    "copper": "#d29272ff",
+    "lamp": "#f5bb7bff",
+    "white": "#fff0c9ff"
+  },
+  "focus": [
+    52,
+    52
+  ],
+  "mirror": true,
+  "landscape_seed": 3807983881,
+  "foreground_axis": 26,
+  "moon_x": 30,
+  "initial_sky_layout_proposal_x": 30,
+  "star_count": 30,
+  "signature": [
+    [
+      65,
+      45
+    ],
+    [
+      66,
+      45
+    ]
+  ],
+  "joints": [
+    [
+      [
+        45,
+        51
+      ],
+      "ink",
+      [
+        45,
+        52
+      ],
+      "brass"
+    ],
+    [
+      [
+        57,
+        51
+      ],
+      "ink",
+      [
+        57,
+        52
+      ],
+      "brass"
+    ]
+  ],
+  "min_subject_visible": 0.9,
+  "min_exposed_cells_per_layer": 12,
+  "min_foreground_overlap": 10,
+  "min_moon_center_distance": 9
+}

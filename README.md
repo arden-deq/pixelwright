@@ -1,14 +1,28 @@
 # Pixelwright
 
-![Pixelwright banner with a knight, potion, and shield icon](docs/images/pixelwright-header.png)
-
 [English](README.md) · [한국어](README.ko.md) · Version 0.7.0 · [Apache License 2.0](LICENSE)
 
-**Audit the grid, colors, and transparency of static PNG pixel art.**
+**Create game-ready pixel-art sprites and audit the grid, palette and transparency of the saved PNGs.** Pixelwright keeps a character's design and planted foot consistent across full-body drawings, then exports a transparent atlas and per-frame timing. [Action sprite workflow](pixelwright/references/action-sprites.md) · [Game-wide art contract](pixelwright/references/game.md)
 
-Pixelwright checks actual image pixels against a declared quality profile and produces a JSON verdict and visual diagnostics. Use it to review characters, items, and UI icons, or to apply the same acceptance rules to a batch of assets. Its Python tools also work through the shared AI skill for GPT-powered hosts and Claude.
+## Action sprite examples
 
-Static PNG inspection is the main feature. [Game contracts](#game-contracts-one-pixel-size-for-a-whole-game) keep a whole game on one pixel size and style, from 1× assets to screenshots of the running game. Generation, repair, palette editing, layers, and animation workflows are currently presented as [features in development](#features-in-development).
+### Last Bell · a two-boxer exchange
+
+![Two full-body boxers in gold and teal trunks exchange a straight and a hook](docs/examples/boxing-redraw/assets/boxing.gif)
+
+Both fighters share each cel so glove contact, the defender's recoil and the release line up. This final **21-frame, 1.44-second** redraw adds the moment when the glove separates from the guard. The fighters share a 256×144 cell and an 88-color palette. The game atlas has a transparent background. [Transparent fighters](docs/examples/boxing-redraw/assets/fighters.png) · [Before and after](docs/examples/boxing-redraw/review/hook-revision.png) · [Production and review notes (Korean)](docs/examples/boxing-redraw/README.ko.md)
+
+### Moonwatch · a five-pose sword swing
+
+![A full-plate knight winds up, swings overhead with a broad cyan arc and recovers against transparency](docs/examples/knight-sword-keys/review/transparent-swing.png)
+
+Five full-body poses carry the action from guard through wind-up, overhead swing, low follow-through and recovery. A broad cyan trail flashes for 60 ms on the third pose, then breaks into a narrow wake that meets the lowered blade. The loop lasts **0.60 seconds**. The transparent atlas holds **five 256×144 cells in one row**. Scenery can be added separately for a staged preview. [Knight and trail atlas](docs/examples/knight-sword-keys/assets/knight.png) · [Effects layer](docs/examples/knight-sword-keys/assets/fx.png) · [Frame timings](docs/examples/knight-sword-keys/assets/timing.json) · [Production and review notes (Korean)](docs/examples/knight-sword-keys/README.ko.md)
+
+## Verification updates
+
+- **Grid diagnostics** draw every row and column boundary. A separate detail view shows the outer edges of each cell when the full overlay is scaled down. [Grid detail](docs/examples/knight/4px/grid_detail.png)
+- **Generation and repair** can be replayed with seeded variations in resolution, integer scale, palette and transparency. The published run records the inputs, failures and corrections for 32 pixel contracts, three layered scenes and an eight-frame walk. [Study records and reproduction steps (Korean)](docs/QUALITY_STUDY_ko.md)
+- **Playback verification** decodes saved frames and compares their pixels and durations with the atlas. The knight checks also measure foot landmarks, blade-to-trail contact and the three poses with empty effect slots. [Independent verification](docs/examples/knight-sword-keys/review/independent.json)
 
 ## Main feature: pixel-art inspection
 
@@ -68,6 +82,8 @@ Both PNGs are **1024×1536** and use the same **32 RGBA colors including transpa
 Both inspections found zero nonuniform cells, partially transparent pixels, or samples outside the declared palette. Independent [4 px](docs/examples/knight/4px/verification.json) and [8 px](docs/examples/knight/8px/verification.json) records also confirm exact nearest-neighbor enlargement of the native images.
 
 View the complete [4 px grid](docs/examples/knight/4px/grid_overlay.png) or [8 px grid](docs/examples/knight/8px/grid_overlay.png). Grid lines are separate diagnostic overlays; use the underlying PNG's report for exact color measurements. The [example files](docs/examples/knight/) preserve the profiles, source/derived images, and verification records. These results certify the inspected technical constraints, not automatic artistic acceptance.
+
+The checker also writes a close-up with space between cells and around the crop. Open the [4 px detail](docs/examples/knight/4px/grid_detail.png) or [8 px detail](docs/examples/knight/8px/grid_detail.png) to see each edge at native display size.
 
 ## Declare a quality profile
 
@@ -206,6 +222,17 @@ The following workflows remain in development. This README introduces them brief
 | Animation and motion validation | Selected 2D designs, observed parts, frame consistency, and optional 3D pose guides. | [2D workflow](docs/SPRITE_2D_ko.md) · [3D workflow](docs/SPRITE_3D_ko.md) · [Progress](docs/SPRITE_REQUIREMENTS_AND_STATUS_ko.md) |
 
 The sprite-sheet integration follows [sprite-gen](https://github.com/aldegad/sprite-gen)'s output contract. The [packaged upstream declaration](pixelwright/upstream-integrations.json) records its repository, license, tested version/commit, and `data_format` relationship with `runtime_required: false`. These development features do not imply production acceptance of generated artwork or natural motion. Published v0.7.0 archives remain unchanged; source builds may include these tools.
+
+## Reproduce the quality study
+
+From a source checkout or development kit, run the seeded contract, layered-scene and walking-sprite studies together. The verifier reopens the saved PNGs, checks the ordered evidence and compares the repaired results with the frozen inputs.
+
+```sh
+python tools/quality_study.py run --seed 20261201 --cases 32 --out-dir runs/quality-study-01
+python tools/quality_study.py verify --out-dir runs/quality-study-01
+```
+
+The [study report and example artwork](docs/QUALITY_STUDY_ko.md) include the initial drafts, diagnoses, controls and measured outcomes.
 
 ## Validation and packaging
 

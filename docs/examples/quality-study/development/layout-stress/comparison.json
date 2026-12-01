@@ -1,0 +1,72 @@
+[
+  {
+    "seed": 187364414,
+    "kind": "harbor",
+    "attempt": 1,
+    "axis": 60,
+    "mirror": false,
+    "identical_measurements": true,
+    "technical_status": "pass",
+    "composition_status": "fail"
+  },
+  {
+    "seed": 187364414,
+    "kind": "harbor",
+    "attempt": 2,
+    "axis": 3,
+    "mirror": false,
+    "identical_measurements": true,
+    "technical_status": "pass",
+    "composition_status": "fail"
+  },
+  {
+    "seed": 187364414,
+    "kind": "harbor",
+    "attempt": 3,
+    "axis": 116,
+    "mirror": false,
+    "identical_measurements": true,
+    "technical_status": "pass",
+    "composition_status": "pass"
+  },
+  {
+    "seed": 1079730601,
+    "kind": "observatory",
+    "attempt": 1,
+    "axis": 33,
+    "mirror": true,
+    "identical_measurements": true,
+    "technical_status": "pass",
+    "composition_status": "fail"
+  },
+  {
+    "seed": 1079730601,
+    "kind": "observatory",
+    "attempt": 2,
+    "axis": 20,
+    "mirror": true,
+    "identical_measurements": true,
+    "technical_status": "pass",
+    "composition_status": "pass"
+  },
+  {
+    "seed": 871514715,
+    "kind": "viaduct",
+    "attempt": 1,
+    "axis": 39,
+    "mirror": true,
+    "identical_measurements": true,
+    "technical_status": "pass",
+    "composition_status": "fail"
+  },
+  {
+    "seed": 871514715,
+    "kind": "viaduct",
+    "attempt": 2,
+    "axis": 3,
+    "mirror": true,
+    "identical_measurements": true,
+    "technical_status": "pass",
+    "composition_status": "pass"
+  }
+]

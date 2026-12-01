@@ -1,0 +1,34 @@
+{
+  "seeds": 4096,
+  "scenes": 12288,
+  "attempts_by_gate": {
+    "signature": 21525,
+    "contact": 21525,
+    "subject_readability": 21525,
+    "depth_planes": 21525,
+    "foreground_crosses_structure": 21525,
+    "moon_foreground_clearance": 21525,
+    "moon_subject_clearance": 21525
+  },
+  "failures_before_repair_by_gate": {
+    "signature": 1096,
+    "contact": 2996,
+    "subject_readability": 7193,
+    "depth_planes": 0,
+    "foreground_crosses_structure": 0,
+    "moon_foreground_clearance": 2275,
+    "moon_subject_clearance": 0
+  },
+  "min_final_distances": {
+    "foreground": 9.22,
+    "subject": 10.0
+  },
+  "attempt_counts": {
+    "2": 7503,
+    "1": 3918,
+    "3": 867
+  },
+  "terminal_failures": 0,
+  "study_scenes_sha256": "30c46d79bb3452bc8afe7af8eccc951669ca817528467b6b6be1c47eae756d1f",
+  "in_memory_case_records_sha256": "95c526ae4472dc91b6b1e6eccceac07e073149d3d45fc6771149ff5fe7b392e7"
+}

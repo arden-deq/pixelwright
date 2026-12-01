@@ -1,0 +1,83 @@
+{
+  "logical_size": [
+    70,
+    10
+  ],
+  "source_size": [
+    140,
+    20
+  ],
+  "cell_size": [
+    2,
+    2
+  ],
+  "rgba": [
+    0,
+    215,
+    245,
+    255
+  ],
+  "source_sha256": "8ff6c8b027fc024ca5ded10428869efe0eb7df354fdb6254f0bd442b7e12eccc",
+  "python": "3.12.7",
+  "pillow": "13.0.0",
+  "numpy": "2.5.4",
+  "before": {
+    "checker_path": "pixelwright/scripts/pixel_qa.py",
+    "checker_version": "0.6.2",
+    "checker_sha256": "2424c0c77196ead68f0050ad49e727208b87f6abd9104e9ef6e2220939fdf5f4",
+    "checker_source": "c870d29abf3b8f812c9890165a9ace0c1097799d",
+    "arguments": [
+      "inspect",
+      "source.png",
+      "--logical-size",
+      "70x10",
+      "--out-dir",
+      "before"
+    ],
+    "started_utc": "2026-12-01T01:51:58.490189+00:00",
+    "finished_utc": "2026-12-01T01:51:58.598676+00:00",
+    "exit_code": 0,
+    "audit_status": "pass",
+    "expected_boundary_samples": 2100,
+    "visible_boundary_samples": 0,
+    "changed_interior_samples": 0,
+    "files_sha256": {
+      "correction_prompt.txt": "84a8ee47f0ea8d23264ce070a3269f134700fe4a2383d9f899f4b12485ffb96d",
+      "grid_lines.png": "ab158c93008613fe17573d34d8347733756a869cf8437c8741a35b74b22036be",
+      "grid_overlay.png": "c1404211063ea19bbc7e1c43c5c93bec54174c65e01e83c0b577753ae7d60853",
+      "logical_preview.png": "fa3cebf7c4e4a206368f5e166bb9ab3d675d37ec553dd12394b840108389a715",
+      "report.json": "1955e7e60831be5098b8b265f74594c9b379b08698c4b911e8e17a60c032e7f7",
+      "violation_mask.png": "09115619c9b1c5661d58233a08093d77eecfdb2892848f972df926222568ce3d"
+    }
+  },
+  "after": {
+    "checker_path": "pixelwright/scripts/pixel_qa.py",
+    "checker_version": "0.7.0",
+    "checker_sha256": "8148c5f11e1de68d8581230146eeab3a73409b0f42ca3876d74f323927e92bc7",
+    "checker_source": "working_tree",
+    "arguments": [
+      "inspect",
+      "source.png",
+      "--logical-size",
+      "70x10",
+      "--out-dir",
+      "after"
+    ],
+    "started_utc": "2026-12-01T01:51:58.599058+00:00",
+    "finished_utc": "2026-12-01T01:51:58.709513+00:00",
+    "exit_code": 0,
+    "audit_status": "pass",
+    "expected_boundary_samples": 2100,
+    "visible_boundary_samples": 2100,
+    "changed_interior_samples": 0,
+    "files_sha256": {
+      "correction_prompt.txt": "84a8ee47f0ea8d23264ce070a3269f134700fe4a2383d9f899f4b12485ffb96d",
+      "grid_detail.png": "58f709790049a069c5a274927a53ae943a5d165d5552622541e93f5236852430",
+      "grid_lines.png": "ac536aaea88b9b0b455961535e1e4b92e421c255b5737b73fc20ae0d6d49dcf6",
+      "grid_overlay.png": "291bd938552184c37d45b519bdddca2b0b161734b660db073c8e132fd8e9d8eb",
+      "logical_preview.png": "fa3cebf7c4e4a206368f5e166bb9ab3d675d37ec553dd12394b840108389a715",
+      "report.json": "789fbb265bbb7ff289b0fb385d708ded16cd56090cd5250ba4fa82d668805208",
+      "violation_mask.png": "09115619c9b1c5661d58233a08093d77eecfdb2892848f972df926222568ce3d"
+    }
+  }
+}

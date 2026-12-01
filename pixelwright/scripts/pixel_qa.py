@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageChops, ImageDraw
 
 VERSION = "0.7.0"
 MAX_PIXELS = 12_000_000
@@ -474,6 +474,7 @@ def create_grid_lines(
     logical_size: tuple[int, int],
     *,
     approximate: bool = False,
+    background: Image.Image | None = None,
 ) -> Image.Image:
     """Create a transparent reference layer in ORIGINAL image coordinates.
 
@@ -483,47 +484,100 @@ def create_grid_lines(
     """
     w, h = rendered_size
     lw, lh = logical_size
-    out = Image.new("RGBA", rendered_size, (0, 0, 0, 0))
-    draw = ImageDraw.Draw(out)
-    color = (245, 155, 40, 120) if approximate else (0, 215, 245, 130)
+    mask = Image.new("1", rendered_size)
+    draw = ImageDraw.Draw(mask)
     # Show every declared cell boundary. Sampling axes independently can make
     # a valid square-cell image appear to have rectangular cells (e.g.320x224).
     # The right/bottom boundaries lie at w/h, outside the half-open canvas;
     # clamping them to w-1/h-1 would create a misleading shorter final cell.
     for x in range(lw):
         boundary = round(x * w / lw)
-        draw.line((boundary, 0, boundary, h - 1), fill=color, width=1)
+        draw.line((boundary, 0, boundary, h - 1), fill=1)
     for y in range(lh):
         boundary = round(y * h / lh)
-        draw.line((0, boundary, w - 1, boundary), fill=color, width=1)
+        draw.line((0, boundary, w - 1, boundary), fill=1)
+    light = (255, 187, 72, 195) if approximate else (69, 234, 255, 195)
+    dark = (104, 41, 0, 195) if approximate else (0, 55, 69, 195)
+    out = Image.new("RGBA", rendered_size)
+    out.paste(light, (0, 0, w, h), mask)
+    if background is not None:
+        # A single ink can disappear on an identically colored source. Keep
+        # the reference layer aligned to the original and choose ink locally.
+        bright = background.convert("L").point(lambda value: 255 if value >= 128 else 0, "1")
+        out.paste(dark, (0, 0, w, h), ImageChops.logical_and(mask, bright))
     return out
 
 
-def save_overlay(audit: Audit, path: Path) -> None:
+def marked_source(audit: Audit) -> Image.Image:
     base = over_background(audit.source)
     overlay = Image.new("RGBA", base.size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay, "RGBA")
     sx, sy = audit.cell_size
-    lw = audit.result["logical_size"]["width"]
     lh = audit.result["logical_size"]["height"]
     bad_mask = audit.exact_nonuniform
     if bad_mask is None and audit.violation is not None:
         bad_mask = audit.violation > 0
     if bad_mask is not None:
         for y in range(lh):
-            for x in range(lw):
+            for column in np.flatnonzero(bad_mask[y]):
+                x = int(column)
                 frac = float(audit.violation[y, x]) if audit.violation is not None else 0
-                if bad_mask[y, x]:
-                    # Even one off-grid source pixel should be immediately
-                    # visible as a full red-marked logical cell.
-                    opacity = min(190, max(125, round(frac * 190)))
-                    bounds = (x*sx, y*sy, (x+1)*sx-1, (y+1)*sy-1)
-                    draw.rectangle(bounds, fill=(255, 35, 45, opacity))
-                    if min(sx, sy) >= 4:
-                        draw.rectangle(bounds, outline=(255, 75, 60, 245), width=1)
-    grid = create_grid_lines(base.size, (lw, lh))
-    combined = Image.alpha_composite(Image.alpha_composite(base, overlay), grid)
-    combined.convert("RGB").save(path)
+                opacity = min(190, max(125, round(frac * 190)))
+                bounds = (x*sx, y*sy, (x+1)*sx-1, (y+1)*sy-1)
+                draw.rectangle(bounds, fill=(255, 35, 45, opacity))
+                if min(sx, sy) >= 4:
+                    draw.rectangle(bounds, outline=(255, 75, 60, 245), width=1)
+    return Image.alpha_composite(base, overlay)
+
+
+def save_grid_detail(audit: Audit, base: Image.Image, path: Path) -> dict[str, Any]:
+    """Insert visible gutters around actual source cells, including the last edge."""
+    height, width = audit.logical_pixels.shape[:2]
+    sx, sy = audit.cell_size
+    # Use the same integer source-pixel magnification in both axes. Keep the
+    # crop small. A cell larger than the budget is retained whole at 1x.
+    zoom = max(1, min(math.ceil(12 / min(sx, sy)), 384 // max(sx, sy)))
+    cell_w, cell_h = sx * zoom, sy * zoom
+    cols = min(width, 24, max(1, 384 // cell_w))
+    rows = min(height, 24, max(1, 384 // cell_h))
+    failures = audit.result["nonuniform_rgba_cell_samples"]
+    cx = failures[0]["logical_x"] if failures else width // 2
+    cy = failures[0]["logical_y"] if failures else height // 2
+    left = min(max(0, cx - cols // 2), width - cols)
+    top = min(max(0, cy - rows // 2), height - rows)
+    # The two contrasting gutter pixels are independent of the artwork. No
+    # source sample is hidden by a line, even when the submitted scale is 1x.
+    gutter = 2
+    pitch_x, pitch_y = cell_w + gutter, cell_h + gutter
+    detail = Image.new("RGB", (cols*pitch_x + gutter, rows*pitch_y + gutter), (5, 52, 66))
+    draw = ImageDraw.Draw(detail)
+    for x in range(1, detail.width, pitch_x):
+        draw.line((x, 0, x, detail.height - 1), fill=(83, 231, 245))
+    for y in range(1, detail.height, pitch_y):
+        draw.line((0, y, detail.width - 1, y), fill=(83, 231, 245))
+    for row in range(rows):
+        for col in range(cols):
+            x, y = (left + col) * sx, (top + row) * sy
+            cell = base.crop((x, y, x + sx, y + sy))
+            if zoom != 1:
+                cell = cell.resize((cell_w, cell_h), Image.Resampling.NEAREST)
+            detail.paste(cell, (col*pitch_x + gutter, row*pitch_y + gutter))
+    detail.save(path)
+    return {"file": path.name, "logical_box_half_open": [left, top, left + cols, top + rows],
+            "source_pixel_zoom": zoom, "gutter_px": gutter,
+            "focus": "first_nonuniform_cell" if failures else "canvas_center"}
+
+
+def save_overlay(audit: Audit, path: Path, *, lines_path: Path | None = None,
+                 detail_path: Path | None = None) -> None:
+    base = marked_source(audit)
+    logical_size = (audit.result["logical_size"]["width"], audit.result["logical_size"]["height"])
+    grid = create_grid_lines(base.size, logical_size, background=base)
+    if lines_path is not None:
+        grid.save(lines_path)
+    Image.alpha_composite(base, grid).convert("RGB").save(path)
+    if detail_path is not None:
+        audit.result["grid_preview"]["detail"] = save_grid_detail(audit, base, detail_path)
 
 
 def write_geometry_failure(
@@ -536,13 +590,11 @@ def write_geometry_failure(
     ensure_new_files([out_dir / name for name in (
         "grid_lines.png", "grid_overlay.png", "report.json", "correction_prompt.txt")])
     out_dir.mkdir(parents=True, exist_ok=True)
-    layer = create_grid_lines(image.size, logical_size, approximate=True)
+    base = over_background(image)
+    layer = create_grid_lines(image.size, logical_size, approximate=True, background=base)
     grid_path = out_dir / "grid_lines.png"
     layer.save(grid_path)
-    overlay = Image.alpha_composite(over_background(image), layer)
-    draw = ImageDraw.Draw(overlay, "RGBA")
-    draw.rectangle((0, 0, min(image.width, 470), 34), fill=(100, 10, 10, 235))
-    draw.text((10, 10), "INVALID GRID: orange lines are approximate", fill=(255, 255, 255, 255))
+    overlay = Image.alpha_composite(base, layer)
     overlay_path = out_dir / "grid_overlay.png"
     overlay.convert("RGB").save(overlay_path)
     report = {
@@ -557,6 +609,7 @@ def write_geometry_failure(
         "geometry": geometry,
         "input_size": geometry["rendered_size"],
         "logical_size": geometry["logical_size"],
+        "grid_preview": {"kind": "approximate", "rounded_boundaries_can_coincide": True},
         "metrics": {"grid_measurable": False, "grid_score": None,
                     "uniform_rgba_cells": None, "nonuniform_rgba_cells": None},
         "issues": geometry["issues"],
@@ -654,7 +707,7 @@ def save_side_by_side(source: Image.Image, fixed: Image.Image, dest: Path,
 
 def write_audit(audit: Audit, out_dir: Path) -> dict[str, str]:
     ensure_new_files([out_dir / name for name in (
-        "report.json", "grid_overlay.png", "grid_lines.png", "logical_preview.png",
+        "report.json", "grid_overlay.png", "grid_lines.png", "grid_detail.png", "logical_preview.png",
         "violation_mask.png", "correction_prompt.txt")])
     out_dir.mkdir(parents=True, exist_ok=True)
     audit.result["grid_preview"] = {
@@ -668,10 +721,8 @@ def write_audit(audit: Audit, out_dir: Path) -> dict[str, str]:
     preview = out_dir / "logical_preview.png"
     corrections = out_dir / "correction_prompt.txt"
     mask_path = out_dir / "violation_mask.png"
-    save_overlay(audit, overlay)
-    create_grid_lines(audit.source.size, (
-        audit.result["logical_size"]["width"], audit.result["logical_size"]["height"]
-    )).save(grid_lines)
+    detail = out_dir / "grid_detail.png"
+    save_overlay(audit, overlay, lines_path=grid_lines, detail_path=detail)
     save_preview(audit.logical_pixels, preview)
     bad_mask = audit.exact_nonuniform
     if bad_mask is None:
@@ -679,7 +730,7 @@ def write_audit(audit: Audit, out_dir: Path) -> dict[str, str]:
     Image.fromarray(bad_mask.astype(np.uint8) * 255, "L").save(mask_path)
     corrections.write_text(correction_prompt(audit.result), encoding="utf-8")
     report.write_text(json.dumps(audit.result, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
-    return {"report": str(report), "overlay": str(overlay), "grid_lines": str(grid_lines), "logical_preview": str(preview), "violation_mask": str(mask_path), "correction_prompt": str(corrections)}
+    return {"report": str(report), "overlay": str(overlay), "grid_lines": str(grid_lines), "grid_detail": str(detail), "logical_preview": str(preview), "violation_mask": str(mask_path), "correction_prompt": str(corrections)}
 
 
 def fix_image(

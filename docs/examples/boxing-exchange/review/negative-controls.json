@@ -1,0 +1,167 @@
+{
+  "status": "pass",
+  "checked_controls": 9,
+  "bundle_sha256": "e95456f988de7c80d759dba1f07d72d983850a812258c1be55c0d6d9da4ad4e8",
+  "events": [
+    {
+      "stage": "original_verified",
+      "utc": "2026-12-01T02:15:42.667851+00:00",
+      "contact_count": 4
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:42.703506+00:00",
+      "control": "badge",
+      "expected": "waistband motif"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:42.903842+00:00",
+      "control": "badge",
+      "findings": [
+        "Frame 0: combined actor sheet differs",
+        "Frame 0: decoded layers do not reconstruct scene",
+        "Frame 0: left waistband motif missing or displaced",
+        "Stored file inventory or hashes differ from disk",
+        "Saved verification differs from independent measurements"
+      ]
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:42.914849+00:00",
+      "control": "bad_poster_cell",
+      "expected": "Poster differs"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:43.111196+00:00",
+      "control": "bad_poster_cell",
+      "findings": [
+        "Poster differs from the declared native frame",
+        "Poster pixel audit differs from the saved PNG",
+        "Diagnostic overlay differs from poster plus grid",
+        "Stored file inventory or hashes differ from disk",
+        "Saved verification differs from independent measurements"
+      ]
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:43.116601+00:00",
+      "control": "missing_gif",
+      "expected": "Cannot verify exchange"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:43.234580+00:00",
+      "control": "missing_gif",
+      "findings": [
+        "Cannot verify exchange: [Errno 2] No such file or directory: '/var/folders/g4/njcmz2817szfcbzj2h6j483m0000gn/T/tmprp9lhbnw/case/boxing.gif'",
+        "Stored file inventory or hashes differ from disk",
+        "Saved verification differs from independent measurements"
+      ]
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:43.260424+00:00",
+      "control": "foot_slide",
+      "expected": "outsole slid"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:43.459856+00:00",
+      "control": "foot_slide",
+      "findings": [
+        "Frame 0: combined actor sheet differs",
+        "Frame 0: decoded layers do not reconstruct scene",
+        "Frame 0 -> 1: left near_foot outsole slid 2 cells",
+        "Stored file inventory or hashes differ from disk",
+        "Saved verification differs from independent measurements"
+      ]
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:43.466131+00:00",
+      "control": "bad_duration",
+      "expected": "encoded duration differs"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:43.668146+00:00",
+      "control": "bad_duration",
+      "findings": [
+        "GIF frame 4: encoded duration differs",
+        "Stored file inventory or hashes differ from disk",
+        "Saved verification differs from independent measurements"
+      ]
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:43.676320+00:00",
+      "control": "missing_contact_location",
+      "expected": "contact point misses"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:43.889934+00:00",
+      "control": "missing_contact_location",
+      "findings": [
+        "Frame 6: contact point misses named features",
+        "Frame 6: left contact lacks touching colored contours",
+        "Stored file inventory or hashes differ from disk",
+        "Saved verification differs from independent measurements"
+      ]
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:43.916350+00:00",
+      "control": "partial_alpha",
+      "expected": "violates color/alpha"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:44.132475+00:00",
+      "control": "partial_alpha",
+      "findings": [
+        "left: a decoded RGBA entry violates color/alpha policy",
+        "Stored file inventory or hashes differ from disk",
+        "Saved verification differs from independent measurements"
+      ]
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:44.138683+00:00",
+      "control": "missing_receipt",
+      "expected": "Cannot verify saved receipts"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:44.340200+00:00",
+      "control": "missing_receipt",
+      "findings": [
+        "Stored file inventory or hashes differ from disk",
+        "Cannot verify saved receipts: [Errno 2] No such file or directory: '/var/folders/g4/njcmz2817szfcbzj2h6j483m0000gn/T/tmpr57jh9ay/case/verification.json'"
+      ]
+    },
+    {
+      "stage": "control_applied",
+      "utc": "2026-12-01T02:15:44.368293+00:00",
+      "control": "shifted_duo",
+      "expected": "combined actor sheet differs"
+    },
+    {
+      "stage": "control_verified",
+      "utc": "2026-12-01T02:15:44.568479+00:00",
+      "control": "shifted_duo",
+      "findings": [
+        "Frame 0: combined actor sheet differs",
+        "Stored file inventory or hashes differ from disk",
+        "Saved verification differs from independent measurements"
+      ]
+    },
+    {
+      "stage": "retained_original_rechecked",
+      "utc": "2026-12-01T02:15:44.766742+00:00",
+      "verification": "pass"
+    }
+  ]
+}

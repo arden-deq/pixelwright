@@ -1,0 +1,11 @@
+{
+  "kind": "viaduct",
+  "size": [
+    120,
+    76
+  ],
+  "native_rgba_sha256": "1315466bd8447108dea7e7e31849afa35b4dcaaff58107a5a5e837f7b1651ba5",
+  "status": "accepted",
+  "observations": "앞 소나무를 오른쪽 가장자리로 옮겨 기관차의 굴뚝, 밝은 운전실, 석탄차를 한 줄로 읽을 수 있다. 바퀴가 철로 위에 놓이고 교각 사이로 물과 반사가 보인다. 바퀴 연결봉은 작은 크기에서 한 줄로 단순화된다.",
+  "reviewer": "Codex visual inspection"
+}

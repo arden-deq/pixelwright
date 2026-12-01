@@ -1,0 +1,560 @@
+{
+  "title": "Last Bell — full-body redraw",
+  "frame_size": [
+    256,
+    144
+  ],
+  "columns": 7,
+  "foreground_colors": 88,
+  "alpha_threshold": 128,
+  "sharpen": 0.65,
+  "origin": "upper left; landmarks and stage targets use pixel centers",
+  "frames": [
+    {
+      "name": "00-guard",
+      "source": "originals/00-guard.png",
+      "duration_ms": 150,
+      "source_soles": [
+        [
+          676,
+          914
+        ],
+        [
+          974,
+          914
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          146.75,
+          129.0
+        ]
+      ],
+      "sha256": "6efacdcb5958f8e5191d65c5bec65373ebfe18bed5e115fc7d87cfd1e44d1025"
+    },
+    {
+      "name": "01-coil",
+      "source": "originals/01-coil.png",
+      "duration_ms": 80,
+      "source_soles": [
+        [
+          665,
+          914
+        ],
+        [
+          961,
+          915
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          128.875
+        ],
+        [
+          146.5,
+          129.0
+        ]
+      ],
+      "sha256": "108331379613eac8ee25b79d399a5898d7153144435bcab4843daf8e5f93dd76"
+    },
+    {
+      "name": "01b-unfold",
+      "source": "originals/01b-unfold.png",
+      "duration_ms": 50,
+      "source_soles": [
+        [
+          650,
+          916
+        ],
+        [
+          941,
+          916
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          145.875,
+          129.0
+        ]
+      ],
+      "sha256": "57527d6a94c1e245edac563a9299f780c5813a75613195610429a9ab4e967522"
+    },
+    {
+      "name": "02-drive",
+      "source": "originals/02-drive.png",
+      "duration_ms": 40,
+      "source_soles": [
+        [
+          653,
+          915
+        ],
+        [
+          941,
+          915
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          145.5,
+          129.0
+        ]
+      ],
+      "sha256": "9899dac573fe2c7d380802928e4647844fe1d77345785fd0911babdb648bd9ca"
+    },
+    {
+      "name": "02b-turn",
+      "source": "originals/02b-turn.png",
+      "duration_ms": 40,
+      "source_soles": [
+        [
+          670,
+          915
+        ],
+        [
+          945,
+          915
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          143.875,
+          129.0
+        ]
+      ],
+      "sha256": "db720bea80230c58b9472c0dccee0d61a3838f1bb81ebe6854babe9b5e0c9862"
+    },
+    {
+      "name": "03-straight",
+      "source": "originals/03-straight.png",
+      "duration_ms": 80,
+      "source_soles": [
+        [
+          678,
+          914
+        ],
+        [
+          938,
+          914
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          142.0,
+          129.0
+        ]
+      ],
+      "sha256": "742f06948b75ba5e2d910311de96bf5cfaf93c4cae762c2354a077ab3574efdf"
+    },
+    {
+      "name": "03b-fold",
+      "source": "originals/03b-fold.png",
+      "duration_ms": 50,
+      "source_soles": [
+        [
+          672,
+          915
+        ],
+        [
+          955,
+          915
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          144.875,
+          129.0
+        ]
+      ],
+      "sha256": "28e4a8ae80db32cd8a88d659da389c917434941c38d331d8aa2d3c52db392d27"
+    },
+    {
+      "name": "04-slip",
+      "source": "originals/04-slip.png",
+      "duration_ms": 80,
+      "source_soles": [
+        [
+          678,
+          916
+        ],
+        [
+          966,
+          916
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          145.5,
+          129.0
+        ]
+      ],
+      "sha256": "ebdc5b78949a2adf8633faf07616ad0f4f8c8e114813d22f1a8664f17061d321"
+    },
+    {
+      "name": "04b-step-in",
+      "source": "originals/04b-step-in.png",
+      "duration_ms": 50,
+      "source_soles": [
+        [
+          669,
+          916
+        ],
+        [
+          914,
+          917
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          128.875
+        ],
+        [
+          140.125,
+          129.0
+        ]
+      ],
+      "sha256": "5bce4635569ccd987c6fe39d0274a415d4fba0f2fe56b6fc93677bcfbad4de78"
+    },
+    {
+      "name": "05-counter",
+      "source": "originals/05-counter.png",
+      "duration_ms": 80,
+      "source_soles": [
+        [
+          653,
+          914
+        ],
+        [
+          952,
+          917
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          128.625
+        ],
+        [
+          146.875,
+          129.0
+        ]
+      ],
+      "sha256": "e8daf37728076788376f7661fdd7c60983839c014adfeae8ea1514b39f52b8a9"
+    },
+    {
+      "name": "06-roll",
+      "source": "originals/06-roll.png",
+      "duration_ms": 70,
+      "source_soles": [
+        [
+          667,
+          917
+        ],
+        [
+          915,
+          917
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          140.5,
+          129.0
+        ]
+      ],
+      "sha256": "367d33c28f1d9c047dfc3e90f635de9fcd1c98147337fa4e4ecfa7ea94ab5928"
+    },
+    {
+      "name": "06b-rise",
+      "source": "originals/06b-rise.png",
+      "duration_ms": 50,
+      "source_soles": [
+        [
+          666,
+          917
+        ],
+        [
+          917,
+          917
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          140.875,
+          129.0
+        ]
+      ],
+      "sha256": "33cb64256a0f8a3282bf9e552e467e49f67e27bc75b7ade76b6682636c7dab14"
+    },
+    {
+      "name": "07-gather",
+      "source": "originals/07-gather.png",
+      "duration_ms": 90,
+      "source_soles": [
+        [
+          675,
+          915
+        ],
+        [
+          966,
+          915
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          145.875,
+          129.0
+        ]
+      ],
+      "sha256": "e168896a50d8e4648eb7cf3e0daa1b673067c8493158ac7697cd75ccf8888a10"
+    },
+    {
+      "name": "07b-lift",
+      "source": "originals/07b-lift.png",
+      "duration_ms": 50,
+      "source_soles": [
+        [
+          657,
+          915
+        ],
+        [
+          944,
+          915
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          145.375,
+          129.0
+        ]
+      ],
+      "sha256": "442b30b0872af98c3ec95efcb9bbecaffc8cab600240cb8090e331d3532832d5"
+    },
+    {
+      "name": "08-hook",
+      "source": "originals/08-hook.png",
+      "duration_ms": 80,
+      "source_soles": [
+        [
+          650,
+          915
+        ],
+        [
+          958,
+          915
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          148.0,
+          129.0
+        ]
+      ],
+      "sha256": "aac7a75c8e5681fc5da500aba62d85df9b286053745244d0bbadc976d7d4879b"
+    },
+    {
+      "name": "08b-follow",
+      "source": "originals/08b-follow.png",
+      "duration_ms": 40,
+      "source_soles": [
+        [
+          653,
+          916
+        ],
+        [
+          956,
+          916
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          147.375,
+          129.0
+        ]
+      ],
+      "sha256": "555dad4ff456317c1c75659899a6d3543c0be40fd4ff0961f9e93a4c200193cd"
+    },
+    {
+      "name": "08c-return",
+      "source": "originals/08c-return.png",
+      "duration_ms": 40,
+      "source_soles": [
+        [
+          650,
+          918
+        ],
+        [
+          960,
+          918
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          148.209,
+          129.0
+        ]
+      ],
+      "sha256": "f0b14a0ddce2fcfec4a53ff95c0293c5f1906ef4ebd608f4606d4246525cba1b"
+    },
+    {
+      "name": "09-recoil",
+      "source": "originals/09-recoil.png",
+      "duration_ms": 80,
+      "source_soles": [
+        [
+          661,
+          914
+        ],
+        [
+          947,
+          919
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          128.375
+        ],
+        [
+          145.25,
+          129.0
+        ]
+      ],
+      "sha256": "f66e868d8d6105f5181dc9a9462eadcfc33d7bb492a9cdac538eafb9e938ef89"
+    },
+    {
+      "name": "09b-collect",
+      "source": "originals/09b-collect.png",
+      "duration_ms": 50,
+      "source_soles": [
+        [
+          664,
+          915
+        ],
+        [
+          944,
+          917
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          128.75
+        ],
+        [
+          144.5,
+          129.0
+        ]
+      ],
+      "sha256": "c36682615beee61861b8d536e5979a3746dd4a739926d11b1edb0580695f9d8f"
+    },
+    {
+      "name": "10-release",
+      "source": "originals/10-release.png",
+      "duration_ms": 80,
+      "source_soles": [
+        [
+          674,
+          915
+        ],
+        [
+          964,
+          915
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          145.75,
+          129.0
+        ]
+      ],
+      "sha256": "75849674c1e5c675f94f48d15e9652428ba97d1c8ee666559ca257ff6c771bfe"
+    },
+    {
+      "name": "11-reset",
+      "source": "originals/11-reset.png",
+      "duration_ms": 110,
+      "source_soles": [
+        [
+          655,
+          916
+        ],
+        [
+          970,
+          916
+        ]
+      ],
+      "stage_soles": [
+        [
+          109.5,
+          129.0
+        ],
+        [
+          148.875,
+          129.0
+        ]
+      ],
+      "sha256": "881f3ea1e43b5545f4df1895eec248eaddd5a43c1ec4b4fc74e4c193a256ccb9"
+    }
+  ]
+}

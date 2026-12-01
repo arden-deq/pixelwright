@@ -1,0 +1,64 @@
+{
+  "status": "accepted",
+  "reviewed_utc": "2026-12-01T03:53:26.948912+00:00",
+  "reviewer": "Codex visual review of the four corrected PNGs and the four corresponding frames decoded from the released GIF",
+  "scope": "Hook contact, withdrawal and guard restoration; separate check of final registered frame crops and timing.",
+  "layout": {
+    "frame_count": 21,
+    "columns": 7,
+    "rows": 3,
+    "frame_size": [
+      256,
+      144
+    ]
+  },
+  "gif_sha256": "67a2fcd72fd51a42a208717ce2f913ac9c809883651d73ce7130f2dd7436f54f",
+  "frames": [
+    {
+      "name": "08-hook",
+      "index": 14,
+      "source": "originals/08-hook.png",
+      "source_sha256": "aac7a75c8e5681fc5da500aba62d85df9b286053745244d0bbadc976d7d4879b",
+      "duration_ms": 80,
+      "observed": "Bent red striking arm reaches the teal glove at the guard. The right boxer is leaning back; all four boots are visible.",
+      "actor_bottom_row": 129,
+      "separate_shoe_groups": 4,
+      "stage_rgba_sha256": "487df464dacf28516984710dd3b28c977a1749e02c4b0cb928c99cf25b5da54e"
+    },
+    {
+      "name": "08b-follow",
+      "index": 15,
+      "source": "originals/08b-follow.png",
+      "source_sha256": "555dad4ff456317c1c75659899a6d3543c0be40fd4ff0961f9e93a4c200193cd",
+      "duration_ms": 40,
+      "observed": "The glove clears the teal guard; the red elbow folds and the pale cuff stays visible between glove and forearm.",
+      "actor_bottom_row": 129,
+      "separate_shoe_groups": 4,
+      "stage_rgba_sha256": "b8f5a54cd6944fe136d40e034ae6c4562aecf442616726be655a63fe40d4d110"
+    },
+    {
+      "name": "08c-return",
+      "index": 16,
+      "source": "originals/08c-return.png",
+      "source_sha256": "f0b14a0ddce2fcfec4a53ff95c0293c5f1906ef4ebd608f4606d4246525cba1b",
+      "duration_ms": 40,
+      "observed": "The red fist has returned to face height near the chest; the other red glove stays lower. The defender continues to lean.",
+      "actor_bottom_row": 129,
+      "separate_shoe_groups": 4,
+      "stage_rgba_sha256": "4a58f3ed185ec63c24aed74ae30e91fe18c8394b519b1e66fc69a0c6c19d47ab"
+    },
+    {
+      "name": "09-recoil",
+      "index": 17,
+      "source": "originals/09-recoil.png",
+      "source_sha256": "f66e868d8d6105f5181dc9a9462eadcfc33d7bb492a9cdac538eafb9e938ef89",
+      "duration_ms": 80,
+      "observed": "The left boxer settles into the compact cross-body guard with visibly different hands and torso from the two preceding drawings.",
+      "actor_bottom_row": 129,
+      "separate_shoe_groups": 4,
+      "stage_rgba_sha256": "36a131bf66c5f64253c081c92ee157f2051fa040693553987bc5189f0ed729d0"
+    }
+  ],
+  "finding": "The earlier abrupt jump from glove contact to a fully folded arm is resolved. Two distinct 40 ms drawings now show separation and return between the 80 ms contact and recoil poses. Both character designs and the grounded stance remain readable.",
+  "order": "keep"
+}

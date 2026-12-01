@@ -103,6 +103,10 @@ sequence workflows for those claims.
 
 ### Animate frames and check moving parts
 
+For short game actions, default to four or five distinct whole-body key poses per action and a transparent native sprite sheet with frame timings. Use a common character reference and keep active effects on registered transparent layers. A painted background is optional and belongs in a separate scene preview. Follow the [whole-body action workflow](references/action-sprites.md).
+
+For longer choreography, use the same whole-body keys. When a transition needs a breakdown, give the image tool both adjacent drawings in playback order and describe the point of contact, release or weight shift. The illustrated source-checkout guide is `docs/SPRITE_FULL_BODY_ko.md`.
+
 For generated sprite animations, start with [sequences.md](references/sequences.md). Select a 2D design from the user's reference or prompt first. Name visible parts and features in the object's own terms, including imaginary objects. Freeze the frame size, scale, palette, pose descriptions, timing and consistency tolerances before generation. A 3D model, skeleton or human joint vocabulary is not required.
 
 ```sh
@@ -113,6 +117,8 @@ python scripts/pixel_sequence.py check --run creature-run --observations observe
 ```
 
 Use the frozen state prompt and selected design with the host's image tool, then import its untouched PNG. An optional HTTP `generate` command accepts an explicit provider-supported model. Fill observations from the actual exported pixels: part masks, visible measurement endpoints and 2D landmarks. `check` without observations first exports coordinate aids and remains REVIEW. The template supplies no inferred anatomy or expected coordinates. Missing or occluded observations stay REVIEW; raw-image replacement invalidates their hashes.
+
+For a walking character, specify the floor row when continuous support is required, the contact intervals of each planted foot, and the root displacement for a contact spanning the loop. Anchor small identity patches to observed facial or costume landmarks. Keep these rules with the selected design when redrawing.
 
 Check part area, shape, colored patterns, measurements, relative proportions, attachment, required travel, timed adjacent/loop transitions and optional acceleration/contact. Use `relative_to` for articulation relative to an observed anchor, so whole-object motion cannot satisfy a moving-part requirement. Inspect masks and features beside the actual artwork. The bundled `examples/sequence-orbit/` uses independently authored fixture cells; its example observer must reject changed artwork.
 
@@ -155,7 +161,7 @@ Use projection when the user's request authorizes repair and its losses are acce
 
 By default, show both the clean exported PNG and the checker's actual `grid_overlay.png` inline so the user can inspect the intended cells themselves. Label each preview with logical dimensions, physical cell size and technical status; for multiple assets, pair each clean view with its corresponding grid view. If the host cannot display images, provide direct links to both files. Respect a request for clean artwork only.
 
-Explain the overlay briefly: cyan lines mark every declared cell boundary, red-filled cells mark exact color violations, and orange lines indicate approximate boundaries when geometry fails. The overlay is a separate diagnostic preview; keep the deliverable artwork unchanged. Use the checker-generated overlay, not a generative redraw. Never sample the axes differently: square cells must also appear square in the preview. For dense grids, include a nearest-neighbor crop enlarged equally on both axes so individual cells remain inspectable; visual inspection complements the full sample-level audit.
+The checker draws every in-canvas boundary at source size. Its cyan or dark teal lines adapt to the artwork. Red highlights mark nonuniform cells. Orange or dark amber lines indicate approximate boundaries on a geometry failure. With valid geometry, open the checker's `grid_detail.png` to see native sample colors, equal gutters and the closed outside edges of a bounded crop. The crop targets the first exact cell violation when one exists. Give the crop extent from `report.json` alongside the full overlay when a viewer scales it down.
 
 For a sprite sheet, also show each animation preview, name failed frames and distinguish pixel, appearance, motion and artistic status. In the sequence workflow, include `observation-overlay.png` and disclose observation uncertainty. When a rig exists, show its `.rig.gif` (art under the skeleton beside the part colors) or `rig_overlay.png`. Overlays and GIF previews are diagnostics, not deliverable artwork.
 

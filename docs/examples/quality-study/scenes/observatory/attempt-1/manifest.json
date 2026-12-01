@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "name": "observatory",
+  "profile": "profile.json",
+  "layers": [
+    {
+      "id": "sky",
+      "image": "sky.png",
+      "logical_size": "152x92",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "ec5abbc8656d83cdc8fb0f6a99e5e833b1c3a446ce561ea3ae97c6b0e6e784c4",
+      "visible": true
+    },
+    {
+      "id": "terrain",
+      "image": "terrain.png",
+      "logical_size": "152x92",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "f4af1149bb2cdd19b4211312292dc84b5e785009312fa164b5005389f6eec80b",
+      "visible": true
+    },
+    {
+      "id": "architecture",
+      "image": "architecture.png",
+      "logical_size": "152x92",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "a01c5e1eafd509712c33e5256166cbd4264c3e5e15e28908b67f12f05a2bf76b",
+      "visible": true
+    },
+    {
+      "id": "subject",
+      "image": "subject.png",
+      "logical_size": "152x92",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "b44e615e5b4c902d03d34fb62f084d3537f2dfbae343dc207733a9d37d1d6b13",
+      "visible": true
+    },
+    {
+      "id": "foreground",
+      "image": "foreground.png",
+      "logical_size": "152x92",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "cc195564e6e02f1f36f396a846e9267c3b508d338f3834bb718c845b3bfd4ca2",
+      "visible": true
+    }
+  ]
+}

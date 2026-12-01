@@ -263,6 +263,177 @@ class SequenceTests(unittest.TestCase):
         self.import_sheet()
         self.assertNotIn("CONTACT_SLIDING", self.codes(self.check()))
 
+    def test_small_badge_cells_do_not_merge_around_half_cell_centroid(self):
+        # A four-color 2x2 badge used to pass ANY permutation because all four
+        # (x-0.5,y-0.5) positions rounded to a single (0,0) target cell.
+        badge = np.array([[[1, 0, 0, 255], [2, 0, 0, 255]],
+                          [[3, 0, 0, 255], [4, 0, 0, 255]]], dtype=np.uint8)
+        part = {"mask": np.ones((2, 2), dtype=bool)}
+        self.assertEqual(sequence._appearance_match(part, part, badge, np.rot90(badge)), (1, 1))
+        altered = badge.copy()
+        altered[0] = altered[0, ::-1]
+        shape, design = sequence._appearance_match(part, part, badge, altered)
+        self.assertEqual(shape, 1)
+        self.assertLess(design, 1)
+
+    def test_changing_sleeve_does_not_misregister_unchanged_patterned_torso(self):
+        frame = np.zeros((14, 22, 4), dtype=np.uint8)
+        frame[2:8, 7:12, 3] = 255
+        frame[2:8, 7:12, 0] = np.arange(30).reshape(6, 5)
+        raised = frame.copy()
+        frame[6, 1:7] = [255, 0, 0, 255]
+        raised[6, 12:18] = [255, 0, 0, 255]
+        shape, design = sequence._appearance_match(
+            {"mask": frame[:, :, 3] > 0}, {"mask": raised[:, :, 3] > 0}, frame, raised)
+        # 30 unchanged torso cells, 6 original sleeve cells and 6 new ones.
+        self.assertGreaterEqual(shape, 30 / 42)
+        self.assertAlmostEqual(design, 30 / 42)
+
+    def test_repair_rechecks_character_motif_in_frame_space_and_preserves_failed_sheet(self):
+        self.spec["identity_patches"] = {"rune": {"landmark": "fin_latch", "offset": [0, -1],
+                                                "size": [3, 3], "min_match": 1}}
+        self.prepare()
+        clean = self.frames[2].copy()
+        self.frames[2][12, 17] = clean[11, 17]  # erase only the dark center
+        bad = self.import_sheet()
+        report = self.check()
+        findings = [issue for issue in report["issues"] if issue["code"] == "IDENTITY_PATCH_CHANGED"]
+        self.assertEqual([(issue["frame"], issue["metrics"]["matched_cells"]) for issue in findings], [(2, 8)])
+        self.assertEqual(report["states"]["orbit"]["pixel_status"], "pass")
+        self.frames[2] = clean
+        fixed = self.import_sheet(replace=True)
+        self.assertEqual(sequence.digest((self.run / fixed["history"][0]["path"] / "image.png").read_bytes()), bad["sha256"])
+        repaired = self.check()
+        self.assertEqual(repaired["status"], "pass", repaired["issues"])
+        for frame in repaired["states"]["orbit"]["frames"]:
+            rune = frame["identity_patches"]["rune"]
+            self.assertEqual((rune["match"], rune["compared_cells"]), (1, 9))
+
+    def test_identity_patch_cannot_pass_with_missing_anchor_empty_reference_or_clipped_window(self):
+        self.spec["identity_patches"] = {
+            "clipped": {"landmark": "latch", "offset": [11, 0], "size": [2, 1], "min_match": 1},
+            "empty": {"landmark": "latch", "offset": [-12, -12], "size": [1, 1], "min_match": 1}}
+        self.prepare()
+        self.import_sheet()
+        missing = self.check(None)
+        self.assertEqual(missing["status"], "review")
+        self.assertIn("IDENTITY_PATCH_UNOBSERVED", self.codes(missing))
+        report = self.check()
+        self.assertTrue({"IDENTITY_PATCH_CLIPPED", "IDENTITY_PATCH_EMPTY"} <= self.codes(report))
+        self.assertEqual(report["status"], "fail")
+
+    def test_ground_line_reads_actual_alpha_without_landmark_observations(self):
+        self.spec["states"]["orbit"]["ground_line"] = {"y": 15, "max_error": 0}
+        self.prepare()
+        self.frames[4][16, 10] = self.frames[4][15, 10]
+        self.import_sheet()
+        report = self.check(None)
+        self.assertEqual(report["status"], "fail")
+        frames = report["states"]["orbit"]["frames"]
+        self.assertEqual([f["frame"] for f in frames if f["ground_line"]["status"] == "fail"], [4])
+        self.assertEqual(frames[4]["ground_line"]["bottom_y"], 16)
+        self.assertIn("GROUND_LINE_MISMATCH", self.codes(report))
+
+    def test_contact_crossing_loop_restores_cycle_displacement_and_catches_single_cell_slip(self):
+        state = self.spec["states"]["orbit"]
+        state.update(cycle_offset=[12, 0], root_offsets=[[2 * i, 0] for i in range(6)],
+                     contacts=[{"landmark": "latch", "frames": [4, 5, 0, 1], "max_drift": 0,
+                                "ground_y": 12, "max_ground_error": 0}])
+        state = sequence.validate_spec(self.spec)["states"]["orbit"]
+        for frame, x in zip((4, 5, 0, 1), (10, 8, 6, 4)):
+            self.data[frame]["landmarks"]["latch"] = [x, 12]
+        issues = []
+        result = sequence._motion_checks("orbit", state, self.data, issues)
+        self.assertEqual(result["contacts"][0]["positions"], [[18, 12]] * 4)
+        self.assertEqual(result["contacts"][0]["status"], "pass")
+        self.data[0]["landmarks"]["latch"][0] += 1
+        issues = []
+        result = sequence._motion_checks("orbit", state, self.data, issues)
+        self.assertEqual(result["contacts"][0]["drift"], 1)
+        self.assertIn("CONTACT_SLIDING", {issue["code"] for issue in issues})
+
+    def test_invalid_stability_contracts_rejected_before_generation(self):
+        patch = {"landmark": "latch", "offset": [0, 0], "size": [3, 3], "min_match": 0.9}
+        for change in ({"size": [3, 25]}, {"size": [False, 3]}, {"offset": [-25, 0]},
+                       {"landmark": "no_such_landmark"}, {"min_match": 1.2}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                sequence.validate_spec(self.spec | {"identity_patches": {"badge": patch | change}})
+        for extra in ({"ground_line": {"y": 24, "max_error": 0}}, {"loop": False, "cycle_offset": [12, 0]},
+                      {"cycle_offset": [12, 0], "contacts": [{"landmark": "latch", "frames": [1, 5, 4], "max_drift": 0}]}):
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                spec = copy.deepcopy(self.spec)
+                spec["states"]["orbit"].update(extra)
+                sequence.validate_spec(spec)
+
+    def test_phase_checks_accept_observed_vertical_load_and_reject_sideways_wobble(self):
+        rule = {"id": "load", "landmark": "fin_latch", "axis": "y", "operation": "delta",
+                "frames": [0, 1], "minimum": 1, "maximum": 2}
+        self.spec["states"]["orbit"]["phase_checks"] = [rule]
+        self.prepare()
+        self.import_sheet()
+        report = self.check()
+        self.assertNotIn("PHASE_CONSTRAINT_FAILED", self.codes(report))
+        # It still moves far enough in XY; horizontal travel cannot stand in
+        # for a required downward movement during the load phase.
+        data = copy.deepcopy(self.data)
+        data[1]["landmarks"]["fin_latch"][1] = data[0]["landmarks"]["fin_latch"][1]
+        issues = []
+        motion = sequence._motion_checks("orbit", sequence.validate_spec(self.spec)["states"]["orbit"], data, issues)
+        self.assertIn("PHASE_CONSTRAINT_FAILED", {issue["code"] for issue in issues})
+        self.assertEqual(motion["phase_checks"][0]["measured"], [0])
+
+    def test_phase_relative_order_catches_missing_support_exchange(self):
+        state = self.spec["states"]["orbit"]
+        state["phase_checks"] = [
+            {"id": "left", "landmark": "fin_latch", "relative_to": "latch", "axis": "x",
+             "operation": "position", "frames": [0], "minimum": 2, "maximum": 2},
+            {"id": "right", "landmark": "fin_latch", "relative_to": "latch", "axis": "x",
+             "operation": "position", "frames": [2], "minimum": 4, "maximum": 4}]
+        state = sequence.validate_spec(self.spec)["states"]["orbit"]
+        for data, expected in ((self.data, []), ([self.data[0]] * 6, ["right"])):
+            issues = []
+            sequence._motion_checks("orbit", state, data, issues)
+            self.assertEqual([issue["phase"] for issue in issues if issue["code"] == "PHASE_CONSTRAINT_FAILED"], expected)
+
+    def test_phase_delta_keeps_order_across_loop_and_subtracts_moving_anchor(self):
+        state = self.spec["states"]["orbit"]
+        state["phase_checks"] = [{"id": "wrap", "landmark": "fin_latch", "relative_to": "latch", "axis": "y",
+                                  "operation": "delta", "frames": [5, 0], "minimum": -1, "maximum": -1}]
+        data = copy.deepcopy(self.data)
+        for i, frame in enumerate(data):
+            for value in frame["landmarks"].values():
+                value[1] += 10 * i
+        issues = []
+        result = sequence._motion_checks("orbit", sequence.validate_spec(self.spec)["states"]["orbit"], data, issues)
+        self.assertEqual(result["phase_checks"][0]["measured"], [-1])
+        self.assertNotIn("PHASE_CONSTRAINT_FAILED", {issue["code"] for issue in issues})
+
+    def test_missing_phase_feature_stays_review_without_interpolation(self):
+        state = self.spec["states"]["orbit"]
+        state["phase_checks"] = [{"id": "clearance", "landmark": "fin_latch", "relative_to": "latch", "axis": "y",
+                                  "operation": "position", "frames": [0, 1], "minimum": -5, "maximum": 5}]
+        for missing in ("latch", "fin_latch"):
+            data = copy.deepcopy(self.data)
+            data[0]["landmarks"][missing] = None
+            issues = []
+            result = sequence._motion_checks("orbit", sequence.validate_spec(self.spec)["states"]["orbit"], data, issues)
+            self.assertEqual(result["phase_checks"][0]["status"], "review")
+            self.assertIn("PHASE_UNVERIFIED", {issue["code"] for issue in issues})
+
+    def test_invalid_phase_rules_are_rejected(self):
+        original = {"id": "load", "landmark": "fin_latch", "axis": "y", "operation": "delta",
+                    "frames": [0, 1], "minimum": 1, "maximum": 2}
+        for change in ({"frames": [0]}, {"frames": [0, 0]}, {"frames": [0, 6]}, {"frames": [False, 1]},
+                       {"axis": "z"}, {"operation": "expected_pose"}, {"landmark": "invented"},
+                       {"relative_to": "fin_latch"}, {"minimum": float("nan")}, {"minimum": 3}, {"id": "bad/id"}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                spec = copy.deepcopy(self.spec)
+                spec["states"]["orbit"]["phase_checks"] = [original | change]
+                sequence.validate_spec(spec)
+        self.spec["states"]["orbit"]["phase_checks"] = [original, original]
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            sequence.validate_spec(self.spec)
+
     def test_stale_observations_rejected_after_preserved_regeneration(self):
         self.prepare()
         previous = self.import_sheet()

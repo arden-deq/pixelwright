@@ -1,0 +1,146 @@
+{
+  "status": "pass",
+  "negative_controls": 12,
+  "events": [
+    {
+      "at": "2026-12-01T04:37:31.254639+00:00",
+      "event": "original_passes",
+      "frame_count": 24,
+      "asset_sha256": {
+        "timing.json": "2544272a291c46d03e70d0d01230ffb54abc945f607f7bbdf7b458c2c786a06e",
+        "knight.png": "ea98963f09524cc595b0bd38cf151b06f5744a75452fc077d39930c5621d00e2",
+        "scene.png": "aa967c06c0862ee5123fc14f09e53a0ace764f6960aefd3348d7a925b2c31fc6",
+        "swing.gif": "0a9e0016573a050209ed3c05a06552988be8e0e7136fff8e40f21127411fa0ec",
+        "poster.png": "9caac115c42a80446525195e06b954d5c3ad9483d801a2faaa4b3f5c5022674a",
+        "audit/grid_overlay.png": "810fc4cff20513b0ea08435a6dfee50e5ca8f622992d6328e1772dd463fa07f5"
+      }
+    },
+    {
+      "at": "2026-12-01T04:37:31.264442+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "missing_actor",
+      "target": "knight.png",
+      "findings": [
+        "[Errno 2] No such file or directory: 'knight.png'"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:31.517534+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "partial_alpha",
+      "target": "partial alpha",
+      "findings": [
+        "Frame 0: partial alpha in knight",
+        "Frame 0: invalid knight_rgba_sha256"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:31.791993+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "swapped_foreground",
+      "target": "knight differs from scene",
+      "findings": [
+        "Frame 0: knight differs from scene",
+        "Frame 0: invalid scene_rgba_sha256",
+        "GIF frame 0: pixels differ from exact 3x native cells",
+        "Decoded palette differs from timing.json"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:32.029793+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "gif_delay",
+      "target": "duration differs",
+      "findings": [
+        "GIF frame 0: duration differs"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:32.050891+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "gif_loop",
+      "target": "loop differs",
+      "findings": [
+        "swing.gif: canvas, frame count or loop differs from schedule"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:32.327335+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "one_native_stage_cell",
+      "target": "pixels differ from exact 3x",
+      "findings": [
+        "Frame 0: invalid scene_rgba_sha256",
+        "GIF frame 0: pixels differ from exact 3x native cells",
+        "Decoded palette differs from timing.json"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:32.570153+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "removed_grid_cell",
+      "target": "Grid omits",
+      "findings": [
+        "Grid omits or shifts a native cell boundary"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:32.841655+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "excess_scene_palette",
+      "target": "256-color global RGB budget",
+      "findings": [
+        "Frame 0: invalid scene_rgba_sha256",
+        "GIF frame 0: pixels differ from exact 3x native cells",
+        "Scene and knight exceed the 256-color global RGB budget",
+        "Decoded palette differs from timing.json"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:33.536901+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "translated_repeat",
+      "target": "position-normalized duplicate knight pose",
+      "findings": [
+        "Frame 1: position-normalized duplicate knight pose of frame 0"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:34.223298+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "removed_cyan",
+      "target": "insufficient visible cyan color",
+      "findings": [
+        "Frame 0: insufficient visible cyan color"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:34.900113+00:00",
+      "event": "same_poses_layout_with_empty_slots_passes",
+      "columns": 25,
+      "empty_slots": 1
+    },
+    {
+      "at": "2026-12-01T04:37:35.147970+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "knight_padding",
+      "target": "knight slot 24: nontransparent padding",
+      "findings": [
+        "knight slot 24: nontransparent padding"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:35.405130+00:00",
+      "event": "controlled_failure_detected",
+      "fault": "scene_padding",
+      "target": "scene slot 24: nontransparent padding",
+      "findings": [
+        "scene slot 24: nontransparent padding"
+      ]
+    },
+    {
+      "at": "2026-12-01T04:37:35.903432+00:00",
+      "event": "original_rechecked"
+    }
+  ]
+}

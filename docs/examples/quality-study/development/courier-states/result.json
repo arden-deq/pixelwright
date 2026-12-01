@@ -1,0 +1,84 @@
+{
+  "status": "pass",
+  "contract": "4b544a0f5ab84e7a07d2eaaee81a602906534adb815c7aa9bb1a4072f943f635",
+  "reference_sha256": "0d9fd0443812958e98814f5676627c2a2765ecc3cb01c27b452ed7e0884daee9",
+  "control": "fail",
+  "control_report": "control/report.json",
+  "final_report": "final/report.json",
+  "states": {
+    "walk": {
+      "status": "pass",
+      "pixel_status": "pass",
+      "motion": 5.0,
+      "contact_drift": [
+        0.0,
+        0.0
+      ],
+      "ground": [
+        59,
+        59,
+        59,
+        59,
+        59,
+        59,
+        59,
+        59
+      ],
+      "min_identity_matches": {
+        "compass_needle": 1.0,
+        "eye_and_nose": 1.0
+      },
+      "review": {
+        "status": "accepted",
+        "reviewer": "Codex visual inspection of exact native RGBA",
+        "observations": [
+          "The boots alternate beneath the teal cloak. The lowered coral pennant follows the near hand; the cap feather, map tube and compass remain legible above the moving legs."
+        ]
+      },
+      "artifacts": {
+        "native": "final/walk/native.png",
+        "rendered": "final/walk/rendered.png",
+        "grid": "final/walk/pixel-audit/sheet/grid_overlay.png",
+        "observations": "final/walk/observation-overlay.png",
+        "gif": "final/walk/pixel-audit/animations/walk.gif"
+      }
+    },
+    "signal": {
+      "status": "pass",
+      "pixel_status": "pass",
+      "motion": 24.331050121192877,
+      "contact_drift": [
+        0.0,
+        0.0
+      ],
+      "ground": [
+        59,
+        59,
+        59,
+        59,
+        59,
+        59,
+        59,
+        59
+      ],
+      "min_identity_matches": {
+        "compass_needle": 1.0,
+        "eye_and_nose": 1.0
+      },
+      "review": {
+        "status": "accepted",
+        "reviewer": "Codex visual inspection of exact native RGBA",
+        "observations": [
+          "Both soles hold their places as the rod sweeps from knee height to the courier's cheek and lowers. The coral pennant points outward at the peak. The eye, cap and compass remain visible."
+        ]
+      },
+      "artifacts": {
+        "native": "final/signal/native.png",
+        "rendered": "final/signal/rendered.png",
+        "grid": "final/signal/pixel-audit/sheet/grid_overlay.png",
+        "observations": "final/signal/observation-overlay.png",
+        "gif": "final/signal/pixel-audit/animations/signal.gif"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "logical_size": "120x76",
+  "scale": 4,
+  "alpha": "binary",
+  "max_colors": 15,
+  "allowed_palette": [
+    "#00000000",
+    "#171c37ff",
+    "#272c50ff",
+    "#393f67ff",
+    "#526589ff",
+    "#8897aaff",
+    "#364269ff",
+    "#727da0ff",
+    "#a4afbcff",
+    "#deeedcff",
+    "#245160ff",
+    "#459298ff",
+    "#9b6759ff",
+    "#d29272ff",
+    "#f5bb7bff",
+    "#fff0c9ff"
+  ],
+  "transparent_rgb": "exact"
+}

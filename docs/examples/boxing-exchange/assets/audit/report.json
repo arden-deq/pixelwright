@@ -1,0 +1,340 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "scope": "technical_checks_only_not_artistic_quality",
+  "status": "pass",
+  "input_size": {
+    "width": 768,
+    "height": 432
+  },
+  "logical_size": {
+    "width": 256,
+    "height": 144
+  },
+  "cell_size": {
+    "width": 3,
+    "height": 3
+  },
+  "strict_grid": true,
+  "acceptance": "exact",
+  "provenance": {
+    "source_sha256": "e2bcf023e207a9c357880c0ea3d05cf2a9a551eb15ed3bd3f503d0f9c37c7bf1",
+    "decoded_rgba_sha256": "24e33b974eb26372f933a9268070cd05fbc4be4c17dd6b226d7dc68d52549e20",
+    "sample_scope": "decoded_rgba8_without_exif_or_color_management",
+    "transparent_rgb": "exact",
+    "profile_sha256": "5ad4c5ca904a0a9dd82fae0da2c01f042c533e1803ac736a95afd5b2137b2d1f",
+    "source_path": "poster.png",
+    "profile_path": "poster-profile.json"
+  },
+  "settings": {
+    "difference_tolerance_per_channel": 0,
+    "minimum_grid_score": 100.0,
+    "maximum_source_rgb_colors": 78,
+    "strict_alpha": false,
+    "transparent_rgb": "exact"
+  },
+  "metrics": {
+    "grid_score": 100.0,
+    "grid_measurable": true,
+    "square_cell_geometry": true,
+    "uniform_rgba_cells": 36864,
+    "nonuniform_rgba_cells": 0,
+    "uniform_rgba_cell_fraction": 1.0,
+    "off_grid_source_pixels": 0,
+    "off_grid_logical_cells": 0,
+    "total_logical_cells": 36864,
+    "visible_rgb_colors_source": 77,
+    "visible_rgb_colors_logical_preview": 77,
+    "partial_alpha_source_pixels": 0,
+    "possible_color_isolated_logical_pixels": 273,
+    "outside_palette_source_pixels": 0
+  },
+  "worst_cells": [],
+  "nonuniform_rgba_cell_samples": [],
+  "nonuniform_rgba_cell_samples_truncated": false,
+  "violation_mask": {
+    "file": "violation_mask.png",
+    "coordinate_space": "logical_grid",
+    "encoding": "0=uniform,255=nonuniform",
+    "width": 256,
+    "height": 144
+  },
+  "possible_isolated_pixels_sample": [
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 255,
+      "y": 3
+    },
+    {
+      "x": 109,
+      "y": 7
+    },
+    {
+      "x": 146,
+      "y": 7
+    },
+    {
+      "x": 21,
+      "y": 9
+    },
+    {
+      "x": 39,
+      "y": 9
+    },
+    {
+      "x": 58,
+      "y": 9
+    },
+    {
+      "x": 197,
+      "y": 9
+    },
+    {
+      "x": 216,
+      "y": 9
+    },
+    {
+      "x": 235,
+      "y": 9
+    },
+    {
+      "x": 15,
+      "y": 13
+    },
+    {
+      "x": 31,
+      "y": 13
+    },
+    {
+      "x": 46,
+      "y": 13
+    },
+    {
+      "x": 47,
+      "y": 13
+    },
+    {
+      "x": 63,
+      "y": 13
+    },
+    {
+      "x": 79,
+      "y": 13
+    },
+    {
+      "x": 95,
+      "y": 13
+    },
+    {
+      "x": 159,
+      "y": 13
+    },
+    {
+      "x": 175,
+      "y": 13
+    },
+    {
+      "x": 191,
+      "y": 13
+    },
+    {
+      "x": 207,
+      "y": 13
+    },
+    {
+      "x": 223,
+      "y": 13
+    },
+    {
+      "x": 234,
+      "y": 13
+    },
+    {
+      "x": 239,
+      "y": 13
+    },
+    {
+      "x": 255,
+      "y": 13
+    },
+    {
+      "x": 219,
+      "y": 14
+    },
+    {
+      "x": 31,
+      "y": 15
+    },
+    {
+      "x": 48,
+      "y": 15
+    },
+    {
+      "x": 32,
+      "y": 19
+    },
+    {
+      "x": 49,
+      "y": 19
+    }
+  ],
+  "issues": [
+    {
+      "code": "COLOR_ISOLATION_CANDIDATES",
+      "severity": "info",
+      "detail": "273 logical pixels have no immediately adjacent pixel of exactly the same RGBA color. They may be intentional."
+    },
+    {
+      "code": "OPAQUE_BACKGROUND",
+      "severity": "info",
+      "detail": "No transparency is present. Foreground/background separation and silhouette checks cannot be inferred reliably."
+    }
+  ],
+  "visual_review_required": [
+    "Recognizable silhouette at logical resolution",
+    "Intentional pixel clusters, shading, and outline design",
+    "Anatomy, props, anatomy of motion, and style consistency",
+    "Check if any grid projection loses important facial or object detail"
+  ],
+  "geometry": {
+    "status": "pass",
+    "rendered_size": {
+      "width": 768,
+      "height": 432
+    },
+    "logical_size": {
+      "width": 256,
+      "height": 144
+    },
+    "expected_render_size": {
+      "width": 768,
+      "height": 432
+    },
+    "scale_x": 3.0,
+    "scale_y": 3.0,
+    "exact_integer_division": true,
+    "square_logical_pixel": true,
+    "integer_scale": 3,
+    "issues": []
+  },
+  "outside_palette_sample": [],
+  "artistic_status": "not_reviewed",
+  "contract": {
+    "schema_version": 1,
+    "name": "Last Bell stage",
+    "logical_size": "256x144",
+    "scale": 3,
+    "alpha": "opaque",
+    "transparent_rgb": "exact",
+    "max_colors": 78,
+    "allowed_palette": [
+      "#101122",
+      "#174249",
+      "#191b32",
+      "#203b47",
+      "#211e2e",
+      "#21665f",
+      "#23243d",
+      "#272b3c",
+      "#28364c",
+      "#2b4255",
+      "#30324a",
+      "#339385",
+      "#343447",
+      "#345165",
+      "#345861",
+      "#372a41",
+      "#374a60",
+      "#3b5d67",
+      "#3c4256",
+      "#3e415b",
+      "#432937",
+      "#475f74",
+      "#4c8080",
+      "#513d46",
+      "#523642",
+      "#533346",
+      "#536d81",
+      "#55b69b",
+      "#565971",
+      "#577086",
+      "#586877",
+      "#618789",
+      "#634044",
+      "#683942",
+      "#688297",
+      "#704048",
+      "#72504b",
+      "#747889",
+      "#783044",
+      "#815061",
+      "#8399a6",
+      "#83a99b",
+      "#889a98",
+      "#90909b",
+      "#914d46",
+      "#91dab1",
+      "#955739",
+      "#965846",
+      "#96694e",
+      "#9d5550",
+      "#a1d9d6",
+      "#ad7476",
+      "#aeedc3",
+      "#b23f46",
+      "#b76b51",
+      "#be7560",
+      "#bf866d",
+      "#c39363",
+      "#c4c9ad",
+      "#c58347",
+      "#c7bdad",
+      "#d39461",
+      "#d95949",
+      "#d99062",
+      "#df9872",
+      "#e2b37a",
+      "#e99a52",
+      "#ef7955",
+      "#efb762",
+      "#f2b378",
+      "#f2bd90",
+      "#ffab72",
+      "#ffca69",
+      "#ffdb79",
+      "#ffdbac",
+      "#ffe0a4",
+      "#ffe6b9",
+      "#fff1c7"
+    ]
+  },
+  "grid_preview": {
+    "sampled": false,
+    "logical_cell_step": {
+      "x": 1,
+      "y": 1
+    },
+    "spacing_px": {
+      "x": 3,
+      "y": 3
+    },
+    "outer_boundary": "right/bottom lie outside the half-open source canvas",
+    "detail": {
+      "file": "grid_detail.png",
+      "logical_box_half_open": [
+        116,
+        60,
+        140,
+        84
+      ],
+      "source_pixel_zoom": 4,
+      "gutter_px": 2,
+      "focus": "canvas_center"
+    }
+  },
+  "acceptance_mode": "strict_profile"
+}

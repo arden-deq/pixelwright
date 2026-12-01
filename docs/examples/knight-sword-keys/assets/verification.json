@@ -1,0 +1,350 @@
+{
+  "status": "pass",
+  "findings": [],
+  "metrics": {
+    "frames": [
+      {
+        "index": 0,
+        "name": "00-watch",
+        "duration_ms": 170,
+        "knight_colors": 80,
+        "scene_colors": 152,
+        "marker_cells": {
+          "upper_crimson": 133,
+          "lower_crimson": 128,
+          "brass": 88,
+          "cobalt": 1038,
+          "silver": 555,
+          "cyan": 28
+        },
+        "crimson_split_y": 82,
+        "cyan_trace": {
+          "band_cells": 17,
+          "span_cells": 44.65,
+          "cross_axis_rms_cells": 0.63,
+          "near_endpoint_xy": [
+            142,
+            76
+          ],
+          "distal_endpoint_xy": [
+            179,
+            51
+          ],
+          "colors_used": "saturated_cyan"
+        },
+        "lower_metal_silhouettes": [
+          {
+            "x_range": [
+              94,
+              104
+            ],
+            "bottom_y": 128,
+            "bottom_x_midpoint": 99.5,
+            "visible_cells": 79,
+            "metal_color_cells": 64
+          },
+          {
+            "x_range": [
+              127,
+              147
+            ],
+            "bottom_y": 127,
+            "bottom_x_midpoint": 137.0,
+            "visible_cells": 116,
+            "metal_color_cells": 87
+          }
+        ],
+        "opaque_component_count": 1,
+        "largest_component_cells": 2501,
+        "opaque_cells": 2501
+      },
+      {
+        "index": 1,
+        "name": "03-crest",
+        "duration_ms": 150,
+        "knight_colors": 80,
+        "scene_colors": 152,
+        "marker_cells": {
+          "upper_crimson": 197,
+          "lower_crimson": 157,
+          "brass": 98,
+          "cobalt": 773,
+          "silver": 499,
+          "cyan": 11
+        },
+        "crimson_split_y": 98,
+        "cyan_trace": {
+          "band_cells": 44,
+          "span_cells": 43.09,
+          "cross_axis_rms_cells": 0.79,
+          "near_endpoint_xy": [
+            112,
+            72
+          ],
+          "distal_endpoint_xy": [
+            69,
+            69
+          ],
+          "colors_used": "includes_pale_cyan"
+        },
+        "lower_metal_silhouettes": [
+          {
+            "x_range": [
+              92,
+              102
+            ],
+            "bottom_y": 129,
+            "bottom_x_midpoint": 99.0,
+            "visible_cells": 64,
+            "metal_color_cells": 54
+          },
+          {
+            "x_range": [
+              138,
+              155
+            ],
+            "bottom_y": 127,
+            "bottom_x_midpoint": 146.5,
+            "visible_cells": 78,
+            "metal_color_cells": 67
+          }
+        ],
+        "opaque_component_count": 1,
+        "largest_component_cells": 2051,
+        "opaque_cells": 2051
+      },
+      {
+        "index": 2,
+        "name": "05-crown",
+        "duration_ms": 60,
+        "knight_colors": 89,
+        "scene_colors": 161,
+        "marker_cells": {
+          "upper_crimson": 184,
+          "lower_crimson": 139,
+          "brass": 93,
+          "cobalt": 799,
+          "silver": 510,
+          "cyan": 790
+        },
+        "crimson_split_y": 90,
+        "cyan_trace": {
+          "band_cells": 135,
+          "span_cells": 66.26,
+          "cross_axis_rms_cells": 0.95,
+          "near_endpoint_xy": [
+            164,
+            23
+          ],
+          "distal_endpoint_xy": [
+            98,
+            17
+          ],
+          "colors_used": "saturated_cyan"
+        },
+        "lower_metal_silhouettes": [
+          {
+            "x_range": [
+              93,
+              108
+            ],
+            "bottom_y": 129,
+            "bottom_x_midpoint": 99.0,
+            "visible_cells": 95,
+            "metal_color_cells": 85
+          },
+          {
+            "x_range": [
+              137,
+              153
+            ],
+            "bottom_y": 126,
+            "bottom_x_midpoint": 145.5,
+            "visible_cells": 95,
+            "metal_color_cells": 79
+          }
+        ],
+        "opaque_component_count": 5,
+        "largest_component_cells": 3178,
+        "opaque_cells": 3226
+      },
+      {
+        "index": 3,
+        "name": "07d-long",
+        "duration_ms": 100,
+        "knight_colors": 87,
+        "scene_colors": 159,
+        "marker_cells": {
+          "upper_crimson": 274,
+          "lower_crimson": 128,
+          "brass": 102,
+          "cobalt": 887,
+          "silver": 475,
+          "cyan": 305
+        },
+        "crimson_split_y": 102,
+        "cyan_trace": {
+          "band_cells": 101,
+          "span_cells": 58.55,
+          "cross_axis_rms_cells": 0.89,
+          "near_endpoint_xy": [
+            199,
+            126
+          ],
+          "distal_endpoint_xy": [
+            207,
+            68
+          ],
+          "colors_used": "saturated_cyan"
+        },
+        "lower_metal_silhouettes": [
+          {
+            "x_range": [
+              86,
+              96
+            ],
+            "bottom_y": 129,
+            "bottom_x_midpoint": 91.0,
+            "visible_cells": 63,
+            "metal_color_cells": 46
+          },
+          {
+            "x_range": [
+              138,
+              156
+            ],
+            "bottom_y": 129,
+            "bottom_x_midpoint": 148.5,
+            "visible_cells": 109,
+            "metal_color_cells": 76
+          },
+          {
+            "x_range": [
+              190,
+              200
+            ],
+            "bottom_y": 126,
+            "bottom_x_midpoint": 199.0,
+            "visible_cells": 26,
+            "metal_color_cells": 12
+          }
+        ],
+        "opaque_component_count": 3,
+        "largest_component_cells": 2862,
+        "opaque_cells": 2929
+      },
+      {
+        "index": 4,
+        "name": "09-recover",
+        "duration_ms": 120,
+        "knight_colors": 80,
+        "scene_colors": 152,
+        "marker_cells": {
+          "upper_crimson": 180,
+          "lower_crimson": 114,
+          "brass": 67,
+          "cobalt": 950,
+          "silver": 515,
+          "cyan": 27
+        },
+        "crimson_split_y": 86,
+        "cyan_trace": {
+          "band_cells": 17,
+          "span_cells": 34.37,
+          "cross_axis_rms_cells": 0.13,
+          "near_endpoint_xy": [
+            136,
+            86
+          ],
+          "distal_endpoint_xy": [
+            170,
+            91
+          ],
+          "colors_used": "saturated_cyan"
+        },
+        "lower_metal_silhouettes": [
+          {
+            "x_range": [
+              97,
+              107
+            ],
+            "bottom_y": 129,
+            "bottom_x_midpoint": 104.0,
+            "visible_cells": 86,
+            "metal_color_cells": 63
+          },
+          {
+            "x_range": [
+              132,
+              149
+            ],
+            "bottom_y": 127,
+            "bottom_x_midpoint": 140.5,
+            "visible_cells": 104,
+            "metal_color_cells": 81
+          }
+        ],
+        "opaque_component_count": 1,
+        "largest_component_cells": 2325,
+        "opaque_cells": 2325
+      }
+    ],
+    "observation_scope": "Upper/lower crimson are split at median metal height. Metal and leather colors can share highlights. The cyan endpoint is the end of an observed highlight band. Lower silhouette groups can merge, move or include adjacent garments. These measurements provide visual review cues for costume, blade and boots.",
+    "frame_count": 5,
+    "frame_size": [
+      256,
+      144
+    ],
+    "scale": 3,
+    "atlas_columns": 5,
+    "atlas_rows": 1,
+    "trailing_slots": 0,
+    "unique_position_normalized_poses": 5,
+    "knight_colors": 89,
+    "scene_colors": 161,
+    "gif_total_ms": 600,
+    "decoded_gif_pixels": 1658880,
+    "poster_uniform_cells": 36864,
+    "frames_with_all_marker_colors": 5,
+    "frames_with_two_lower_metal_silhouettes": 4,
+    "frames_with_measured_cyan_band": 5
+  },
+  "cut_sha256": "b584390945ae0f0d13730ca3c8ba4e593f5ef5873e540336073d634094664338",
+  "layers": [
+    {
+      "name": "00-watch",
+      "source_index": 0,
+      "source_body_rgba_sha256": "32a909db46469fae2125e98fbfae255d65d89010b91980d0dbae1c288acb8108",
+      "visible_fx_cells": 0,
+      "occluded_fx_cells": 0
+    },
+    {
+      "name": "03-crest",
+      "source_index": 7,
+      "source_body_rgba_sha256": "a08bfff738915e0df1937bcde6a70293aebd2b9fcef687cc8aa8f9bf26a5942b",
+      "visible_fx_cells": 0,
+      "occluded_fx_cells": 0
+    },
+    {
+      "name": "05-crown",
+      "source_index": 12,
+      "source_body_rgba_sha256": "2d2e35c711ff1aa5be5bacb6273e22f971d82354a0387525a7d2e8fb40901ba5",
+      "visible_fx_cells": 1265,
+      "occluded_fx_cells": 1
+    },
+    {
+      "name": "07d-long",
+      "source_index": 18,
+      "source_body_rgba_sha256": "0bd95199c6e5a047e6c7315ce2d243b91c3798a16a95e524edec86ce885b4da2",
+      "visible_fx_cells": 549,
+      "occluded_fx_cells": 1
+    },
+    {
+      "name": "09-recover",
+      "source_index": 21,
+      "source_body_rgba_sha256": "cdd2643ffb318a098a10adc69f4bc0ed700b4bcd0ca6c83648a132eb39cde7c8",
+      "visible_fx_cells": 0,
+      "occluded_fx_cells": 0
+    }
+  ]
+}

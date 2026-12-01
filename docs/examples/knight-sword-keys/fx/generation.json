@@ -1,0 +1,13 @@
+{
+  "shared": "A single isolated hand-pixeled videogame sword-swipe VFX texture, designed as a HORIZONTAL unwrapped brush for a 1990s premium fantasy arcade sprite animation. Transparent PNG, no background. A wide canvas with the stroke occupying most of its width and ONLY about ONE SIXTH of the canvas height. The stroke flows strictly horizontally LEFT to RIGHT, with an almost straight central spine; the renderer will bend it into an arc later. A beautifully shaped silhouette of flat interlocking hard-edged pointed pixel clusters. Cool petroleum-blue shadows, vivid turquoise mid-ink, glacial cyan highlights, tiny pale ivory ice-white hot edge. Angular taper, deliberate gaps and flowing rhythm at the rear. Ink is flat and opaque for every visible pixel, transparent everywhere else. Crisp clear chunky pixel-art at low logical resolution, no blur, no glow, no gradients, NO actual weapon, no metal sword, no person, no stars, no lens flare, no text, no graphic frame. ONE texture only, not a sprite sheet, centered with generous transparent space on all sides.",
+  "jobs": [
+    {
+      "name": "arc",
+      "pose": "The active fat, bright slash brush. At far LEFT a hairline taper and two slender broken teal streamers. Through the middle they join a SINGLE broad asymmetrical bright core, brilliantly lit along its UPPER EDGE; one pale white stripe, some darker streaks cut through below. Strongest and fullest about three quarters across, taper abruptly to an angled leading point at the far RIGHT. Bold simple solid masses, classic sword animation smear. Aspect of the colored mark around 6:1 or 7:1, readable very small."
+    },
+    {
+      "name": "wake",
+      "pose": "The LATE dissipating echo of a blade swipe, thinner than the active slash. A small family of three long tapered horizontal fragments with clear transparent breaks, aligned on a single main flowing sweep, collectively a 7:1 shape. LEFT side tapers into 2–3 shorter detached slim dark teal streaks; on the RIGHT there is just one narrow pointed main pale icy cyan edge with saturated aqua underside. Use teal as the dominant hue and fewer bright-white cells. Leave bold clean empty notches through the tail. One small coherent effect, readable at videogame scale."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "selection": "random.Random(2026120157).sample(range(1000000),18)",
+  "seeds": [
+    831923,
+    445526,
+    878043,
+    977007,
+    453578,
+    484984,
+    185716,
+    290647,
+    542637,
+    567090,
+    110700,
+    293700,
+    215308,
+    366958,
+    725370,
+    466487,
+    624775,
+    890953
+  ],
+  "scope": "Three deterministic five-layer scene families with frozen briefs. Positive and negative controls decoded from saved PNGs.",
+  "rounds": [
+    {
+      "round": "round-1",
+      "generator_sha256": "a4c1fc33ca4520c40a14fba7c94f2b560ad7f779bd78d666121d3e3e8bf1086b",
+      "cases": 54,
+      "case_status": {
+        "pass": 54
+      },
+      "pass_on_first_candidate": 18,
+      "attempt_counts": {
+        "2": 32,
+        "1": 18,
+        "3": 4
+      },
+      "failed_composition_checks_on_attempts": {
+        "contact": 11,
+        "subject_readability": 26,
+        "moon_foreground_clearance": 15,
+        "signature": 6
+      },
+      "controls": 108,
+      "controls_detected": 108,
+      "plans": 18,
+      "case_index": "round-1-cases.json",
+      "case_index_sha256": "25d6908c48a46fbf5a7576651ee46d4f3d196af4dc81690230ea3f37f0c27895",
+      "raw_run_path": ".work/scene-stress/round-1"
+    },
+    {
+      "round": "round-2",
+      "generator_sha256": "30c46d79bb3452bc8afe7af8eccc951669ca817528467b6b6be1c47eae756d1f",
+      "cases": 54,
+      "case_status": {
+        "pass": 54
+      },
+      "pass_on_first_candidate": 18,
+      "attempt_counts": {
+        "2": 35,
+        "1": 18,
+        "3": 1
+      },
+      "failed_composition_checks_on_attempts": {
+        "contact": 11,
+        "subject_readability": 26,
+        "moon_foreground_clearance": 12,
+        "signature": 6
+      },
+      "controls": 108,
+      "controls_detected": 108,
+      "plans": 18,
+      "case_index": "round-2-cases.json",
+      "case_index_sha256": "7bd591d30efe9a75b207037fe4b45a08e07c368138cb4db96040e229dde4c24a",
+      "raw_run_path": ".work/scene-stress/round-2"
+    }
+  ],
+  "distinct_final_native_pngs": 54,
+  "gallery": {
+    "file": "sample.png",
+    "sha256": "dc5a4e489fed71ede502a53a195e63691c876f1f6e4c5a6072e4f52f6476b946",
+    "rows": [
+      "viaduct",
+      "observatory",
+      "harbor"
+    ],
+    "columns_seed": [
+      831923,
+      484984,
+      293700,
+      890953
+    ],
+    "scale": "2\u00d7 logical native PNG, nearest neighbor"
+  },
+  "specimens": [
+    "specimens/round-1-445526-harbor",
+    "specimens/round-2-290647-harbor"
+  ],
+  "artistic_review": "visual-review.json",
+  "gallery_comparison": "specimens/moon-and-airship/comparison.png",
+  "evidence_replay": {
+    "source": "reopen.json",
+    "sha256": "53151e72719d921acec1b56c7d105e75676b62a73fa5023e5b5b3a9fc118ddf0",
+    "status": "pass",
+    "attempts_and_controls_reopened": 199
+  },
+  "harness_setup_retry": "harness-retry.json"
+}

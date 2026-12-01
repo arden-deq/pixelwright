@@ -62,6 +62,27 @@ class ProfileTests(unittest.TestCase):
         self.profile.write_text(json.dumps(self.contract))
         self.assertEqual(self.run_gate(["inspect", str(src), "--profile", str(self.profile), "--out-dir", str(self.root / "audit")]), 0)
 
+    def test_full_visible_palette_with_transparent_sprite_background(self):
+        gray_values = [(v, v, v, 255) for v in range(256)]
+        palette = ["#" + bytes(rgba).hex() for rgba in gray_values] + ["#00000000"]
+        self.contract.update(logical_size="257x1", scale=2, max_colors=256, allowed_palette=palette)
+        self.profile.write_text(json.dumps(self.contract))
+        native = Image.new("RGBA", (257, 1))
+        native.putdata(gray_values + [(0, 0, 0, 0)])
+        source, out = self.root / "strip.png", self.root / "audit"
+        native.resize((514, 2), Image.Resampling.NEAREST).save(source)
+        self.assertEqual(self.run_gate(["inspect", str(source), "--profile", str(self.profile), "--out-dir", str(out)]), 0)
+        metrics = json.loads((out / "report.json").read_text())["metrics"]
+        self.assertEqual(metrics["visible_rgb_colors_source"], 256)
+        self.assertEqual(metrics["outside_palette_source_pixels"], 0)
+
+        for extra in (["#FF0000FF"], ["#FF000000", "#00000000"]):
+            with self.subTest(extra=extra):
+                self.contract["allowed_palette"] = palette[:-1] + extra
+                self.profile.write_text(json.dumps(self.contract))
+                with self.assertRaises(ValueError):
+                    pw.load_profile(self.profile)
+
     def test_opaque_policy_rejects_transparent_samples(self):
         src = self.image(color=(0, 0, 0, 0))
         self.contract["alpha"] = "opaque"

@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "title": "Moonwatch final visual review",
+  "reviewed_utc": "2026-12-01T04:37:46.964060+00:00",
+  "decision": "keep",
+  "path_base": "knight-sword-cels example directory",
+  "review_method": "Compared independent full-resolution source cels, then decoded all final GIF frames in order and inspected them on their actual stage. Rechecked exact nearest-neighbor reproduction and GIF timing against each crop in the scene atlas.",
+  "artifacts_sha256": {
+    "assets/swing.gif": "0a9e0016573a050209ed3c05a06552988be8e0e7136fff8e40f21127411fa0ec",
+    "assets/knight.png": "ea98963f09524cc595b0bd38cf151b06f5744a75452fc077d39930c5621d00e2",
+    "assets/scene.png": "aa967c06c0862ee5123fc14f09e53a0ace764f6960aefd3348d7a925b2c31fc6",
+    "stage/native.png": "a65c4bdf737c11e5ea6d5831025fb0ade211301d76492ceda9c7c90e6a82f00b",
+    "cels.json": "be9bcd913de17a09ee1492d55cb0c74fb4caa1aaf8f604e066e6ca1a249c1e59",
+    "review/motion.png": "62871380182d5bdeca64d2d6573d3fde18db4e46d82658950067577bf920511a"
+  },
+  "frame_count": 24,
+  "playback_ms": 1510,
+  "native_size": [
+    256,
+    144
+  ],
+  "playback_scale": 3,
+  "all_decoded_frames_equal_exact_3x_native_scene": true,
+  "observations": [
+    "Every figure retains the enclosed right-facing beaked armet, crimson plume and split sash, warm spiral shoulder rim, two boots and one cyan/navy blade. The raised gauntlets overlap in the crest while the forearms remain legible.",
+    "The overhead silhouette progresses through steep left, upright and steep right. 06c-trail rotates the cloth toward its hanging silhouette. At the low endpoint the blade tip remains clear of the sole plane.",
+    "The raised gauntlets and angled blade in 00c-bend bridge the opening visor-height change. The stance closes over three drawings in recovery. The closing stance and opening watch share the same placement and weapon direction.",
+    "The courtyard stays in place. Navy/cyan edges and brass rim remain distinct on the dark background. Fine line engraving on the larger originals reduces to a few highlights in the native 256 x 144 scene."
+  ],
+  "opening_visor_first_endpoint_and_midpoint_y": {
+    "00-watch": [
+      48.5,
+      50.84
+    ],
+    "00c-bend": [
+      57.12,
+      59.51
+    ],
+    "01-draw": [
+      62.25,
+      64.73
+    ]
+  },
+  "repair": {
+    "rejected": {
+      "source": "originals/03b-launch.png",
+      "sha256": "4b3f34a14917b6ec03151d90f9f4be94250ccec0c278460b1a7f502b59b1de32",
+      "observed_utc": "2026-12-01T04:30:31.799074+00:00",
+      "finding": "An additional free tuft of red horsehair emerges from the crossguard below the blade, separate from the crown plume."
+    },
+    "accepted": {
+      "source": "originals/03b-clean.png",
+      "sha256": "cd998afa6790e27551a2139b60bdde2bd180aafaed6b65327eb034a31452ef4b",
+      "finding": "Single crimson tuft with its origin at gold crown socket. Clear negative space remains underneath guard all the way to the elbow."
+    }
+  },
+  "frames": [
+    {
+      "index": 0,
+      "source": "originals/00-watch.png",
+      "sha256": "2838f3b2d91d763f7497be3e69d62c58f723a10970ee1c4930603a819f23d511",
+      "duration_ms": 160,
+      "floor_y": 128,
+      "clear_border": 15
+    },
+    {
+      "index": 1,
+      "source": "originals/00c-bend.png",
+      "sha256": "204e14513595ff8f932164878750bfffa887f05ccc4c577ff4d68c63fb98d103",
+      "duration_ms": 80,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 2,
+      "source": "originals/01-draw.png",
+      "sha256": "b39631673d1965fe08f0b60d28fc5cea58bada48223e08b42703446cff77b759",
+      "duration_ms": 60,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 3,
+      "source": "originals/01a-gather.png",
+      "sha256": "741b1e72b5f2a6fc61808b89b9e3642e9fda11622fc7501d2c4b11a72e8a1236",
+      "duration_ms": 50,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 4,
+      "source": "originals/01b-upright.png",
+      "sha256": "4d5bc41bc3e1c435cca7c1b6b76641d81af38ae08abae5bbdb65796fd6bcc084",
+      "duration_ms": 50,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 5,
+      "source": "originals/01c-over.png",
+      "sha256": "6386d85d6bb70f0a34f5cad08cfe5da672738f15ae440e6b5d6a13782065a515",
+      "duration_ms": 60,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 6,
+      "source": "originals/02-wind.png",
+      "sha256": "66d3a1975f4ffe9257dc5f23cfa64d1cc05efe359b71bcf0d3b517a98a062ac2",
+      "duration_ms": 70,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 7,
+      "source": "originals/03-crest.png",
+      "sha256": "12477708237ca92418db16111d95d371979651784e833ee71555e9711c3f8c71",
+      "duration_ms": 120,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 8,
+      "source": "originals/03b-clean.png",
+      "sha256": "cd998afa6790e27551a2139b60bdde2bd180aafaed6b65327eb034a31452ef4b",
+      "duration_ms": 50,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 9,
+      "source": "originals/04-rise.png",
+      "sha256": "5b1ec2a92484a2db7902a8100483ed0d326b991708263141225ebf6877a51a50",
+      "duration_ms": 50,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 10,
+      "source": "originals/04b-turn.png",
+      "sha256": "45f654e51d94104726b9cfe997ac579e3db1b3505951d473ddb31c73fa9daf11",
+      "duration_ms": 40,
+      "floor_y": 129,
+      "clear_border": 5
+    },
+    {
+      "index": 11,
+      "source": "originals/04c-apex.png",
+      "sha256": "c83430eb7b9b86af849f4d6835e6e35336802b80a7276904ae0c602886bf50ba",
+      "duration_ms": 30,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 12,
+      "source": "originals/05-crown.png",
+      "sha256": "a412508dbadb87d4d52209958648186a7d14763aa7a2ed28021c91cb8e20d6a9",
+      "duration_ms": 30,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 13,
+      "source": "originals/05b-flash.png",
+      "sha256": "8e6560ecd4e8bf0edf7e6c12444c93f5f3d91ef3396dba4731bdc0e69640d3a2",
+      "duration_ms": 30,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 14,
+      "source": "originals/06-streak.png",
+      "sha256": "50ca973d44dccf1446a3529b6aced57902dce90717b7e265a844a609a6217423",
+      "duration_ms": 50,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 15,
+      "source": "originals/06b-pass.png",
+      "sha256": "64523b58839f2716481b6abda83d8925e3f7ce68847fc820836b6d035e34cea0",
+      "duration_ms": 40,
+      "floor_y": 128,
+      "clear_border": 15
+    },
+    {
+      "index": 16,
+      "source": "originals/06c-trail.png",
+      "sha256": "a314bbef5ef6d8bee5518b611427dc52ad6dd8bbd05107a1e098610fbf3214ae",
+      "duration_ms": 40,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 17,
+      "source": "originals/07-fall.png",
+      "sha256": "8f9066593c235ba13e4fcf4e86e5de0aa6afc90018f87d48dba7b739465d6431",
+      "duration_ms": 50,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 18,
+      "source": "originals/07d-long.png",
+      "sha256": "e7a32b991017c89ff794e415cbed3bdea551c009ed01b711556e13eb2470e145",
+      "duration_ms": 80,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 19,
+      "source": "originals/08-low.png",
+      "sha256": "5b3df6224cd737b074dd302b077878e006107764c0cb274d258106129b1a74a3",
+      "duration_ms": 60,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 20,
+      "source": "originals/08b-settle.png",
+      "sha256": "1763f50cd4d9ff09e230a04d145a8ce8ffdab234ad3948d790bd8cc3f9ff82f5",
+      "duration_ms": 70,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 21,
+      "source": "originals/09-recover.png",
+      "sha256": "664d2752ff2ad3b8ec3a2047a5bc6b5345bde382ba0b3c8659a97af5fde69201",
+      "duration_ms": 70,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 22,
+      "source": "originals/09b-level.png",
+      "sha256": "4659b8befd1274df71ecbe1170f70359a3cb8dc29a0be34a613aa8149f754c5e",
+      "duration_ms": 60,
+      "floor_y": 129,
+      "clear_border": 14
+    },
+    {
+      "index": 23,
+      "source": "originals/10-return.png",
+      "sha256": "749b83c0654ddc81bce6c48bba9b4f42f015959fc77063d93a866135a44b07be",
+      "duration_ms": 110,
+      "floor_y": 129,
+      "clear_border": 14
+    }
+  ]
+}

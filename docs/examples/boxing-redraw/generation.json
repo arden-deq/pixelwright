@@ -1,0 +1,237 @@
+{
+  "title": "Last Bell full-body redraw",
+  "model_key": {
+    "file": "originals/00-guard.png",
+    "design_reference": "../boxing-exchange/assets/poster.png",
+    "prompt": "Make a single premium hand-pixelled 1990s Japanese arcade fighting game ANIMATION MODEL KEY of the two adult original boxers in the input (character design reference only). Full-body isolated side-view face-off. Re-draw them with exceptional anatomical draftsmanship, springy athletic legs, coherent beautiful whole-body silhouettes and deliberate pixel clusters; detailed foreshortened shoulders, elegantly defined backs, expressive faces. Left: dark warm brown skin, short black coily taper, crimson red gloves with small cream wrist tape, ochre-gold boxing trunks with ivory waistband, ivory high-top boxing boots with dark soles. Right: lighter copper skin, dark chestnut swept quiff, deep jade-green gloves with cream wrist tape, petrol-teal boxing trunks with ivory waistband, dark navy high-top boots. Bare chested, no text or logos. The two equally tall adult boxers face inward, both in distinctive relaxed boxing guards, bent knees, wideset feet, gloves close to their faces, clear gap between characters. Single locked side camera; two full figures from head to soles, with feet on same horizontal plane, absolutely no cropping. Proportions about 6.5 heads tall, especially well drawn. Their broad shoulders and waist taper like vintage CPS-3 pixel animation. Restricted rich shared colors with clean dark contours and broad controlled clusters, warm upper-left key light, cool shadow. Large crisp square pixels; artwork should scale down cleanly. Transparent canvas, no floor, shadow, ring, VFX, writing or surroundings. Wide landscape master, pair centered, matching scale and lighting. This is one game frame, not a model sheet."
+  },
+  "primary_batch": {
+    "reference": "originals/00-guard.png",
+    "shared_prompt": "Edit the provided animation model key into ONE new animation cel of the same two adult boxers, entirely redrawing each whole figure in the new specific pose. One pair only. Match the input artist's exact crisp arcade pixel art rendering, dark outlines, muscle mass, proportions, facial profiles, hair, relative height, gloves, cuffs, waistband, boots and lighting. Left is dark brown skin, short coily black high taper, crimson gloves, cream wrist tape, gold trunks ivory waistband, ivory boots; right is tan copper, swept chestnut quiff, jade green gloves, cream wrist tape, teal trunks ivory waistband, dark navy boots. No text, logos, effects, impact bursts, floor, shadows or background. Transparent only. Same wide camera, same scale, two full figures from crown to sole, always sell the action through hips, ribs, shoulders, follow-through and the changing overall silhouette. Keep both fighters' feet in roughly the same four horizontal slots as in the reference; do not spread apart for striking, lean across. Opponents remain left and right facing inward as in the model key. Keep original painterly clusters and clean square pixel steps without speed lines. This is one animation cel, no panels, no duplicate poses. SPECIFIC MOMENT: ",
+    "poses": [
+      {
+        "file": "originals/01-coil.png",
+        "pose": "Anticipation before the left boxer throws. The red boxer bends both knees and sinks slightly, left shoulder and chin tuck, weight gathers on the rear cream boot. Closed gloves stay high but asymmetric. The green boxer shifts gently forward on the front navy boot, watching over his gloves. This is a subtle preparatory beat, with both heads a little closer than in the reference."
+      },
+      {
+        "file": "originals/02-drive.png",
+        "pose": "Halfway to a straight from left to right. Red boxer driving forward from rear boot, rear heel raised slightly, front knee bent, punching red glove is halfway extended chest-to-chin height across the gap, shoulder rolled under chin. Other glove by cheek. Green boxer draws his head back slightly and narrows his high guard. Clear mid-motion, not a full extension."
+      },
+      {
+        "file": "originals/03-straight.png",
+        "pose": "The red boxer, on the LEFT, in his fully extended horizontal straight punch at the GREEN boxer’s raised near glove in front of his cheek. Their gloves physically touch near the green boxer. Red shoulder rotates, back turns slightly toward camera, bent leading knee bears weight, far heel raised. Green boxer on RIGHT rocks back with both gloves up. Distinct silhouette spanning the gap."
+      },
+      {
+        "file": "originals/04-slip.png",
+        "pose": "The split-second passing position after the straight. Red on left has started folding his previously straight elbow, his glove still out at the green man’s temple height. Green on right slips underneath that retreating forearm, lowering his head and rolling his whole upper body forward with knees deeply flexed; near shoulder shields chin, his other green glove folded by his ribs for the counter. Red still looks inward."
+      },
+      {
+        "file": "originals/05-counter.png",
+        "pose": "Green boxer on the RIGHT lands a compact forward body counter into the red boxer’s near ribs: deep bend of both knees, diagonally inclined back, head below red’s shoulder and front green glove physically touches side of red’s ochre waistband / bare lower ribs. Green other glove near cheek. Red on LEFT twists and folds slightly toward the contact, one glove pulls in and elbows come down. Both sets of boots visible in the usual order. Make forearm connection unmistakable."
+      },
+      {
+        "file": "originals/06-roll.png",
+        "pose": "Follow-through just after the green body counter. Green on RIGHT still low but beginning to withdraw his near green glove from red’s body. The left red boxer recoils over the blow, spine in a C curve, front elbow now tucks to ribs, dark curly head forward and low. Both faces still visible, keep shoulders distinct. Green rear hand guarding his own chin. No extra arms."
+      },
+      {
+        "file": "originals/07-gather.png",
+        "pose": "Red boxer on LEFT has rolled low off the body counter; hips turned away as he gathers for a rising hook, nearer red glove drawn just outside his ribs, other red glove near cheek. Weight sunk onto bent forward knee, chin down, eyes looking up. Green on RIGHT coming upright, drawing both gloves back to center, chest more frontal as he shifts away slightly."
+      },
+      {
+        "file": "originals/08-hook.png",
+        "pose": "Left red boxer throws a dynamic rising short hook across the center to the raised green guard. Weight rotates up off bent legs, a clear bent punching elbow lifted laterally at shoulder level, foreshortened curved arm and red glove physically touching the green glove by the opponent’s cheek; other red glove remains by the red fighter’s ribs. Right green boxer twists backward, head following his gloves. Same two bodies, correct guard identities."
+      },
+      {
+        "file": "originals/09-recoil.png",
+        "pose": "Immediately after red’s hook. Right-hand green boxer rocks back far enough to reveal his chin briefly, spine arched into a shallow backward C, green gloves recoiling toward his face, knees cushioning the blow. Red left boxer winds down from the hook, punching elbow now bent toward his chest, shoulders rotated across, chin lowered. Both men stay on the same floor plane."
+      },
+      {
+        "file": "originals/10-release.png",
+        "pose": "Recovery. Red on LEFT withdraws his red gloves home, rolled shoulder uncoiling, weight passing back to his rear boot. Green on RIGHT comes forward from recoil, chin tucked once more, both green gloves returning high, rear knee now softly flexed. Both are almost back in the familiar guard, upper bodies closer together and slightly lower than starting pose."
+      },
+      {
+        "file": "originals/11-reset.png",
+        "pose": "Final short settling beat into the starting face-off. Both in their own recognizable guards like the reference. Left red fighter has a slight forward lean, lead red glove a few inches ahead of rear glove; right green fighter sinks slightly into his stance, rear green glove to cheek. Nearly identical spatial arrangement to the reference, small differences in glove height and knee bend."
+      }
+    ]
+  },
+  "breakdown_batches": [
+    {
+      "shared_prompt": "Create ONE entirely newly drawn frame IN BETWEEN these two animation drawings of the same two boxers. Image 1 is the exact preceding pose and image 2 the exact following pose. Match their exceptional arcade pixel-art rendering, exact faces, trunks, gloves, boots, skin and size. Show both complete figures together, stable side camera and four full soles on same plane. Preserve identical lighting. Transparent canvas only, no floor, shadows, FX, speed lines, captions, logos or guides. No split panels or duplicates. Do not blend or crossfade. Draw a coherent new whole-body pose. ",
+      "poses": [
+        {
+          "file": "originals/01b-unfold.png",
+          "references": [
+            "originals/01-coil.png",
+            "originals/02-drive.png"
+          ],
+          "pose": "The red boxer starts rising from his loaded crouch. His red lead glove has left his cheek and is travelling straight forward, his punching elbow still distinctly bent, with the glove only halfway from his nose to where it is in image 2. His shoulder begins turning, chest and front cheek visible; back glove still home. Green quietly starts leaning back, keeping his gloves close. Preserve the relative placement of the feet seen in both inputs."
+        },
+        {
+          "file": "originals/02b-turn.png",
+          "references": [
+            "originals/02-drive.png",
+            "originals/03-straight.png"
+          ],
+          "pose": "Third-quarter cross breakdown: left boxer rotates his nearer shoulder and upper back toward the viewer while leaning forward. Keep the attacking glove in the narrow remaining gap to the right boxer, just two inches SHORT of touching green, forearm almost straight. The red body and arm should be between the shapes in the two references. Opponent begins bracing, nearer glove moved inward, soles anchored, head going back a little. This should visually bridge the first reference’s slight chest view and the second’s full back turn, allowing a little of both back and cheek to be visible."
+        }
+      ]
+    },
+    {
+      "shared_prompt": "Create ONE new in-between frame for a 2D boxing animation. First reference is the exact PREVIOUS frame and second reference is the exact FOLLOWING frame. Draw both fighters as coherent full figures in one new in-between pose. Copy the exact game pixel style, rhythmic color clusters, lighting, scale, faces, hair, trunks, wrist tapes and boots. Match camera and feet placement; both soles uncut. Transparent canvas, no floor, shadows, effects, text or layout. One pair only, no afterimages, no blend or crossfade. ",
+      "poses": [
+        {
+          "file": "originals/03b-fold.png",
+          "references": [
+            "originals/03-straight.png",
+            "originals/04-slip.png"
+          ],
+          "pose": "Red on left just starts bringing his long punch back from contact; red glove still quite far to the right, above right forehead. His elbow unlocked but still stretched, his shoulder starting the turn back toward camera. Green folds at hips and knees and drops only halfway to image 2, his face ducking inward under the extended red forearm, gloves covering cheeks. Halfway weight shift."
+        },
+        {
+          "file": "originals/04b-step-in.png",
+          "references": [
+            "originals/04-slip.png",
+            "originals/05-counter.png"
+          ],
+          "pose": "Green on the right, already crouched, is gliding forward to fire his body punch, jade glove halfway on the path from his waist to red’s midsection, elbow halfway unfolding. His head is near the red man’s chest but not as close as in image two. Red on the left brings his extended glove back down to cover his cheek, his elbow moving toward his ribs as he braces."
+        }
+      ]
+    },
+    {
+      "shared_prompt": "Create a single distinct precisely in-between animation cel, the next drawing after reference 1 and the drawing before reference 2. Redraw both whole figures naturally in the transitional pose. Lock identity, scale, proportions, faces, clothing, boots, side camera, floor positions and gorgeous arcade pixel art to the reference drawings. True transparent background, only two full bodies, no text or FX, no ground shadow, no blended double exposures. All feet fully visible. ",
+      "poses": [
+        {
+          "file": "originals/06b-rise.png",
+          "references": [
+            "originals/06-roll.png",
+            "originals/07-gather.png"
+          ],
+          "pose": "Both athletes are reloading between opposing counters. Draw the red boxer still somewhat crumpled forward just after taking the body shot, but opening his left side and drawing his red glove back toward the ochre waistband; his face angles upward at the opponent. Green boxer’s punching glove has come halfway back from red’s ribs toward his own sternum, elbow folds, shoulders start to square to camera; his knees are still bent. This is only halfway to the more open stance in image 2."
+        }
+      ]
+    },
+    {
+      "shared_prompt": "Draw ONE new animation cel for this two-boxer game loop, precisely between the two provided chronological full-body frames. Draw both entire figures anew with coherent shoulders, hips and weight shifts in the intermediate pose. Preserve both distinct identities, relative sizes, faces, hairstyle, trunk color, glove color, boots and locked side camera as shown. Same detailed arcade pixel art. Same spatial composition and floor plane. Transparent canvas with all four complete boots, no shadows, background, text, extra figures, overlays or FX. No crossfade or ghosted body parts. ",
+      "poses": [
+        {
+          "file": "originals/07b-lift.png",
+          "references": [
+            "originals/07-gather.png",
+            "originals/08-hook.png"
+          ],
+          "pose": "Red on left is coming up from his low gathered pose through a rising hook, his punching glove halfway between the waist-level windup and the green guard, his elbow still bent, shoulders turning and chin down. His front red glove must not yet touch green; leave a small, visible gap. Green opponent starts to brace and lean back just a little; do not show the final recoil yet. His back navy boot is still in contact with the canvas."
+        },
+        {
+          "file": "review/08b-first.png",
+          "references": [
+            "originals/08-hook.png",
+            "originals/09-recoil.png"
+          ],
+          "pose": "Contact has just broken. Left boxer’s attacking elbow is folding across his chest after the hook, red glove is still extended beyond his own chin but below its previous striking height. His shoulders start to settle. Right-hand green boxer has yielded backward and his head is following a little behind his torso; gloves still raised. Preserve the specific stagger and shape of the four boots, with the same short recoil movement of the navy rear boot."
+        }
+      ]
+    },
+    {
+      "shared_prompt": "Draw one new breakdown-frame, halfway between the two consecutive provided football-free BOXING sprite frames. Two adult boxers only, same identities, same faces, same hair, same costumes, proportions and detailed clean arcade pixel clusters. Reference 1 is preceding and reference 2 is following. Make an anatomically coherent new full-body drawing with both complete characters. Locked side camera, all four boots visible, same plane. Only true transparent background. No ground shadows, captions, effects, duplicate bodies or overlays. ",
+      "poses": [
+        {
+          "file": "originals/09b-collect.png",
+          "references": [
+            "originals/09-recoil.png",
+            "originals/10-release.png"
+          ],
+          "pose": "Right boxer is halfway upright after recoil, still leaned back slightly and looking inward, chin coming down, both jade gloves returning up; his rear navy boot settles between the two references, firm grounded front navy boot. Left boxer has untwisted halfway, his rear red glove moves from beside his cheek toward his guard and the lower red glove coming up from ribs. Stable static camera, a little follow-through in the torsos rather than a jump straight to idle."
+        }
+      ]
+    }
+  ],
+  "method": "Eleven key-pose requests were dispatched together from one model key. The breakdowns were redrawn from neighboring cels as the relevant images became available.",
+  "revisions": [
+    {
+      "file": "originals/08b-follow.png",
+      "references": [
+        "originals/08-hook.png"
+      ],
+      "reason": "The red glove folded back to chest height too early in the first breakdown.",
+      "prompt": "Make the VERY NEXT drawing after this contact frame for the SAME two boxers. Advance by only 1/24 of a second. Keep the spatial arrangement, style and sizes and both whole torsos CLOSE TO THIS INPUT. His LEFT red punching glove has just SLOWED and SEPARATED from the green one with one glove-width of clear air between them. Make sure that punching RED GLOVE remains in midair near the OPPONENT, well to the right of the halfway line between the boxers’ chests. Its moving elbow softly bends, pointing down/out, to draw a clearly visible diagonal forearm toward the glove still at mouth height. The OTHER red glove is still at the left boxer’s waist. Right boxer is starting to rock further away, jaw tilting up, gloves still guarding his cheek. Both active figures naturally drawn head to toes, correct proportion. Red boxer has dark brown skin tight black coily fade, ochre gold trunks ivory boots. Green boxer has swept chestnut quiff and navy boots. Same sharply defined high-end game pixel art. Transparent canvas only. No effects, no motion lines, no shadows, no ghost arms. Two gloves per boxer. Make one single cel with the four boots at the same floor positions as reference."
+    },
+    {
+      "file": "originals/08c-return.png",
+      "references": [
+        "originals/08b-follow.png",
+        "originals/09-recoil.png"
+      ],
+      "reason": "Show the travel of the red glove from separation to guard with one more drawn pose.",
+      "prompt": "Create a single new boxing animation game cel from the TWO references. These are the beginning and end of a movement. Draw the exact HALFWAY pose: the left dark-skinned boxer is pulling his OUTSTRETCHED red glove back to himself, so put that glove just one glove-width IN FRONT OF HIS OWN FACE, at his own chin height, with a CLEAR zigzag bend of about 80–90 degrees in his elbow, his forearm pointing up and slightly forward. Position his punching red glove over his own forward knee or a little to the right of it, in the middle of the gap between the men. The red glove must be substantially farther left than it is in image 1, less far left than in image 2. Still show daylight between his glove and his own face. His other red glove stays at his ribs. His torso twists halfway back. The green boxer on the right is reeling backward between the two examples with green gloves high. Use the same identities/faces, boots, skin and shorts and same 4 foot placements as references; precise arcade pixel art. ENTIRE bodies hand-redrawn, one pair, one wide frame. Transparent canvas, no ground shadows, no FX, no blended double exposures."
+    }
+  ],
+  "source_files": {
+    "originals/00-guard.png": {
+      "recorded_file_time_utc": "2026-12-01T03:41:29+00:00"
+    },
+    "originals/01-coil.png": {
+      "recorded_file_time_utc": "2026-12-01T03:43:19+00:00"
+    },
+    "originals/01b-unfold.png": {
+      "recorded_file_time_utc": "2026-12-01T03:46:06+00:00"
+    },
+    "originals/02-drive.png": {
+      "recorded_file_time_utc": "2026-12-01T03:43:49+00:00"
+    },
+    "originals/02b-turn.png": {
+      "recorded_file_time_utc": "2026-12-01T03:46:42+00:00"
+    },
+    "originals/03-straight.png": {
+      "recorded_file_time_utc": "2026-12-01T03:44:27+00:00"
+    },
+    "originals/03b-fold.png": {
+      "recorded_file_time_utc": "2026-12-01T03:47:26+00:00"
+    },
+    "originals/04-slip.png": {
+      "recorded_file_time_utc": "2026-12-01T03:46:36+00:00"
+    },
+    "originals/04b-step-in.png": {
+      "recorded_file_time_utc": "2026-12-01T03:48:00+00:00"
+    },
+    "originals/05-counter.png": {
+      "recorded_file_time_utc": "2026-12-01T03:46:04+00:00"
+    },
+    "originals/06-roll.png": {
+      "recorded_file_time_utc": "2026-12-01T03:47:13+00:00"
+    },
+    "originals/06b-rise.png": {
+      "recorded_file_time_utc": "2026-12-01T03:48:15+00:00"
+    },
+    "originals/07-gather.png": {
+      "recorded_file_time_utc": "2026-12-01T03:45:30+00:00"
+    },
+    "originals/07b-lift.png": {
+      "recorded_file_time_utc": "2026-12-01T03:49:23+00:00"
+    },
+    "originals/08-hook.png": {
+      "recorded_file_time_utc": "2026-12-01T03:47:50+00:00"
+    },
+    "originals/08b-follow.png": {
+      "recorded_file_time_utc": "2026-12-01T03:50:40+00:00"
+    },
+    "originals/08c-return.png": {
+      "recorded_file_time_utc": "2026-12-01T03:51:53+00:00"
+    },
+    "originals/09-recoil.png": {
+      "recorded_file_time_utc": "2026-12-01T03:45:00+00:00"
+    },
+    "originals/09b-collect.png": {
+      "recorded_file_time_utc": "2026-12-01T03:49:32+00:00"
+    },
+    "originals/10-release.png": {
+      "recorded_file_time_utc": "2026-12-01T03:48:24+00:00"
+    },
+    "originals/11-reset.png": {
+      "recorded_file_time_utc": "2026-12-01T03:48:51+00:00"
+    },
+    "review/08b-first.png": {
+      "recorded_file_time_utc": "2026-12-01T03:49:53+00:00"
+    }
+  }
+}

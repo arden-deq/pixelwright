@@ -16,6 +16,7 @@ import contextlib
 import copy
 import hashlib
 import io
+import itertools
 import json
 import math
 import os
@@ -37,10 +38,10 @@ VERSION = project.VERSION
 MAX_IMAGE_BYTES = 40 * 1024 * 1024
 MAX_RESPONSE_BYTES = 60 * 1024 * 1024
 TOP_KEYS = {"schema_version", "name", "description", "frame_size", "scale", "max_colors",
-            "derivation", "limits", "parts", "landmarks", "ratios", "states"}
+            "derivation", "limits", "parts", "landmarks", "ratios", "states", "identity_patches"}
 PART_KEYS = {"description", "area_tolerance", "min_shape_match", "min_color_overlap", "min_design_match", "measurements"}
 STATE_KEYS = {"intent", "poses", "columns", "loop", "durations_ms", "motion", "attachments",
-              "contacts", "distances", "root_offsets"}
+              "contacts", "distances", "root_offsets", "phase_checks", "ground_line", "cycle_offset"}
 _fields, _int, _number, _identifier = sprite._fields, sprite._int, sprite._number, sprite._identifier
 
 
@@ -126,6 +127,23 @@ def validate_spec(document):
                 raise ValueError("Landmark names an unknown owning part")
             description = description["description"]
         text_value(description, f"landmark {key}", 1000)
+    patches = spec.get("identity_patches", {})
+    if not isinstance(patches, dict) or len(patches) > 64:
+        raise ValueError("identity_patches must be an object of at most 64 named patches")
+    for name, patch in patches.items():
+        _identifier(name, "identity patch")
+        fields = ("landmark", "offset", "size", "min_match")
+        _fields(patch, "identity patch", set(fields), fields)
+        if patch["landmark"] not in spec["landmarks"]:
+            raise ValueError("Identity patch names an unknown landmark")
+        for key in ("offset", "size"):
+            pair = patch[key]
+            if not isinstance(pair, list) or len(pair) != 2:
+                raise ValueError(f"Identity patch {key} must contain two integers")
+            for value, extent in zip(pair, size):
+                low, high = (1, extent) if key == "size" else (1 - extent, extent - 1)
+                _int(value, f"identity patch {key}", low, high)
+        _number(patch["min_match"], "identity patch min_match", 0, 1)
     spec.setdefault("ratios", {})
     if not isinstance(spec["ratios"], dict) or len(spec["ratios"]) > 64:
         raise ValueError("ratios must be an object of at most 64 entries")
@@ -187,6 +205,14 @@ def validate_spec(document):
             raise ValueError("root_offsets must have one 2D displacement per frame")
         for offset in state["root_offsets"]:
             point(offset, "root offset")
+        if "cycle_offset" in state:
+            if not state["loop"]:
+                raise ValueError("cycle_offset needs a looping state")
+            point(state["cycle_offset"], "cycle offset")
+        if "ground_line" in state:
+            ground = _fields(state["ground_line"], "ground_line", {"y", "max_error"}, ("y", "max_error"))
+            _int(ground["y"], "ground_line.y", 0, size[1] - 1)
+            _int(ground["max_error"], "ground_line.max_error", 0, size[1] - 1)
         for rule in state["contacts"]:
             _fields(rule, "contact", {"landmark", "frames", "max_drift", "ground_y", "max_ground_error"},
                     ("landmark", "frames", "max_drift"))
@@ -198,12 +224,47 @@ def validate_spec(document):
                 _int(index, "contact frame", 0, n - 1)
             if len(set(rule["frames"])) != len(rule["frames"]):
                 raise ValueError("contact.frames contains duplicates")
+            if "cycle_offset" in state:
+                frames = rule["frames"]
+                advance = sum((b - a) % n for a, b in zip(frames, frames[1:]))
+                if advance >= n:
+                    raise ValueError("With cycle_offset, contact frames must follow playback order within one cycle")
             _number(rule["max_drift"], "max_drift", 0, 8192)
             if ("ground_y" in rule) != ("max_ground_error" in rule):
                 raise ValueError("ground_y and max_ground_error must be supplied together")
             if "ground_y" in rule:
                 _number(rule["ground_y"], "ground_y", -4096, 4096)
                 _number(rule["max_ground_error"], "max_ground_error", 0, 8192)
+        # Signed, axis-specific observations distinguish load absorption from
+        # sideways wobble and alternating support from two similar poses.
+        checks = state.get("phase_checks", [])
+        if not isinstance(checks, list) or len(checks) > 256:
+            raise ValueError("phase_checks must be a list of at most 256 rules")
+        seen_checks = set()
+        for rule in checks:
+            _fields(rule, "phase check", {"id", "landmark", "relative_to", "axis", "operation", "frames", "minimum", "maximum"},
+                    ("id", "landmark", "axis", "operation", "frames", "minimum", "maximum"))
+            _identifier(rule["id"], "phase check id")
+            if rule["id"] in seen_checks:
+                raise ValueError("Duplicate phase check id")
+            seen_checks.add(rule["id"])
+            if rule["landmark"] not in spec["landmarks"]:
+                raise ValueError("phase check names an unknown landmark")
+            if "relative_to" in rule and (rule["relative_to"] not in spec["landmarks"] or rule["relative_to"] == rule["landmark"]):
+                raise ValueError("phase relative_to must name another observed landmark")
+            if rule["axis"] not in ("x", "y") or rule["operation"] not in ("position", "delta"):
+                raise ValueError("phase check needs x/y axis and position/delta operation")
+            indices = rule["frames"]
+            if not isinstance(indices, list) or not 1 <= len(indices) <= n:
+                raise ValueError("phase frames must be a nonempty list")
+            for index in indices:
+                _int(index, "phase frame", 0, n - 1)
+            if len(set(indices)) != len(indices) or (rule["operation"] == "delta" and len(indices) != 2):
+                raise ValueError("phase frames must be unique; delta needs exactly two ordered frames")
+            for bound in ("minimum", "maximum"):
+                _number(rule[bound], bound, -8192, 8192)
+            if rule["minimum"] > rule["maximum"]:
+                raise ValueError("phase minimum exceeds maximum")
     return spec
 
 
@@ -288,6 +349,21 @@ def prompt_for(spec, state_id, palette):
     state = spec["states"][state_id]
     width, height = sprite._size(spec["frame_size"], "frame_size")
     rows = math.ceil(len(state["poses"]) / state["columns"])
+    stability = []
+    for name, rule in spec.get("identity_patches", {}).items():
+        stability.append(f"Keep the selected reference's {name} motif at {rule['landmark']}, "
+                         f"in a {rule['size']} cell window starting at offset {rule['offset']}.")
+    if "ground_line" in state:
+        ground = state["ground_line"]
+        stability.append(f"Keep the bottom visible cell on logical row {ground['y']} "
+                         f"(tolerance {ground['max_error']} cells) in every pose.")
+    if state.get("contacts"):
+        stability.append(f"Planted contact rules in logical cells: {json.dumps(state['contacts'])}. "
+                         f"Root displacement per pose: {state['root_offsets']}.")
+        if "cycle_offset" in state:
+            stability.append(f"One loop advances the root by {state['cycle_offset']} cells.")
+    for rule in state.get("phase_checks", []):
+        stability.append(f"Pose constraint in native cells (y increases downward): {json.dumps(rule)}.")
     return (f"Create new 2D pixel artwork for {spec['name']}: {spec['description']}\n"
         "The attached selected 2D design is the authority for identity, proportions, colors and details. "
         "No 3D model, skeleton, mesh or real-world anatomy is required. Use the object's own visible parts.\n"
@@ -304,6 +380,7 @@ def prompt_for(spec, state_id, palette):
                      for name, definition in spec["landmarks"].items()) + "\n"
         + "".join(f"Move feature {name} relative to {rule['relative_to']}; whole-object translation alone is insufficient.\n"
                   for name, rule in state["motion"].items() if "relative_to" in rule)
+        + "".join(line + "\n" for line in stability)
         + "\n".join(f"Frame {index} ({state['durations_ms'][index]} ms): {pose}" for index, pose in enumerate(state["poses"])) + "\n"
         + ("The last frame must continue naturally into the first, without a duplicated endpoint.\n" if state["loop"]
            else "This is a one-shot action; preserve preparation, action and recovery.\n"))
@@ -608,20 +685,43 @@ def _appearance_match(reference, current, reference_pixels, current_pixels):
     y0, x0 = np.where(reference["mask"])
     y1, x1 = np.where(current["mask"])
     origin = np.column_stack((x0 - x0.mean(), y0 - y0.mean()))
-    target_xy = np.rint(np.column_stack((x1 - x1.mean(), y1 - y1.mean()))).astype(int)
-    colors0 = reference_pixels[y0, x0].tolist()
+    # Keep destination cells on the integer lattice. Rounding both centered
+    # masks previously merged neighboring cells when a centroid was half-integral.
+    target_xy = np.column_stack((x1, y1))
+    target_center = np.array([x1.mean(), y1.mean()])
+    rgba0 = reference_pixels[y0, x0]
+    colors0 = rgba0.tolist()
     colors1 = current_pixels[y1, x1].tolist()
     target = {tuple(xy) for xy in target_xy.tolist()}
     target_color = {(*xy, *color) for xy, color in zip(target_xy.tolist(), colors1)}
     shape, design = 0.0, 0.0
-    for angle in range(0, 360, 5):
+    # Local articulation can shift the centroid even when a large rigid motif
+    # is unchanged. Compare true integer translations around centroid alignment.
+    dx, dy = np.floor(target_center - [x0.mean(), y0.mean()] + 0.5).astype(int)
+    h, w = current["mask"].shape
+    total = len(x0) + len(x1)
+    for offset_x, offset_y in itertools.product((0, -1, 1, -2, 2), repeat=2):
+        x = x0 + dx + offset_x
+        y = y0 + dy + offset_y
+        inside = (x >= 0) & (x < w) & (y >= 0) & (y < h)
+        x, y = x[inside], y[inside]
+        overlap = current["mask"][y, x]
+        shared = int(overlap.sum())
+        same_color = int(np.sum(overlap & np.all(rgba0[inside] == current_pixels[y, x], axis=1)))
+        shape = max(shape, shared / (total - shared))
+        design = max(design, same_color / (total - same_color))
+        if shape == 1.0 and design == 1.0:
+            return shape, design
+    for angle in range(5, 360, 5):
         radians = math.radians(angle)
         rotation = np.array([[math.cos(radians), -math.sin(radians)], [math.sin(radians), math.cos(radians)]])
-        transformed = np.rint(origin @ rotation.T).astype(int).tolist()
+        transformed = np.floor(origin @ rotation.T + target_center + 0.5).astype(int).tolist()
         points = {tuple(xy) for xy in transformed}
         colored = {(*xy, *color) for xy, color in zip(transformed, colors0)}
         shape = max(shape, len(points & target) / len(points | target))
         design = max(design, len(colored & target_color) / len(colored | target_color))
+        if shape == 1.0 and design == 1.0:
+            break
     return shape, design
 
 
@@ -643,8 +743,8 @@ def _compare_parts(reference, current, ref_pixels, pixels, spec, issues, context
         results[name] = values
         tests = ((abs(area_ratio - 1) > rule["area_tolerance"], "PART_SIZE_CHANGED", "Observed visible area changed beyond the frozen tolerance."),
                  (overlap < rule["min_color_overlap"], "PART_COLOR_CHANGED", "Observed part color distribution changed."),
-                 (shape < rule["min_shape_match"], "PART_SHAPE_CHANGED", "Part shape changed under a rotation-only comparison."),
-                 (design < rule["min_design_match"], "PART_DESIGN_CHANGED", "Part pixel pattern changed under a rotation-only comparison."))
+                 (shape < rule["min_shape_match"], "PART_SHAPE_CHANGED", "Aligned part shape differs from the reference."),
+                 (design < rule["min_design_match"], "PART_DESIGN_CHANGED", "Aligned part pixels differ from the reference design."))
         for failed, code, detail in tests:
             if failed:
                 issues.append(sprite._issue(code, "fail", detail, part=name, metrics=values, **context))
@@ -670,10 +770,53 @@ def _compare_parts(reference, current, ref_pixels, pixels, spec, issues, context
     return results
 
 
+def _identity_patches(spec, reference, current, ref_pixels, pixels, issues, context):
+    def window(image, anchor, rule):
+        x, y = (int(math.floor(v + 0.5)) + d for v, d in zip(anchor, rule["offset"]))
+        w, h = rule["size"]
+        if x < 0 or y < 0 or x + w > image.shape[1] or y + h > image.shape[0]:
+            return None
+        return image[y:y + h, x:x + w]
+
+    results = {}
+    for name, rule in spec.get("identity_patches", {}).items():
+        key = rule["landmark"]
+        anchors = [frame["landmarks"].get(key) for frame in (reference, current)]
+        record = {"landmark": key, "min_match": rule["min_match"]}
+        results[name] = record
+        if any(anchor is None for anchor in anchors):
+            record["status"] = "review"
+            issues.append(sprite._issue("IDENTITY_PATCH_UNOBSERVED", "review",
+                "Observe the reference and frame landmark to compare this motif.", patch=name, **context))
+            continue
+        original, candidate = (window(image, anchor, rule) for image, anchor in zip((ref_pixels, pixels), anchors))
+        if original is None or candidate is None:
+            record["status"] = "fail"
+            issues.append(sprite._issue("IDENTITY_PATCH_CLIPPED", "fail",
+                "The declared motif window extends outside the reference or frame canvas.", patch=name, **context))
+            continue
+        if not original[:, :, 3].any():
+            record["status"] = "fail"
+            issues.append(sprite._issue("IDENTITY_PATCH_EMPTY", "fail",
+                "The reference window contains no visible motif cells.", patch=name, **context))
+            continue
+        # Empty padding cannot conceal a missing or recolored motif.
+        visible = (original[:, :, 3] > 0) | (candidate[:, :, 3] > 0)
+        compared = int(visible.sum())
+        matched = int(np.sum(visible & np.all(original == candidate, axis=2)))
+        fraction = matched / compared
+        record.update(compared_cells=compared, matched_cells=matched, match=fraction,
+                      status="pass" if fraction >= rule["min_match"] else "fail")
+        if record["status"] == "fail":
+            issues.append(sprite._issue("IDENTITY_PATCH_CHANGED", "fail",
+                "The reference motif changed at its observed landmark.", patch=name, metrics=record, **context))
+    return results
+
+
 def _motion_checks(state_id, state, observed, issues):
     n = len(observed)
     transitions = [(i, i + 1) for i in range(n - 1)] + ([(n - 1, 0)] if state["loop"] else [])
-    result = {"landmarks": {}, "contacts": []}
+    result = {"landmarks": {}, "contacts": [], "phase_checks": []}
     for name, rule in state["motion"].items():
         points = [frame["landmarks"].get(name) for frame in observed]
         anchor = rule.get("relative_to")
@@ -725,20 +868,60 @@ def _motion_checks(state_id, state, observed, issues):
                         "Observed 2D feature distance violates the frozen rule.", state=state_id, frame=index,
                         endpoints=[rule["a"], rule["b"]], distance=distance))
     for rule in state["contacts"]:
-        values = [observed[index]["landmarks"].get(rule["landmark"]) for index in rule["frames"]]
+        frames = rule["frames"]
+        values = [observed[index]["landmarks"].get(rule["landmark"]) for index in frames]
+        record = {"landmark": rule["landmark"], "frames": frames, "max_drift": rule["max_drift"],
+                  "coordinate_system": "observed_2d_plus_declared_root_offset"}
+        result["contacts"].append(record)
         if any(value is None for value in values):
-            issues.append(sprite._issue("CONTACT_UNVERIFIED", "review", "Contact is unobserved in a required frame.", state=state_id, landmark=rule["landmark"]))
+            record["status"] = "review"
+            issues.append(sprite._issue("CONTACT_UNVERIFIED", "review", "Contact is unobserved in a required frame.",
+                                        state=state_id, landmark=rule["landmark"], frames=frames))
             continue
-        world = np.array(values) + np.array([state["root_offsets"][i] for i in rule["frames"]])
+        world = np.array(values, dtype=float) + np.array([state["root_offsets"][i] for i in frames])
+        if "cycle_offset" in state:
+            # Frame zero following the last frame belongs to the next cycle.
+            for index in range(1, len(frames)):
+                if frames[index] < frames[index - 1]:
+                    world[index:] += state["cycle_offset"]
+                    break
         drift = float(np.sqrt(np.sum((world[:, None] - world[None, :]) ** 2, axis=2)).max())
-        result["contacts"].append({"landmark": rule["landmark"], "frames": rule["frames"], "drift": drift,
-                                    "coordinate_system": "observed_2d_plus_declared_root_offset"})
+        record.update(status="pass", drift=drift, positions=world.tolist())
         if drift > rule["max_drift"] + 1e-9:
+            record["status"] = "fail"
             issues.append(sprite._issue("CONTACT_SLIDING", "fail", "Contact point slides in the declared movement coordinate system.",
-                                        state=state_id, landmark=rule["landmark"], drift=drift))
-        if "ground_y" in rule and np.any(np.abs(world[:, 1] - rule["ground_y"]) > rule["max_ground_error"] + 1e-9):
-            issues.append(sprite._issue("CONTACT_GROUND_MISMATCH", "fail", "Contact point leaves the declared ground height.",
-                                        state=state_id, landmark=rule["landmark"]))
+                                        state=state_id, landmark=rule["landmark"], frames=frames, drift=drift))
+        if "ground_y" in rule:
+            error = float(np.max(np.abs(world[:, 1] - rule["ground_y"])))
+            record.update(ground_y=rule["ground_y"], ground_error=error, max_ground_error=rule["max_ground_error"])
+            if error > rule["max_ground_error"] + 1e-9:
+                record["status"] = "fail"
+                issues.append(sprite._issue("CONTACT_GROUND_MISMATCH", "fail", "Contact point leaves the declared ground height.",
+                                            state=state_id, landmark=rule["landmark"], frames=frames, error=error))
+    for rule in state.get("phase_checks", []):
+        axis = 0 if rule["axis"] == "x" else 1
+        values = []
+        for index in rule["frames"]:
+            features = observed[index]["landmarks"]
+            value = features.get(rule["landmark"])
+            anchor = features.get(rule["relative_to"]) if "relative_to" in rule else [0, 0]
+            values.append(None if value is None or anchor is None else value[axis] - anchor[axis])
+        entry = {"id": rule["id"], "frames": rule["frames"], "axis": rule["axis"],
+                 "operation": rule["operation"], "positions": values,
+                 "coordinate_system": "observed_2d_frame", "relative_to": rule.get("relative_to")}
+        if any(value is None for value in values):
+            entry["status"] = "review"
+            issues.append(sprite._issue("PHASE_UNVERIFIED", "review", "Phase features are unobserved; intent is not substituted.",
+                                        state=state_id, phase=rule["id"]))
+        else:
+            measured = [values[1] - values[0]] if rule["operation"] == "delta" else values
+            entry["measured"] = measured
+            entry["status"] = "pass" if all(rule["minimum"] - 1e-9 <= value <= rule["maximum"] + 1e-9 for value in measured) else "fail"
+            if entry["status"] == "fail":
+                issues.append(sprite._issue("PHASE_CONSTRAINT_FAILED", "fail", "Observed signed phase motion violates the frozen interval.",
+                                            state=state_id, phase=rule["id"], measured=measured,
+                                            minimum=rule["minimum"], maximum=rule["maximum"]))
+        result["phase_checks"].append(entry)
     return result
 
 
@@ -880,7 +1063,19 @@ def check(run, out_dir, observations_path=None, *, preview_scale=4):
                                             bad_color_fraction=bad_color_fraction, **context))
             if not spec["limits"]["area_ratio"][0] <= area_ratio <= spec["limits"]["area_ratio"][1]:
                 issues.append(sprite._issue("FRAME_SCALE_CHANGED", "fail", "Visible frame area differs from the fixed design scale.", area_ratio=area_ratio, **context))
-            records.append({"frame": index, "area_ratio": area_ratio, "bad_color_fraction": bad_color_fraction, "parts": values})
+            record = {"frame": index, "area_ratio": area_ratio, "bad_color_fraction": bad_color_fraction, "parts": values}
+            if spec.get("identity_patches"):
+                record["identity_patches"] = _identity_patches(spec, ref, observation, reference_pixels, frame, issues, context)
+            if "ground_line" in state:
+                ground = state["ground_line"]
+                visible_rows = np.flatnonzero(np.any(frame[:, :, 3] > 0, axis=1))
+                bottom = int(visible_rows[-1]) if visible_rows.size else None
+                on_ground = bottom is not None and abs(bottom - ground["y"]) <= ground["max_error"]
+                record["ground_line"] = {**ground, "bottom_y": bottom, "status": "pass" if on_ground else "fail"}
+                if not on_ground:
+                    issues.append(sprite._issue("GROUND_LINE_MISMATCH", "fail",
+                        "The bottom visible cell misses the fixed frame-space ground line.", bottom_y=bottom, **ground, **context))
+            records.append(record)
         motion = _motion_checks(name, state, observed, issues)
         review = _review(entry["review"] if entry else None, issues, name)
         overlay = _observation_overlay(artwork, observed, plan.layout, preview_scale, spec["parts"])
@@ -903,7 +1098,7 @@ def check(run, out_dir, observations_path=None, *, preview_scale=4):
         "observations_sha256": snapshots.get(observations_path), "states": states, "issues": issues,
         "issue_counts": {level: sum(issue["severity"] == level for issue in issues) for level in ("fail", "review", "info")},
         "limitations": ["Named part masks and features are supplied observations, not automatic semantic recognition.",
-            "Part area, rotation-only shape/pattern and color checks do not prove identity or natural movement.",
+            "Part area, aligned shape/pattern and color checks do not prove identity or natural movement.",
             "Foreshortening, occlusion, flexible parts and pose-dependent shading require a recorded visual review.",
             "Projection is a declared derivative; a compliant exported PNG does not certify the raw generator's pixel grid."]}
     sprite._write_new(out / "report.json", json_bytes(report))

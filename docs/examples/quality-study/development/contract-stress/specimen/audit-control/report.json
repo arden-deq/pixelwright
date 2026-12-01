@@ -1,0 +1,391 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "scope": "technical_checks_only_not_artistic_quality",
+  "status": "fail",
+  "input_size": {
+    "width": 49,
+    "height": 168
+  },
+  "logical_size": {
+    "width": 7,
+    "height": 24
+  },
+  "cell_size": {
+    "width": 7,
+    "height": 7
+  },
+  "strict_grid": true,
+  "acceptance": "exact",
+  "provenance": {
+    "source_sha256": "62481217b967e7beaccaf6b2dd58210118f3a6f3ec6209e5f784dcc4729e002f",
+    "decoded_rgba_sha256": "40a0f0ad66d12256776d1ca8e874daec5b9861ea094f9c88a7486cf3fac0e4cb",
+    "sample_scope": "decoded_rgba8_without_exif_or_color_management",
+    "transparent_rgb": "visible",
+    "profile_sha256": "e0392941b6057d5662fe99855f06bef44782259fb9d8f31bb7c8e52a722509d1",
+    "source_path": "control.png",
+    "profile_path": "profile.json"
+  },
+  "settings": {
+    "difference_tolerance_per_channel": 0,
+    "minimum_grid_score": 100.0,
+    "maximum_source_rgb_colors": 43,
+    "strict_alpha": false,
+    "transparent_rgb": "visible"
+  },
+  "metrics": {
+    "grid_score": 100.0,
+    "grid_measurable": true,
+    "square_cell_geometry": true,
+    "uniform_rgba_cells": 168,
+    "nonuniform_rgba_cells": 0,
+    "uniform_rgba_cell_fraction": 1.0,
+    "off_grid_source_pixels": 0,
+    "off_grid_logical_cells": 0,
+    "total_logical_cells": 168,
+    "visible_rgb_colors_source": 43,
+    "visible_rgb_colors_logical_preview": 43,
+    "partial_alpha_source_pixels": 147,
+    "possible_color_isolated_logical_pixels": 146,
+    "outside_palette_source_pixels": 49
+  },
+  "worst_cells": [],
+  "nonuniform_rgba_cell_samples": [],
+  "nonuniform_rgba_cell_samples_truncated": false,
+  "violation_mask": {
+    "file": "violation_mask.png",
+    "coordinate_space": "logical_grid",
+    "encoding": "0=uniform,255=nonuniform",
+    "width": 7,
+    "height": 24
+  },
+  "possible_isolated_pixels_sample": [
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 1,
+      "y": 0
+    },
+    {
+      "x": 2,
+      "y": 0
+    },
+    {
+      "x": 3,
+      "y": 0
+    },
+    {
+      "x": 4,
+      "y": 0
+    },
+    {
+      "x": 5,
+      "y": 0
+    },
+    {
+      "x": 6,
+      "y": 0
+    },
+    {
+      "x": 0,
+      "y": 1
+    },
+    {
+      "x": 1,
+      "y": 1
+    },
+    {
+      "x": 2,
+      "y": 1
+    },
+    {
+      "x": 3,
+      "y": 1
+    },
+    {
+      "x": 4,
+      "y": 1
+    },
+    {
+      "x": 5,
+      "y": 1
+    },
+    {
+      "x": 6,
+      "y": 1
+    },
+    {
+      "x": 0,
+      "y": 2
+    },
+    {
+      "x": 1,
+      "y": 2
+    },
+    {
+      "x": 2,
+      "y": 2
+    },
+    {
+      "x": 3,
+      "y": 2
+    },
+    {
+      "x": 4,
+      "y": 2
+    },
+    {
+      "x": 5,
+      "y": 2
+    },
+    {
+      "x": 6,
+      "y": 2
+    },
+    {
+      "x": 0,
+      "y": 3
+    },
+    {
+      "x": 1,
+      "y": 3
+    },
+    {
+      "x": 2,
+      "y": 3
+    },
+    {
+      "x": 4,
+      "y": 3
+    },
+    {
+      "x": 5,
+      "y": 3
+    },
+    {
+      "x": 6,
+      "y": 3
+    },
+    {
+      "x": 0,
+      "y": 4
+    },
+    {
+      "x": 1,
+      "y": 4
+    },
+    {
+      "x": 2,
+      "y": 4
+    }
+  ],
+  "issues": [
+    {
+      "code": "PARTIAL_ALPHA",
+      "severity": "info",
+      "detail": "147 source pixels have partial alpha (1..254). Intentional translucency is possible."
+    },
+    {
+      "code": "COLOR_ISOLATION_CANDIDATES",
+      "severity": "info",
+      "detail": "146 logical pixels have no immediately adjacent pixel of exactly the same RGBA color. They may be intentional."
+    },
+    {
+      "code": "COLOR_OUTSIDE_ALLOWED_PALETTE",
+      "severity": "fail",
+      "detail": "49 decoded RGBA samples are outside the declared palette."
+    }
+  ],
+  "visual_review_required": [
+    "Recognizable silhouette at logical resolution",
+    "Intentional pixel clusters, shading, and outline design",
+    "Anatomy, props, anatomy of motion, and style consistency",
+    "Check if any grid projection loses important facial or object detail"
+  ],
+  "geometry": {
+    "status": "pass",
+    "rendered_size": {
+      "width": 49,
+      "height": 168
+    },
+    "logical_size": {
+      "width": 7,
+      "height": 24
+    },
+    "expected_render_size": {
+      "width": 49,
+      "height": 168
+    },
+    "scale_x": 7.0,
+    "scale_y": 7.0,
+    "exact_integer_division": true,
+    "square_logical_pixel": true,
+    "integer_scale": 7,
+    "issues": []
+  },
+  "outside_palette_sample": [
+    {
+      "x": 7,
+      "y": 63
+    },
+    {
+      "x": 8,
+      "y": 63
+    },
+    {
+      "x": 9,
+      "y": 63
+    },
+    {
+      "x": 10,
+      "y": 63
+    },
+    {
+      "x": 11,
+      "y": 63
+    },
+    {
+      "x": 12,
+      "y": 63
+    },
+    {
+      "x": 13,
+      "y": 63
+    },
+    {
+      "x": 7,
+      "y": 64
+    },
+    {
+      "x": 8,
+      "y": 64
+    },
+    {
+      "x": 9,
+      "y": 64
+    },
+    {
+      "x": 10,
+      "y": 64
+    },
+    {
+      "x": 11,
+      "y": 64
+    },
+    {
+      "x": 12,
+      "y": 64
+    },
+    {
+      "x": 13,
+      "y": 64
+    },
+    {
+      "x": 7,
+      "y": 65
+    },
+    {
+      "x": 8,
+      "y": 65
+    },
+    {
+      "x": 9,
+      "y": 65
+    },
+    {
+      "x": 10,
+      "y": 65
+    },
+    {
+      "x": 11,
+      "y": 65
+    },
+    {
+      "x": 12,
+      "y": 65
+    }
+  ],
+  "artistic_status": "not_reviewed",
+  "contract": {
+    "schema_version": 1,
+    "name": "Generated contract 1",
+    "logical_size": "7x24",
+    "scale": 7,
+    "alpha": "any",
+    "transparent_rgb": "visible",
+    "max_colors": 43,
+    "allowed_palette": [
+      "#00000000",
+      "#5A841BFF",
+      "#5B498C17",
+      "#BFCABDFF",
+      "#B9F7D9FF",
+      "#AC5A90FF",
+      "#93ABFCFF",
+      "#C05075FF",
+      "#6D09AFFF",
+      "#AF527BFF",
+      "#0DC0CAFF",
+      "#4BCF01FF",
+      "#BDF224FF",
+      "#59C5C9FF",
+      "#D024ECFF",
+      "#69131DFF",
+      "#062172FF",
+      "#08A77DFF",
+      "#90AF83FF",
+      "#7C2DF8FF",
+      "#E10C8BFF",
+      "#226AC9FF",
+      "#539404FF",
+      "#A6B871FF",
+      "#9D05E4FF",
+      "#8B2450FF",
+      "#5CE41CFF",
+      "#F68927FF",
+      "#33CFCBFF",
+      "#B691F2FF",
+      "#25D0C0FF",
+      "#E8D806FF",
+      "#81BE54FF",
+      "#6ED2D8FF",
+      "#6337ABFF",
+      "#865383FF",
+      "#A15BCDFF",
+      "#FF83F7FF",
+      "#83924FFF",
+      "#05E1F3FF",
+      "#FAE505FF",
+      "#9E1B63FF",
+      "#08CA1DFF"
+    ]
+  },
+  "grid_preview": {
+    "sampled": false,
+    "logical_cell_step": {
+      "x": 1,
+      "y": 1
+    },
+    "spacing_px": {
+      "x": 7,
+      "y": 7
+    },
+    "outer_boundary": "right/bottom lie outside the half-open source canvas",
+    "detail": {
+      "file": "grid_detail.png",
+      "logical_box_half_open": [
+        0,
+        0,
+        7,
+        24
+      ],
+      "source_pixel_zoom": 2,
+      "gutter_px": 2,
+      "focus": "canvas_center"
+    }
+  },
+  "acceptance_mode": "strict_profile"
+}

@@ -1,0 +1,292 @@
+{
+  "tool": "Pixelwright",
+  "version": "0.7.0",
+  "schema_version": 1,
+  "scope": "technical_checks_only_not_artistic_quality",
+  "status": "pass",
+  "input_size": {
+    "width": 1024,
+    "height": 512
+  },
+  "logical_size": {
+    "width": 256,
+    "height": 128
+  },
+  "cell_size": {
+    "width": 4,
+    "height": 4
+  },
+  "strict_grid": true,
+  "acceptance": "exact",
+  "provenance": {
+    "source_sha256": "79148ddffbcbd2cf04dbe9d75f75330324bb31c3e0ba5b20ec6630a71c298938",
+    "decoded_rgba_sha256": "cf473e5d8ee31efb9489e0ff2f6f3d0cb91e6959b2064bbda99e73bc6306a165",
+    "sample_scope": "decoded_rgba8_without_exif_or_color_management",
+    "transparent_rgb": "exact",
+    "source_path": "rendered.png",
+    "source_sha256_after_audit": "79148ddffbcbd2cf04dbe9d75f75330324bb31c3e0ba5b20ec6630a71c298938",
+    "profile_path": "profile.json",
+    "profile_sha256": "7d7cb7fb73389ecc45dc7089d5bb8de93f35f9d61256498d91ce2de201ac6fbd"
+  },
+  "settings": {
+    "difference_tolerance_per_channel": 0,
+    "minimum_grid_score": 100.0,
+    "maximum_source_rgb_colors": 33,
+    "strict_alpha": true,
+    "transparent_rgb": "exact"
+  },
+  "metrics": {
+    "grid_score": 100.0,
+    "grid_measurable": true,
+    "square_cell_geometry": true,
+    "uniform_rgba_cells": 32768,
+    "nonuniform_rgba_cells": 0,
+    "uniform_rgba_cell_fraction": 1.0,
+    "off_grid_source_pixels": 0,
+    "off_grid_logical_cells": 0,
+    "total_logical_cells": 32768,
+    "visible_rgb_colors_source": 33,
+    "visible_rgb_colors_logical_preview": 33,
+    "partial_alpha_source_pixels": 0,
+    "possible_color_isolated_logical_pixels": 152,
+    "outside_palette_source_pixels": 0
+  },
+  "worst_cells": [],
+  "nonuniform_rgba_cell_samples": [],
+  "nonuniform_rgba_cell_samples_truncated": false,
+  "violation_mask": {
+    "file": "violation_mask.png",
+    "coordinate_space": "logical_grid",
+    "encoding": "0=uniform,255=nonuniform",
+    "width": 256,
+    "height": 128
+  },
+  "possible_isolated_pixels_sample": [
+    {
+      "x": 206,
+      "y": 5
+    },
+    {
+      "x": 14,
+      "y": 6
+    },
+    {
+      "x": 142,
+      "y": 6
+    },
+    {
+      "x": 78,
+      "y": 7
+    },
+    {
+      "x": 220,
+      "y": 9
+    },
+    {
+      "x": 28,
+      "y": 10
+    },
+    {
+      "x": 156,
+      "y": 10
+    },
+    {
+      "x": 218,
+      "y": 10
+    },
+    {
+      "x": 26,
+      "y": 11
+    },
+    {
+      "x": 92,
+      "y": 11
+    },
+    {
+      "x": 154,
+      "y": 11
+    },
+    {
+      "x": 90,
+      "y": 12
+    },
+    {
+      "x": 215,
+      "y": 15
+    },
+    {
+      "x": 23,
+      "y": 16
+    },
+    {
+      "x": 151,
+      "y": 16
+    },
+    {
+      "x": 87,
+      "y": 17
+    },
+    {
+      "x": 228,
+      "y": 20
+    },
+    {
+      "x": 229,
+      "y": 20
+    },
+    {
+      "x": 230,
+      "y": 20
+    },
+    {
+      "x": 36,
+      "y": 21
+    },
+    {
+      "x": 37,
+      "y": 21
+    },
+    {
+      "x": 38,
+      "y": 21
+    },
+    {
+      "x": 164,
+      "y": 21
+    },
+    {
+      "x": 165,
+      "y": 21
+    },
+    {
+      "x": 166,
+      "y": 21
+    },
+    {
+      "x": 100,
+      "y": 22
+    },
+    {
+      "x": 101,
+      "y": 22
+    },
+    {
+      "x": 102,
+      "y": 22
+    },
+    {
+      "x": 224,
+      "y": 32
+    },
+    {
+      "x": 32,
+      "y": 33
+    }
+  ],
+  "issues": [
+    {
+      "code": "COLOR_ISOLATION_CANDIDATES",
+      "severity": "info",
+      "detail": "152 logical pixels have no immediately adjacent pixel of exactly the same RGBA color. They may be intentional."
+    }
+  ],
+  "visual_review_required": [
+    "Recognizable silhouette at logical resolution",
+    "Intentional pixel clusters, shading, and outline design",
+    "Anatomy, props, anatomy of motion, and style consistency",
+    "Check if any grid projection loses important facial or object detail"
+  ],
+  "geometry": {
+    "status": "pass",
+    "rendered_size": {
+      "width": 1024,
+      "height": 512
+    },
+    "logical_size": {
+      "width": 256,
+      "height": 128
+    },
+    "expected_render_size": {
+      "width": 1024,
+      "height": 512
+    },
+    "scale_x": 4.0,
+    "scale_y": 4.0,
+    "exact_integer_division": true,
+    "square_logical_pixel": true,
+    "integer_scale": 4,
+    "issues": []
+  },
+  "outside_palette_sample": [],
+  "artistic_status": "not_reviewed",
+  "contract": {
+    "schema_version": 1,
+    "name": "Meridian Post",
+    "logical_size": "256x128",
+    "scale": 4,
+    "max_colors": 33,
+    "alpha": "binary",
+    "transparent_rgb": "exact",
+    "allowed_palette": [
+      "#00000000",
+      "#242336FF",
+      "#274659FF",
+      "#292B41FF",
+      "#315D6AFF",
+      "#33324BFF",
+      "#378282FF",
+      "#405967FF",
+      "#42303DFF",
+      "#4B4260FF",
+      "#595469FF",
+      "#633E48FF",
+      "#63A68DFF",
+      "#65434AFF",
+      "#6F313EFF",
+      "#858190FF",
+      "#87523EFF",
+      "#955047FF",
+      "#976444FF",
+      "#B0CEB1FF",
+      "#BD7254FF",
+      "#CCA05EFF",
+      "#D05244FF",
+      "#DD976CFF",
+      "#E5B482FF",
+      "#E9B564FF",
+      "#EAAD7AFF",
+      "#EFD189FF",
+      "#F5C98BFF",
+      "#F79962FF",
+      "#FDF1C6FF",
+      "#FFDE95FF",
+      "#FFDFA1FF",
+      "#FFE5AAFF"
+    ]
+  },
+  "grid_preview": {
+    "sampled": false,
+    "logical_cell_step": {
+      "x": 1,
+      "y": 1
+    },
+    "spacing_px": {
+      "x": 4,
+      "y": 4
+    },
+    "outer_boundary": "right/bottom lie outside the half-open source canvas",
+    "detail": {
+      "file": "grid_detail.png",
+      "logical_box_half_open": [
+        116,
+        52,
+        140,
+        76
+      ],
+      "source_pixel_zoom": 3,
+      "gutter_px": 2,
+      "focus": "canvas_center"
+    }
+  },
+  "acceptance_mode": "strict_sprite_sheet"
+}

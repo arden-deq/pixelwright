@@ -1,0 +1,119 @@
+{
+  "status": "fail",
+  "findings": [
+    "Frame 16: right waistband motif missing or displaced"
+  ],
+  "metrics": {
+    "frames_examined": 36,
+    "contacts": [
+      {
+        "frame": 6,
+        "attacker": "left",
+        "point": [
+          134,
+          60
+        ],
+        "pixel_gap": 0
+      },
+      {
+        "frame": 16,
+        "attacker": "right",
+        "point": [
+          110,
+          83
+        ],
+        "pixel_gap": 0
+      },
+      {
+        "frame": 23,
+        "attacker": "left",
+        "point": [
+          132,
+          52
+        ],
+        "pixel_gap": 0
+      },
+      {
+        "frame": 28,
+        "attacker": "right",
+        "point": [
+          126,
+          56
+        ],
+        "pixel_gap": 0
+      }
+    ],
+    "fighters": {
+      "left": {
+        "distinct_rendered_poses": 35,
+        "max_center_step": 6.828,
+        "loop_center_step": 1.234,
+        "foot_y_range": [
+          124,
+          130
+        ],
+        "bottom_y_range": [
+          127,
+          130
+        ],
+        "sole_errors": [],
+        "minimum_badge_cells": 6,
+        "glove_xy_travel": [
+          [
+            36,
+            23
+          ],
+          [
+            20,
+            21
+          ]
+        ],
+        "planted_intervals_checked": 52,
+        "max_planted_sole_drift": 0.0
+      },
+      "right": {
+        "distinct_rendered_poses": 34,
+        "max_center_step": 8.838,
+        "loop_center_step": 2.441,
+        "foot_y_range": [
+          124,
+          130
+        ],
+        "bottom_y_range": [
+          127,
+          130
+        ],
+        "sole_errors": [],
+        "minimum_badge_cells": 1,
+        "glove_xy_travel": [
+          [
+            47,
+            25
+          ],
+          [
+            34,
+            33
+          ]
+        ],
+        "planted_intervals_checked": 53,
+        "max_planted_sole_drift": 0.0
+      }
+    },
+    "effect_frames": [
+      6,
+      7,
+      8,
+      16,
+      17,
+      18,
+      23,
+      24,
+      25,
+      28,
+      29,
+      30
+    ],
+    "gif_total_ms": 2890,
+    "poster_uniform_cells": 36864
+  }
+}

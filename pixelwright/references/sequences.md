@@ -79,6 +79,7 @@ can use the user's own language; identifiers do not imply an anatomical type.
 | `limits` | `edge_margin`, visible `area_ratio: [min,max]`, `color_distance`, `max_bad_color_fraction` |
 | `parts` | Arbitrary identifiers, descriptions and frozen appearance/measurement tolerances |
 | `landmarks` | Named visible 2D features; description string or `{description, part}` binding the feature to a part |
+| `identity_patches` | Optional named rectangles anchored to observed landmarks for markings that retain orientation and scale |
 | `ratios` | Optional named ratios of two `[part, measurement]` lengths and their relative tolerance |
 | `states` | Named state sheets, poses, playback and motion rules |
 
@@ -117,6 +118,38 @@ Optional state rules:
 - `contacts: [{landmark, frames, max_drift, ground_y?, max_ground_error?}]`:
   pairwise drift of contact points in the restored movement coordinates. Supply
   both ground fields together to check a declared ground height.
+- `cycle_offset` gives the movement from the start of a loop to the start of its
+  next repetition. With this field, list contact frames in forward playback
+  order within one cycle. For `[6,7,0,1]`, the checker adds the displacement
+  to the observed positions of frames 0 and 1. Each contact report records the
+  resulting positions, drift and optional ground error in logical cells.
+- `ground_line: {"y": 55, "max_error": 0}` checks the lowest visible cell in
+  **every** exported logical frame against row 55. Use it for an isolated
+  grounded sprite with a common canvas. Shadows, trailing equipment or a jump
+  also affect the silhouette. Use the observed sole contact rules to identify
+  which foot is supporting the character.
+- `phase_checks` measure signed positions or changes along one axis. Each
+  rule has `id`, `landmark`, `axis` (`x` or `y`), `operation`, `frames`,
+  `minimum` and `maximum`. An optional `relative_to` subtracts an observed
+  landmark. A `position` rule checks each listed frame. A `delta` rule
+  checks the second coordinate minus the first for exactly two ordered frames.
+
+For a badge, eye marking or other fixed design detail, declare a reference
+window in the top-level specification.
+
+```json
+"identity_patches": {
+  "badge": {"landmark": "badge_center", "offset": [-2, -2], "size": [5, 5], "min_match": 1}
+}
+```
+
+The checker aligns the window to the independently observed anchor in the
+reference and each frame and counts exact RGBA matches. The denominator is
+the number of cells visible in either window, so transparent padding cannot
+hide a deleted mark. A match of 1 requires the same visible cells and colors
+in the same positions. Missing anchors yield REVIEW. A clipped window or an
+empty selected reference window fails. For a rotating or deforming design,
+use its observed part masks and rotation-aware appearance comparison.
 
 For in-place walking, supply the cumulative travel that restores the intended
 movement before checking planted-foot drift. Contract values express intended
@@ -191,9 +224,12 @@ python scripts/pixel_sequence.py check --run creature-run --observations creatur
 ```
 
 The checker compares observed parts against the selected reference: visible
-area, color histogram overlap, shape IoU and colored-cell IoU under translation
-and 5-degree rotation search, endpoint lengths and cross-part ratios. It never
-size-fits parts to make them match. It then checks required travel, timed
+area, color histogram overlap, shape IoU and colored-cell IoU, endpoint lengths
+and cross-part ratios. At the original orientation it tries integer translations
+within two cells of centroid alignment on each axis. This handles small
+centroid changes when a sleeve bends or a limb overlaps clothing. Other
+orientations use centered rotations in 5-degree increments at the original
+scale. The checker then checks required travel, timed
 transitions, optional acceleration, attachments, feature spans and contacts.
 
 `report.json` separates overall status, technical status, pixel status, art

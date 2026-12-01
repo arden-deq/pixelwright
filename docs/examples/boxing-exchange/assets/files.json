@@ -1,0 +1,21 @@
+{
+  "animation.json": "32dfb99bb916162ad17f6665ebaf725e5a2e95b5f59b0ef7bb802260a1179fb3",
+  "arena-sheet.png": "70244bd8c4fbb2db4cceb99e36b2d90912ac2949528899acff034222043a11da",
+  "audit/correction_prompt.txt": "a5bccdebd3b28158b5663aa6b8a5df4f84e402da1a240245d15a6dcdacb890d1",
+  "audit/grid_detail.png": "667148c3cca53f39205c9180b3b85a0e8ce19488ab3e4a475b18928a9964db2d",
+  "audit/grid_lines.png": "b9a572be0ca6b666a87ebd97ce3655fc0c95c1926241ca8c2cc8987e5f054aa0",
+  "audit/grid_overlay.png": "08a50e501b96e99d3189c4e3066748f13209d91648f719608ff387b53fa92703",
+  "audit/logical_preview.png": "de873297015c5aaf6bf4c4b7f5ca589ae07542080091b3bc0fbd7caa20212d21",
+  "audit/report.json": "16fd135ebf214f14c170cb3cf912b32a069c9e7416b8f2099da6a1587bfc4d35",
+  "audit/violation_mask.png": "e5ed93f39f3e0d7d0c36ec0b1291359cbc9fe816232683c493bb78c2372b6885",
+  "boxing.gif": "51ada1e8ed10087684f175a7b129fef731d2de3666a32182e2ef8738862570b2",
+  "duo.png": "797ee464365bda41b37a8258b4c252b8efe138ce43c7d89dd53487ed6401126c",
+  "effects-sheet.png": "35550b2455d0e553fd37664c24de1f5f8808d735bde77cfe738b0113d1a85d30",
+  "left.png": "dd7eee0345548089886f1ecf2e73df557c54bcf83211f40414ddaa6b0607b5a2",
+  "poster-native.png": "381dcb8a4cff86ff0fbd2895e8e13f04a568f45e60aa96f35901eefc9e14a7ee",
+  "poster-profile.json": "5ad4c5ca904a0a9dd82fae0da2c01f042c533e1803ac736a95afd5b2137b2d1f",
+  "poster.png": "e2bcf023e207a9c357880c0ea3d05cf2a9a551eb15ed3bd3f503d0f9c37c7bf1",
+  "right.png": "bf1fa0be74f7c14669310c4670adb908b36d71839a66aaaf3ea2f380091b574e",
+  "scene-sheet.png": "3bfdd136ac01420dd832e272c27ceb58825830c5f491a82847c71b6a24e83e3c",
+  "verification.json": "984b69e7f4453d7047f84357547b7308ac1df83ba5700f782d165e2dfe1cfe5b"
+}

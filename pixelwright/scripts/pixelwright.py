@@ -72,10 +72,11 @@ def load_profile(path: Path) -> dict:
         raise ValueError("transparent_rgb must be exact or visible")
     palette = profile.get("allowed_palette")
     if palette is not None:
-        if not isinstance(palette, list) or not 1 <= len(palette) <= 256:
-            raise ValueError("allowed_palette must contain 1..256 colors")
-        for value in palette:
-            parse_rgba(value)
+        if not isinstance(palette, list) or not 1 <= len(palette) <= 257:
+            raise ValueError("allowed_palette accepts up to 256 colors plus one transparent entry")
+        colors = [parse_rgba(value) for value in palette]
+        if len(colors) == 257 and sum(color[3] == 0 for color in colors) != 1:
+            raise ValueError("A 257-entry palette must have 256 visible colors and one fully transparent color")
     return profile
 
 

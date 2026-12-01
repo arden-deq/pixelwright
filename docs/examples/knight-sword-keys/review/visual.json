@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-01T04:42:51.367996+00:00",
+  "decision": "keep",
+  "artifacts_sha256": {
+    "assets/swing.gif": "8bd7fcaf668520fffbd6d587fcd67649a93f9f72b57f915a4b32bac951861ba7",
+    "assets/scene.png": "de149f7d7c5c371fc435979d5857246ced6b5a22d0c37797c2ace7413079a89c",
+    "assets/body.png": "cb92fd0b7fb6b5bf77184cfd4c9922eb7df5fe9fccada4ccb15f176f8b67436f",
+    "assets/fx.png": "832addc82b7ed8b9b89cccd3b6ea7b9dc907bb872578a94f9f8736ac5553b9af",
+    "cut.json": "b584390945ae0f0d13730ca3c8ba4e593f5ef5873e540336073d634094664338"
+  },
+  "scope": "Visual inspection of five final scenes and enlarged trail poses, with per-frame decoding of the release GIF.",
+  "native_frame_size": [
+    256,
+    144
+  ],
+  "exact_nearest_scale": 3,
+  "decoded_frames_match_scene": true,
+  "actor_pixels_match_reference_cels": true,
+  "loop_ms": 600,
+  "frames": [
+    {
+      "pose": "00-watch",
+      "duration_ms": 170,
+      "visible_trail_pixels": 0
+    },
+    {
+      "pose": "03-crest",
+      "duration_ms": 150,
+      "visible_trail_pixels": 0
+    },
+    {
+      "pose": "05-crown",
+      "duration_ms": 60,
+      "visible_trail_pixels": 1265,
+      "occluded_trail_pixels": 1,
+      "nearest_occluded_cell_xy": [
+        172,
+        36
+      ],
+      "tip_xy": [
+        172.29,
+        34.3
+      ]
+    },
+    {
+      "pose": "07d-long",
+      "duration_ms": 100,
+      "visible_trail_pixels": 549,
+      "occluded_trail_pixels": 1,
+      "nearest_occluded_cell_xy": [
+        198,
+        125
+      ],
+      "tip_xy": [
+        199.84,
+        126.02
+      ]
+    },
+    {
+      "pose": "09-recover",
+      "duration_ms": 120,
+      "visible_trail_pixels": 0
+    }
+  ],
+  "findings": [
+    "The opening guard, compressed crest, lifted crown, low extended pose and upright recovery each have a distinct blade silhouette. The plume, beaked helmet and gold shoulder rim stay recognizable.",
+    "The bright overhead crescent converges on the high tip and the finer, darker wake converges on the low tip. Both effects stay clear of the helmet and hands.",
+    "The 60 ms bright frame and 100 ms fading wake make one quick graphic accent. The 150 ms anticipation and 120 ms recovery offer a readable change in rhythm."
+  ]
+}

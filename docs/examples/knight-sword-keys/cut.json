@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "frame_size": [
+    256,
+    144
+  ],
+  "columns": 5,
+  "poster_index": 2,
+  "source": {
+    "atlas": {
+      "source": "../knight-sword-cels/assets/knight.png",
+      "sha256": "ea98963f09524cc595b0bd38cf151b06f5744a75452fc077d39930c5621d00e2"
+    },
+    "timing": {
+      "source": "../knight-sword-cels/assets/timing.json",
+      "sha256": "2544272a291c46d03e70d0d01230ffb54abc945f607f7bbdf7b458c2c786a06e"
+    },
+    "stage": {
+      "source": "../knight-sword-cels/stage/native.png",
+      "sha256": "a65c4bdf737c11e5ea6d5831025fb0ade211301d76492ceda9c7c90e6a82f00b"
+    }
+  },
+  "frames": [
+    {
+      "name": "00-watch",
+      "duration_ms": 170
+    },
+    {
+      "name": "03-crest",
+      "duration_ms": 150
+    },
+    {
+      "name": "05-crown",
+      "duration_ms": 60,
+      "fx": {
+        "source": "fx/arc.png",
+        "sha256": "941f5c151f1224aef591a7f9355be5bb7e238b62b584819f9625b6bad3ee3495"
+      }
+    },
+    {
+      "name": "07d-long",
+      "duration_ms": 100,
+      "fx": {
+        "source": "fx/wake.png",
+        "sha256": "eb81b7156eb48ceda7d011beb51c8769196a61a43014bbecb7e52f10740220d0"
+      }
+    },
+    {
+      "name": "09-recover",
+      "duration_ms": 120
+    }
+  ]
+}

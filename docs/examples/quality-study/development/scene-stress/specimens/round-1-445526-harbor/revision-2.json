@@ -1,0 +1,13 @@
+{
+  "failed_checks": [
+    "moon_foreground_clearance"
+  ],
+  "diagnosis": "The foreground silhouette touches the moon's two-cell clearance margin.",
+  "change": {
+    "foreground_axis": [
+      3,
+      116
+    ]
+  },
+  "brief_sha256": "78430b3e2d00c4236ce41d328922a903f90dd9c734fe4949747c16ea443aa1c0"
+}

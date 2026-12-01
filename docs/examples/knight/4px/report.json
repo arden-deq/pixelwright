@@ -1,6 +1,6 @@
 {
   "tool": "Pixelwright",
-  "version": "0.3.0",
+  "version": "0.7.0",
   "schema_version": 1,
   "scope": "technical_checks_only_not_artistic_quality",
   "status": "pass",
@@ -260,6 +260,30 @@
       "#CCC6BAFF",
       "#EEEBE3FF"
     ]
+  },
+  "grid_preview": {
+    "sampled": false,
+    "logical_cell_step": {
+      "x": 1,
+      "y": 1
+    },
+    "spacing_px": {
+      "x": 4,
+      "y": 4
+    },
+    "outer_boundary": "right/bottom lie outside the half-open source canvas",
+    "detail": {
+      "file": "grid_detail.png",
+      "logical_box_half_open": [
+        116,
+        180,
+        140,
+        204
+      ],
+      "source_pixel_zoom": 3,
+      "gutter_px": 2,
+      "focus": "canvas_center"
+    }
   },
   "acceptance_mode": "strict_profile"
 }

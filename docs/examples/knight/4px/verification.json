@@ -31,6 +31,13 @@
   "native_sha256": "ce4489890df7a6d223d54a67938cb4bed060c1bd5f758b9fe92403037207e07c",
   "profile_sha256": "90a02eae6cb271f0c488baea9988f3f9fbab75f97f7ae2767ac3e6e82f10f617",
   "decoded_rgba_sha256": "1197cea41f29192726639c1c26175c9d266fd4e96ee00a28a0a2eda428824cdc",
+  "checker_version": "0.7.0",
+  "checker_artifacts_sha256": {
+    "violation_mask.png": "7e30cf0886db91e0698683dc2c032968c0ff51004297955b6d840c5ba634fa73",
+    "grid_lines.png": "1f45505cf60b87d53208370b3c069fef83361d7438a215cd05eaab2a13086df0",
+    "grid_overlay.png": "a5f003918bfd98b89de92797b5518e3aa15767e52cf10a7f82a9840aa6aac79c",
+    "grid_detail.png": "4e6d0d05651e285896e1fd9e906630551cef18ef8a75e9431f52ce6582b51ecb"
+  },
   "grid_preview": {
     "source_spacing": [
       4,

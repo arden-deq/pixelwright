@@ -1,0 +1,1636 @@
+[
+  {
+    "seed": 831923,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 3,
+    "mirror": false,
+    "brief_sha256": "86b2c1f23c9dfa81db48d5347e5e832bbea8c6d3d98deb0fca772cbb0ff6e819",
+    "attempts": [
+      {
+        "axis": 60,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "dca084ec3295c8cacff9e39c164edacc218423cff4fbd8a6835dfa57d4508b49"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "ce49064f589fe8387a8bc4c17c22aded015ddc7cde3cdf214248867579ec9b2f"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "4fbf20903722e22fd538406debddf32742c47b7acae58ba12e5c6a47d72c01f4",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 831923,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 6,
+    "mirror": false,
+    "brief_sha256": "5b676ef43865f90d04b5d304ee62fcbd09194e67e8a9c9ed84b5e3c2f6fb1e12",
+    "attempts": [
+      {
+        "axis": 32,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "218a0b27afc2bb7a7a358faf71b2f25eb608d21578255f1d835a2a08c59ab4f9"
+      },
+      {
+        "axis": 19,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "b341d093ed628c9b69e906eeb92e3728be2c3a0ec28ef3dec7c75998b80036b9"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "52a1054f976af7f4a79c35141a840262c554dd2000c33c989456d55c637c8b34",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 831923,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "652669c48d6ad90c846d4c957bc5f05b242be06da4df0a89dcbdd2d3dcde39da",
+    "attempts": [
+      {
+        "axis": 37,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "9da923e04f4ce4793822e24a0e91b689b59004d96b6a2a29f131d1c7fa6ec5b3"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "67df6be24521034c73dbbcca0a5d0c6530568d86036e3fbfc4faa7064287b0e0",
+    "subject_visible_fraction": 0.98374
+  },
+  {
+    "seed": 445526,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "green-squall",
+    "cell_scale": 6,
+    "mirror": false,
+    "brief_sha256": "0af2d8fd877bd31720d5a403178b94d976c09e336838e9f55335d3f0456373de",
+    "attempts": [
+      {
+        "axis": 26,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "313f98653d748b0acc816e249047a0c5aa54b5d479606ca84d0bba940f3f074a"
+      },
+      {
+        "axis": 7,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "2a7a5a661b3b0084f484367b7b5ba61b45f49a285aeb8d4b0b0074f22f0a50dc"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "44e20ab51ba218453d7e777042a4313f33eac51b8b7bd235d037f35555aea53a",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 445526,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 4,
+    "mirror": false,
+    "brief_sha256": "a3115efb07e2838bac4b98239abaacb00e753e93a1caf85a3ec619bb23ceb057",
+    "attempts": [
+      {
+        "axis": 57,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "6603ba754fcb1f0a035c4cbcbabf48aac83589af27921db912e0e6b40c490c31"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "94a9f13f762a2f9a3d733a4932d2b3fd5dfd18acad896eb36a0c7db2b4d6f24d",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 445526,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 3,
+    "mirror": true,
+    "brief_sha256": "78430b3e2d00c4236ce41d328922a903f90dd9c734fe4949747c16ea443aa1c0",
+    "attempts": [
+      {
+        "axis": 41,
+        "status": "fail",
+        "failed": [
+          "signature",
+          "subject_readability"
+        ],
+        "native_sha256": "df774c12765359149276feaea2ae974119c93c04412fd90c48a045773475da24"
+      },
+      {
+        "axis": 3,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "169dc32b7f333a2fca81db1213021673ac959e6e4ccb37376ac6445164a6d1f4"
+      },
+      {
+        "axis": 116,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "2921969420e3f8ecf28d1acc6ff2c9f03f9bd4e18a38c12cea84edf9b4cbca64"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "2cca318a27f19a08e42c2379880ff6ad9d6288c3fcdd171647a485c146dbd690",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 878043,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "2a18eccc18730bdc4ad341ed3ecca622f97e1756161554984e2656886fff8bd7",
+    "attempts": [
+      {
+        "axis": 53,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "6ae5354f88c64ba0987a770352c213835bc3228592778783b4376855cb9b760e"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "dcd62c03012b45aa93d7bdc6fad530d07480bec3e2cd9455202770c5c41b4df2"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "a37020bb3ff80f057738c38c8b2c0e275061420caf1cd8a92ba372187154633b",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 878043,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 6,
+    "mirror": false,
+    "brief_sha256": "286a62053b4e584914b18b3f822efead25608ed442618bae6ae4a2d550d37855",
+    "attempts": [
+      {
+        "axis": 36,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "0cafb9c50f549aa10db813354298b53b88d5be44c326c2acc9ee24a56a392114"
+      },
+      {
+        "axis": 25,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "c3f415e1282883d0a5f28fba8b384c955c1cb8b965fc094691953d7ad52494c6"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "8756b3f07091b82c9d305cb7479d82cf71eb42de73c77b96319939613f85e24b",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 878043,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": false,
+    "brief_sha256": "484ee698961b497dab0906751834ac1cf04af2d6bcb6b4d913a33d1ab7033bcf",
+    "attempts": [
+      {
+        "axis": 28,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "908814a1fac83d7ebd22dc9e641ad422f50b7a6571be6432a9a9dde989ea55b0"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "6fad3b9c01b37085583d7bf9e78dcf8d9fb2b28c8fd6cc8c18d31ea923cd014d",
+    "subject_visible_fraction": 0.97154
+  },
+  {
+    "seed": 977007,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "e00e9c22ae65809664b2e08ddaf6a380940840611b640dcfce1a7a7b2efe7ce3",
+    "attempts": [
+      {
+        "axis": 34,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "9267b62e4ba51abc6ed7a6774189d6117a4bbc8176c3c2b299489c2a257c94c3"
+      },
+      {
+        "axis": 23,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "170acc0f10cf8afa2f19f5ca155684fed7eef23fbad74d65b25b9ec08f854542"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "0b4237ee19aa0a2c67ec53ddea42df87a282fe33f3dfa08d64d4d92259d2a963",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 977007,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 3,
+    "mirror": true,
+    "brief_sha256": "f86a3486e5bac8f61ef8d7fa4a452d5050f561381f40cc080a17529b7931cc8d",
+    "attempts": [
+      {
+        "axis": 29,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "677321a8619ded0838a5f25a8061bdb39612b9fb52712db5434e750f95a34f72"
+      },
+      {
+        "axis": 10,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "6e28c0c466ae9f97c1d9a532bda0bd400040c94060b54e1ce10fa800fb9a6e7e"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "a9ec548e756837c5b20b903570c3bd501c870734043e030cde77f5eca4219f15",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 977007,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 6,
+    "mirror": true,
+    "brief_sha256": "ba84af9276dda287c41a70a9140707eae8bb0e9c42f7a41473632a5b520776f2",
+    "attempts": [
+      {
+        "axis": 31,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "fd991c12b90ae755dfb3d2cafed13ebe317c4f2a99b429461dd9512d65ff41b4"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "24067e9058a363f096106b618585adadf9f5c8439bf47e4479782597435b32b2",
+    "subject_visible_fraction": 0.97561
+  },
+  {
+    "seed": 453578,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 4,
+    "mirror": false,
+    "brief_sha256": "68953798e201032231eb15e503a42021e67b4dad1e1d703f5986afacb68413f9",
+    "attempts": [
+      {
+        "axis": 53,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "3b5b372caf6ec3cf3fe0132f5813fde65851e4a92519c6cbfe3d3d3033b5df17"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "2b4323422ad9fd2ba6c0e29733589c4cce51b5b901fe839f67f2960bdbf1a564"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "6719584c3cf0ac7efd839218781239533752adb3b8f4e70ce2cc51308ad72652",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 453578,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "cbbcccfc1d541e89b36dda6b2a5f506943198c49e75bab9fe9e7722034ec2f27",
+    "attempts": [
+      {
+        "axis": 36,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "b6d8365647f77994dc516711c13b8deb272b26c70374fa21017512968a0e90d3"
+      },
+      {
+        "axis": 24,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "aa8502b9efc967cf2215a26abc2339111ed91fdd2df22275fe26c5716aeece38"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "68a2ef40f6ae0e08b7549a0278b49726fc051cc4edd221e7eea965282ff3344f",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 453578,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 6,
+    "mirror": false,
+    "brief_sha256": "14e358abc6e258850363a8214459c45d4262bf2781a35dbd7a6a2fd8d3edc5a2",
+    "attempts": [
+      {
+        "axis": 60,
+        "status": "fail",
+        "failed": [
+          "signature",
+          "subject_readability"
+        ],
+        "native_sha256": "cc185353017fb9f3510f297c589e361b02268795111bc7c9c9c34c5df220d9d5"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "bf9fef946f96ada2f10d253fff33ef5b1ae23bf4bf35f669fe4228dae3971d94"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "8a0f1f31864c77af9cbb026b698a3975bf890cafa67c57c2bc5680b545d2d4d6",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 484984,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 6,
+    "mirror": true,
+    "brief_sha256": "a96d59dc432309de5e0751c6d8cf3c3e6bc7c563f6d5b10dc68dabadfc571987",
+    "attempts": [
+      {
+        "axis": 69,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "60a6d9d97ca60457a906c01921a346f1c7ba154b6c9fe43463940f44a5af961d"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "e9078ec1f3743e680a7283533ab796e3ff2a6c8774b09fc7d93e450f3531a6ee"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "ab5426446beec73aa7e9d599a02116ccc75fad20db11bc13e0bf1e6cd4f36b01",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 484984,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "1e1c6736b9460901fae4d957d5f2320f400a52f5bfca1826fa392c35d7f13331",
+    "attempts": [
+      {
+        "axis": 30,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "54382e2f84021d7a525269c75df1f4ac7a65755ab3e0ff6bd6e56e4679149d94"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "87910d2f6193e03a9fcf40f258f70acdf3220d80fbee878534329bd3a1176463",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 484984,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "f0c43085edaf65b02437577107805bac36f4fd80d340d5762384873811f62f0c",
+    "attempts": [
+      {
+        "axis": 56,
+        "status": "fail",
+        "failed": [
+          "signature",
+          "subject_readability"
+        ],
+        "native_sha256": "07a85042547e291a076d48cf5817e1d6478b0803abf3bf87c1100ec438d562dd"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "234992cfb606c1cb5a7606e2280e6b3d8db768dfe0272eeb69bdae027657206f"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "253fd13064793c13d6d637131396f32d915e55ece23a1f5837b08a12f8ff9c47",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 185716,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "green-squall",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "7c3d33f1b492b75216e6bad0b77661b76b68356024769f8aa3ee05927bcac2a7",
+    "attempts": [
+      {
+        "axis": 30,
+        "status": "fail",
+        "failed": [
+          "subject_readability",
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "c111f9ffc4ec2e657e9e58739fbc257949a4d400b7d23e613f9448556e4784a2"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "306eb1f277a4a7add001041485f37c02403356ad70ed79fdb647378bfa998ac9"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "cdd93d6e9af984195c4683bba9c3c620fa1f21e79445c5817bcfdbefe9e7869d",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 185716,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "a99a1b730fd666ca7a71555dd823b7d1c18310dd6e7941189d041942f9b3fe01",
+    "attempts": [
+      {
+        "axis": 38,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "e5f53bd2d73b57677ed04218c3efd8ae916af61fd1a14c1bc4ac1d78202a61b2"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "1abb197c7570ac4a7e7622a690ad24c4c9c2998db2d91f07e5ce093543e0ca58",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 185716,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 3,
+    "mirror": false,
+    "brief_sha256": "370c2d1d7b346d85d5813de56f20d8f12e94a641cf414344bfefcb864aa8240b",
+    "attempts": [
+      {
+        "axis": 41,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "6419c472f66bea14c5e62cf17f2322c03935e054b40c6c89e49c5159d5ad8d9e"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "49051827f33d615457af947c1c3576a5b24e48e00af42bffe342d73049007192",
+    "subject_visible_fraction": 0.93089
+  },
+  {
+    "seed": 290647,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "4db2d6d021e44c82db9329aee6b2c05bd0ade0111a17761584db1f9c5bec8fc9",
+    "attempts": [
+      {
+        "axis": 51,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "80f67cefeffbe6c6d6f0eb48c89c9da79530e1a9f2caecd087eb8cade3450e7b"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "712192e4bd5676165f59cbfe8795aeef2c3fddb97afcfb98c7662fba5e8bd770",
+    "subject_visible_fraction": 0.9823
+  },
+  {
+    "seed": 290647,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 6,
+    "mirror": false,
+    "brief_sha256": "8bb8feaf71bbca3f15ea67a5ce354c7821b85c8f41c9efb5efcb68ead0c7ee9f",
+    "attempts": [
+      {
+        "axis": 30,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "c70bc71d7d36184eb993cd1d5f58cfc82da4353a97dc849e8a7c0aed08c96740"
+      },
+      {
+        "axis": 17,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "9341fad6f3eee2ddf0a810872fdb23b30a8b0f61ff9bc1bdb3c0ae14a0656dc0"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "fff1350d0c0ebb368c425cb3540322a58d16c44bde031e2d26384a60998cf47e",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 290647,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "3e92709dd33f80b7578f273e0a4cc923f883f5a0eaa89a8a8309180b0b5ae2de",
+    "attempts": [
+      {
+        "axis": 44,
+        "status": "fail",
+        "failed": [
+          "subject_readability"
+        ],
+        "native_sha256": "1635b0a15b12f10552d6f1ef49e8b0e26f261a11a8844df801b94442ba66a09c"
+      },
+      {
+        "axis": 3,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "11cbe0d4e4f317923fa17534b3e57fe1c1d8aa50f0f2e39ae24b48986984a4f3"
+      },
+      {
+        "axis": 124,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "1a17f85629449a4adb0cf75b6d43004d45b001d13a7b70ba551a169f76d3e979"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "67f20f5223a620c5e2c3e30f6954a7901eedea81a8bf5a081e644740daabd7c2",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 542637,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "54e20c1ae157b79cd9e110dce87f3969024ffeb7f6096ba7f7b007780afddd48",
+    "attempts": [
+      {
+        "axis": 48,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "88394837d64e33e6ad24d3834789e94a8ac630a6039132bc40af80bcb79954a9"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "8022d0e503bec99760833543070d3bd37871822124de08b8a467cd8064c408ec"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "653ac2a7d53ad4cdc1e351e4f6f8b98dc057cb62e749d76b560026583c02cfd5",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 542637,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "07ee68c8da2571d0e1263d17e9d495645ef076922b85070f3da5a3e8de791971",
+    "attempts": [
+      {
+        "axis": 44,
+        "status": "fail",
+        "failed": [
+          "subject_readability"
+        ],
+        "native_sha256": "26f25c61ea1472a33dc9311b613cb335e2510ad44fa1ed6b7ea8ed17f9499fde"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "e77b4a5f5b97ced3fb1adfd60ab644235b5c92c6cda147481b2e29469f679dbd"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "ac9c14943904a644a84b717871a7d7e62478b98a5ff856735740672429ed81df",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 542637,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 3,
+    "mirror": false,
+    "brief_sha256": "8e301393c24046d3b780d8da83a311ae7c67ee22f7a74fa60a50a6616c4ec78e",
+    "attempts": [
+      {
+        "axis": 60,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "1c57be5e8a308dc9a13be2ce2f8f9d3a82030a4726f15e62df8e3fda51da7242"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "43d230dedae9bb11f764a9365984f6b3cd131705db265a186cf775e57cf5333b",
+    "subject_visible_fraction": 0.90041
+  },
+  {
+    "seed": 567090,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 3,
+    "mirror": false,
+    "brief_sha256": "b7b546ee5c4b829d1f6baf85b806ac6f692bdacb9a4590ea6b8a63d635e29623",
+    "attempts": [
+      {
+        "axis": 37,
+        "status": "fail",
+        "failed": [
+          "subject_readability"
+        ],
+        "native_sha256": "1094a8a74e02d5fd576182fec3b033b60123cb5d060934cd819ec4991575dffa"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "15c66ab47b4dcd3feab1f444c54e1c5546649133622f9a35d0bc64e8cfa01714"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "b5e1d2b970a8c1718b6f43f26a079cb297f0995402963314a0739dcc4010dfa6",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 567090,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "e80951114229de4a19dad35d288b84be1e5330366b8d34eabdc6dc5083f98393",
+    "attempts": [
+      {
+        "axis": 49,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "628fb9157e311d3cb42448fa1c815f829c80ae691ee5f21cf3ed2523424dd42d"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "858d803357cd5a265b4a844da511a3e24064ba0049028e9e28dd7e6a1c5f969b"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "eb4abd7a06ca61b9e53501aec572da9925fa891d09d97a235ea81fec8f813f8b",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 567090,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 6,
+    "mirror": true,
+    "brief_sha256": "09a8571cae8aa1b5c9ccbba749e8ed93057a413fc7847ada91613574619e8010",
+    "attempts": [
+      {
+        "axis": 54,
+        "status": "fail",
+        "failed": [
+          "subject_readability"
+        ],
+        "native_sha256": "24fc7968564c6f656dead0f92eb52c3d3e4469d87944dbbb963444b8f86a483b"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "a5a36d9f36a69a37d06c004f3f7f1c3107505bec9932dc5bd93c8bbc822afd7e"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "4a9c00e9cb43807204bcf4d3478ba8ffcba42ee346f0fe3e199f8acb7e80a0bc",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 110700,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 3,
+    "mirror": true,
+    "brief_sha256": "00f7634418cece469cc7f36497869f1a787222926d13e02fa2eafa685eacafe1",
+    "attempts": [
+      {
+        "axis": 29,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "55364bc52053aca53f67f39f4a2f32ac0b507d67d80a8541a8ddfc7615a21102"
+      },
+      {
+        "axis": 9,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "50b938ec0f9b7273015730594f80ba8d85c0e7f66d3c413c272240131c37a872"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "f2dc3f0bdbc92b642986b024fb6a6136b23c55b059461f2ed5e566bc0bb079e9",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 110700,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "green-squall",
+    "cell_scale": 6,
+    "mirror": true,
+    "brief_sha256": "843450ce5cd59f98fd4dbbb40c86680bdd2c0dd9a9d7dc766aed194e1a89bf5e",
+    "attempts": [
+      {
+        "axis": 45,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "ae0feec347e7bcbb5d3a7ef569d3d1a83bd800d2d0b3bf035fa4a00433a5d117"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "91617ecc626149ce9fc4dd687c1edf40d880f64851aa0c7bbba33e72830bdea3",
+    "subject_visible_fraction": 0.90377
+  },
+  {
+    "seed": 110700,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 4,
+    "mirror": false,
+    "brief_sha256": "5f5cadfbd0b263a8b695436f0c2e709dbf02a5c7eb9e2621b839c39f5545dbe7",
+    "attempts": [
+      {
+        "axis": 33,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "547f3fec5679d6ce38e0af3464d591ab3926eeb39084219a68410ac198db91a0"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "dd6a44f3e7b5ca0b2cd49a437d19b5c8cc2ba8033fdcab7e5267e9df202149fc",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 293700,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 6,
+    "mirror": true,
+    "brief_sha256": "b568dce8b3988935d1f6c1437c998d84f92a82a89c7796f43fd3aeb72e5be7bc",
+    "attempts": [
+      {
+        "axis": 57,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "d7ca2a48b399bb835bcd73f18ca302c7eec8f6a1fd9dbf2a61c4a30bb4f11306"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "18e38bc591261a8806c6129bbf6600bc5d1a9702215dc5c24a7221911d286f45"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "42f5883ab873d3e21f438ad309977bd11b7588a24c2aed6947a3110662978aa2",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 293700,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "f15cd87b6fd64ad980948a2d18c03f44704dc18dbade87474df9b62e150ea462",
+    "attempts": [
+      {
+        "axis": 28,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "2af9f95c3481c5d4a8648f3cee1cd1296b1402430faaaf154a7162c2ae3ec7cb"
+      },
+      {
+        "axis": 9,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "0b28c22d54b49a5f47936c099ba2537ed7788cc9ec0ee9aa03e6e631bf747a87"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "da6566279b67a0c41eea131b558bcbffa687793d2a197ba1d7507c992ac7dfee",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 293700,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "4e6f9d2d7f8d911db73354f93a105734ec73c9e0465ddbde518d3c2bde8eb978",
+    "attempts": [
+      {
+        "axis": 63,
+        "status": "fail",
+        "failed": [
+          "signature",
+          "subject_readability"
+        ],
+        "native_sha256": "9f12f46194d76bc72bfcc5946828992d9d828d16acedfd710dec22f3d72b1823"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "85147a96352148a8b7aed4a3a895c2b26652f857d1f2d245dd316094d30f41cf"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "2d3e4e6cc615d7eaffc8727e94983754ed8fe2e89d072413770d6ab0d2131802",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 215308,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 3,
+    "mirror": false,
+    "brief_sha256": "7325ea9fde3eb9de9113853cbcf311306a0309d304cf5d825237c0c695b5e07b",
+    "attempts": [
+      {
+        "axis": 63,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "a9e4721244a551d7e7e58e1fabd8fe79c1ca1ed3f184a81b83a633c751fc9180"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "76b634197a35ea8cdadf8efc580eccaab67d55cd818f4681285f9150f3aac63c"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "659bdaace3a2bc28cd0787b8b23b5660a2598c26fec83961dd277d30cf5c7ed0",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 215308,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 6,
+    "mirror": false,
+    "brief_sha256": "2dae0cac9a4bd6c07f61104a4cda0f8785134fb3b538f69f4ecb9c505bad6ea1",
+    "attempts": [
+      {
+        "axis": 43,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "c0bbd68a9b9e50498c6c1faacc17e2d01631074fc82f4dba316ce90fe34da125"
+      },
+      {
+        "axis": 23,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "2875e510d22656cbb9ce22017e918ca7b657ab96083c676c142c44c5325f2870"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "675688701ba07083839790a83d81ccbde59dacdf668039f801d0f96550750bfa",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 215308,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "green-squall",
+    "cell_scale": 4,
+    "mirror": false,
+    "brief_sha256": "ab6e2e3bad3630e3add279df14cf6859881cf5d11f70f3f6466c54f178094de2",
+    "attempts": [
+      {
+        "axis": 55,
+        "status": "fail",
+        "failed": [
+          "signature",
+          "subject_readability"
+        ],
+        "native_sha256": "e75f063e754d82a63b1befbafa7c4589f12188b6883d57c630d69b3527ae5ab5"
+      },
+      {
+        "axis": 3,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "1487425618d0c606930a2dc7eb7d99aad570f63624514793f4f0d81429beb7b8"
+      },
+      {
+        "axis": 116,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "58753d36c0a6b1ec76bab279cfa36a04b0eb351c5484925ba31ffa67834eeed5"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "c5bc29ee0ddf7647464776ae0e805aa54ecb87cbdb10d5a7f4537bd8a4f800ac",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 366958,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 3,
+    "mirror": false,
+    "brief_sha256": "d11466d732963e3ab69634538a63135a0d1b5134885677d0417a194bf285689d",
+    "attempts": [
+      {
+        "axis": 47,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "d3b3950215deb6af87d640c25014e45c7fe9788ac61b189aa67043bbc27a182f"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "18f18fed8433e4705b4eb8da5dc66c2e8b8f01415863a8436d53854434f920b6"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "4b2879f53370187048e322685d1ec5266bf1c6a948c26657c3db79b3ae75aa1f",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 366958,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "86374a49dae6b2e0fb2fe9d81226be6adee1119d6dacac610afbd05a83c2d1b1",
+    "attempts": [
+      {
+        "axis": 56,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "a21d55ff3536c9f0f3e278d10644504d512734cd7efa5020a14ce364bfec3814"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "0a353fe0375faa71cf56b6ab2fb4e079a4e111704d57245da37f9b5a1031e287",
+    "subject_visible_fraction": 0.90377
+  },
+  {
+    "seed": 366958,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 6,
+    "mirror": true,
+    "brief_sha256": "1226b48d15b2598f1c2f99cf53048c6567042d259f17dd6aa7311c097cd3c5cc",
+    "attempts": [
+      {
+        "axis": 56,
+        "status": "fail",
+        "failed": [
+          "signature",
+          "subject_readability"
+        ],
+        "native_sha256": "c959ba65ba42ad9fde3522a424ad259d4b5ac16079aaed3082e1c300786e808e"
+      },
+      {
+        "axis": 3,
+        "status": "fail",
+        "failed": [
+          "moon_foreground_clearance"
+        ],
+        "native_sha256": "fd5317ed28cf487e67e361adf6b1788d6c02526d284f496870249c5b182d83c4"
+      },
+      {
+        "axis": 124,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "9d9da7731d4c4432a14bcbf36782449d0a86ed95bae3014d9b1af748f6169cc9"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "40cd48458fe969b7c5f526731168aa507633b606fe063c2d0f67160028e93109",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 725370,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "71ee4bedf67886508f7cfb1c78e0d4c5ecf1d2408ed9223abf27ac4d53869a97",
+    "attempts": [
+      {
+        "axis": 44,
+        "status": "fail",
+        "failed": [
+          "subject_readability"
+        ],
+        "native_sha256": "be2ac8682bf6327fa2c099b42b5ae8e02b7e4d1d1d8d9fb2ab63949e2dad6c58"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "4a8e09a15cd1f2e10e48ae0a3133f215014714bd4b829f805de54dff402c15d3"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "075350adaa44bf7f1d8b5929afe57d48febd3df79a818ebe28befb7e9feae7d5",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 725370,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": false,
+    "brief_sha256": "f63e0be1f1a3969475e4bbc61eba158d225f511e346f7011894b623e375dd42d",
+    "attempts": [
+      {
+        "axis": 63,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "319e66af9b198afd8935d3a6e67f12dac39cf4e81c6e160b7ed42332419c1c29"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "5a2fe7c836f9d272fc2618c8ef76943c9adf58e23edefc3d63f06b9135b0d6db"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "9b38a8d052722bf9bbd7d15c5421b151e172fecca243ac4b7594f623ebcc9d62",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 725370,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 3,
+    "mirror": false,
+    "brief_sha256": "477357f019bcae72b4cc626b0fed568b8d3af94ef11158bfe99c68e6faa2b573",
+    "attempts": [
+      {
+        "axis": 43,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "e272db29c726f9ec19a6b592171658991b87d85a5591d17470de18aa22cce203"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "062651759432c5237e1a9f7f1b84b7c672b679457cf72fc1a8b75514b7ce530e",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 466487,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "70e1b44a65407ec5130706085ce39b2fc7048afa7038ffd040daab6ea4718556",
+    "attempts": [
+      {
+        "axis": 59,
+        "status": "fail",
+        "failed": [
+          "subject_readability"
+        ],
+        "native_sha256": "44f70e4052cbd92397f7b436082a7dca528f4704d3e1679add5bbf57e708f2dc"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "993bba9d516c6395ce4970eb67ed50b9bb18c3efe6da4619dc457403a7127352"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "325f0542a286a2e43241364a7f89f01cb3b985dea5abdbd1f786b5d6027e1851",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 466487,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "3b8178fc9b0f009aa9f012e05f30324d1605a36ba81a4744e69837b8bbf8443e",
+    "attempts": [
+      {
+        "axis": 48,
+        "status": "fail",
+        "failed": [
+          "contact",
+          "subject_readability"
+        ],
+        "native_sha256": "9089c6be524527d105443f6c9cc87bb3f2ac499ec4b9163e1c014661cf0906bf"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "7be9e370dc85d42c7136945812d6feaa0acb4c2978d3ad718d3ebe6c7718036b"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "e54506bdea67ab5a3a94e86c14559058a3f415bb2d683f452e0cc6e28d19df52",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 466487,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 3,
+    "mirror": true,
+    "brief_sha256": "acb7087a0f3b7a9d5a3957afdeeb40e19d060399aa8f82484333268379de1f50",
+    "attempts": [
+      {
+        "axis": 27,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "e70b2d4f881d1ed0b778d6485b85498e59b40f31b68f736ddd08f3e475c40b06"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "f6b64fc1648394bbc8aadd0207b5353ad95823771f3a310ce9ef16511cd54132",
+    "subject_visible_fraction": 0.99593
+  },
+  {
+    "seed": 624775,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "amber-fog",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "e5b0d38c75a3e0dde92c89b129b715458f6ae2aae5148440bb005b4e18f8d21b",
+    "attempts": [
+      {
+        "axis": 41,
+        "status": "fail",
+        "failed": [
+          "subject_readability"
+        ],
+        "native_sha256": "c0eb867042024b4ddde3c539ee1e383f5ace929ae85facff032299a9215cf477"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "d0126d73dfaf7566ba11c51aa57603fb27becfecd8d510f27ce5499e99dac694"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "19561a0a2975651212ae790d2519675b67843955bff840851d25e1bd9f3219fa",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 624775,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 6,
+    "mirror": false,
+    "brief_sha256": "d4254e0672acb9bfb2f48c5ec6c975a42bd10e7ef751ad976dc862ba9551a1a3",
+    "attempts": [
+      {
+        "axis": 31,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "ea439e0228c6949c70a50e712249b609a38be0301a81371b11c7ded58a9d9638"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "2d49238a13297d476e11458d7aaa3e8d9bffcaf7f98e7ddc6b2fdd3b5169739e",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 624775,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      120,
+      76
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "4e60f28e84bfc2474e88ae6ecaf967ae032b58d985683ab2eda59d2edac8d543",
+    "attempts": [
+      {
+        "axis": 35,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "505d881067dfcf10ed007dd25ee18826246107c6a4eee35fc64f2083bd85dec8"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "ff6101822653dc8473fc397feed856d9a7b0117a5905205985eae4da14430c55",
+    "subject_visible_fraction": 0.96037
+  },
+  {
+    "seed": 890953,
+    "kind": "viaduct",
+    "status": "pass",
+    "size": [
+      152,
+      92
+    ],
+    "theme": "violet-dusk",
+    "cell_scale": 4,
+    "mirror": true,
+    "brief_sha256": "f0efb5cbcf8aad7f5be3bb7675b5c2bef867d0d9753371d550929261480c7800",
+    "attempts": [
+      {
+        "axis": 31,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "845560f64fb0e32b84ec1238c664469f247c1d8ab7c2d236ca7a2c1ef3007f8f"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "b60a0b69be9445fb6430034ea227fe031062ca051a20be4ce9a595aeeecb103e",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 890953,
+    "kind": "observatory",
+    "status": "pass",
+    "size": [
+      128,
+      84
+    ],
+    "theme": "blue-hour",
+    "cell_scale": 6,
+    "mirror": true,
+    "brief_sha256": "55d3f0cb035394ef543d89af7f1b80d40506b30d5ed6bbf35d103c3b9e4654d8",
+    "attempts": [
+      {
+        "axis": 44,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "a5a40b3cce03c79e961d0638006df079f42da15c6fcdb1f5132481a27072ba88"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "92aba4e58fa9c25a2bf5fd767df5825f14bba51ddd5dbe43d0f13c23d5a46488",
+    "subject_visible_fraction": 1.0
+  },
+  {
+    "seed": 890953,
+    "kind": "harbor",
+    "status": "pass",
+    "size": [
+      144,
+      88
+    ],
+    "theme": "green-squall",
+    "cell_scale": 5,
+    "mirror": true,
+    "brief_sha256": "a57fdef2f930b4f27c8b934f141d79b134ce63e7a90ee33a8f121f14ab01d68c",
+    "attempts": [
+      {
+        "axis": 72,
+        "status": "fail",
+        "failed": [
+          "subject_readability"
+        ],
+        "native_sha256": "4cbd074ec335899fae122ef0bad53b75a42c6d363615b6bf0fcc882c16ce53e7"
+      },
+      {
+        "axis": 3,
+        "status": "pass",
+        "failed": [],
+        "native_sha256": "8644ac3ddeb4121e68ecebc6d1fd42f2da5596a65f6ceb726075b7cbfc208ae5"
+      }
+    ],
+    "controls_detected": 2,
+    "rendered_sha256": "fe62afa64a85bac29f79b21f998269e810b995dfc4ae8cba6b29c5bfd9284f6c",
+    "subject_visible_fraction": 1.0
+  }
+]

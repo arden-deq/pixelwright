@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "name": "Meridian Post",
+  "frame_size": "64x64",
+  "frame_count": 8,
+  "layout": {
+    "columns": 4,
+    "rows": 2
+  },
+  "edge_margin": 2,
+  "scale": 4,
+  "animations": {
+    "walk": {
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "loop": true,
+      "durations_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "reviewer": "Codex visual review of actual 2\u00d7 nearest-neighbor contact sheets plus independent decoded-RGBA cross-check",
+  "measurement": "Measured native distance from declared moon center to nearest opaque subject pixel. Recorded collisions require the source sky cell to have the frozen lunar RGBA, be inside radius 7, and be replaced by the exact visible subject RGBA in the final native PNG.",
+  "observations": [
+    "Across the three families, the amber engine window, teal dish on its pier, and dark emblem on the airship remain visible with mirrored layouts and four color palettes.",
+    "In the first round the airship tail and moon joined at seeds 484984 and 215308. The luminous disc read as a round end to the tail at native scale. The original foreground-only check passed both images.",
+    "After refreezing a safe sky layout and checking the focal subject's silhouette, the two airship tails read separately from the moon. The previously overlapping cells disappeared in both actual final PNGs."
+  ],
+  "rounds": {
+    "round-1": {
+      "final_pngs_reviewed": 54,
+      "with_less_than_nine_cells_clearance": 6,
+      "with_subject_covering_moon_rgba": 2,
+      "min_subject_clearance_cells": 5.65685,
+      "clearance_findings": [
+        {
+          "seed": 215308,
+          "kind": "harbor",
+          "moon_to_subject_cells": 5.65685,
+          "covered_moon_cells": [
+            [
+              25,
+              17
+            ],
+            [
+              25,
+              18
+            ]
+          ],
+          "specimen": "specimens/moon-and-airship/round-1-215308.png",
+          "native_sha256": "58753d36c0a6b1ec76bab279cfa36a04b0eb351c5484925ba31ffa67834eeed5"
+        },
+        {
+          "seed": 366958,
+          "kind": "harbor",
+          "moon_to_subject_cells": 8.06226,
+          "covered_moon_cells": []
+        },
+        {
+          "seed": 445526,
+          "kind": "harbor",
+          "moon_to_subject_cells": 7.81025,
+          "covered_moon_cells": []
+        },
+        {
+          "seed": 453578,
+          "kind": "harbor",
+          "moon_to_subject_cells": 7.07107,
+          "covered_moon_cells": []
+        },
+        {
+          "seed": 484984,
+          "kind": "harbor",
+          "moon_to_subject_cells": 6.0,
+          "covered_moon_cells": [
+            [
+              100,
+              21
+            ],
+            [
+              100,
+              22
+            ]
+          ],
+          "specimen": "specimens/moon-and-airship/round-1-484984.png",
+          "native_sha256": "234992cfb606c1cb5a7606e2280e6b3d8db768dfe0272eeb69bdae027657206f"
+        },
+        {
+          "seed": 977007,
+          "kind": "harbor",
+          "moon_to_subject_cells": 8.06226,
+          "covered_moon_cells": []
+        }
+      ],
+      "witnesses": [
+        {
+          "seed": 215308,
+          "kind": "harbor",
+          "moon_to_subject_cells": 5.65685,
+          "covered_moon_cells": [
+            [
+              25,
+              17
+            ],
+            [
+              25,
+              18
+            ]
+          ],
+          "specimen": "specimens/moon-and-airship/round-1-215308.png",
+          "native_sha256": "58753d36c0a6b1ec76bab279cfa36a04b0eb351c5484925ba31ffa67834eeed5"
+        },
+        {
+          "seed": 484984,
+          "kind": "harbor",
+          "moon_to_subject_cells": 6.0,
+          "covered_moon_cells": [
+            [
+              100,
+              21
+            ],
+            [
+              100,
+              22
+            ]
+          ],
+          "specimen": "specimens/moon-and-airship/round-1-484984.png",
+          "native_sha256": "234992cfb606c1cb5a7606e2280e6b3d8db768dfe0272eeb69bdae027657206f"
+        }
+      ]
+    },
+    "round-2": {
+      "final_pngs_reviewed": 54,
+      "with_less_than_nine_cells_clearance": 0,
+      "with_subject_covering_moon_rgba": 0,
+      "min_subject_clearance_cells": 11.31371,
+      "clearance_findings": [],
+      "witnesses": [
+        {
+          "seed": 215308,
+          "kind": "harbor",
+          "moon_to_subject_cells": 35.73514,
+          "covered_moon_cells": [],
+          "specimen": "specimens/moon-and-airship/round-2-215308.png",
+          "native_sha256": "150965163d3f7178535299d3f4ff96198e4e68a45cac9bdd7ab9c6864101bac2"
+        },
+        {
+          "seed": 484984,
+          "kind": "harbor",
+          "moon_to_subject_cells": 42.05948,
+          "covered_moon_cells": [],
+          "specimen": "specimens/moon-and-airship/round-2-484984.png",
+          "native_sha256": "0645470c16a0167219e23355ffd52733f3c078828548c45f68b6ee67d26c2096"
+        }
+      ]
+    }
+  },
+  "comparison": "specimens/moon-and-airship/comparison.png"
+}

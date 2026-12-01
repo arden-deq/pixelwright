@@ -1,0 +1,40 @@
+{
+  "status": "pass",
+  "events": [
+    {
+      "stage": "same_21_frames_repacked_in_8_columns",
+      "at": "2026-12-01T03:52:56.295569+00:00",
+      "status": "pass",
+      "rows": 3,
+      "trailing_slots": 3
+    },
+    {
+      "stage": "detected_one_pixel_in_unused_slot",
+      "at": "2026-12-01T03:52:56.432070+00:00",
+      "file": "fighters.png",
+      "coordinate": [
+        1280,
+        288
+      ],
+      "findings": [
+        "fighters slot 21: nontransparent trailing padding"
+      ]
+    },
+    {
+      "stage": "detected_one_pixel_in_unused_slot",
+      "at": "2026-12-01T03:52:56.568684+00:00",
+      "file": "scene.png",
+      "coordinate": [
+        1280,
+        288
+      ],
+      "findings": [
+        "scene slot 21: nontransparent trailing padding"
+      ]
+    },
+    {
+      "stage": "restored_derived_bundle_passes",
+      "at": "2026-12-01T03:52:56.674585+00:00"
+    }
+  ]
+}

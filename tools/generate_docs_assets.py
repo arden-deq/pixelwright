@@ -36,15 +36,19 @@ def font(size, korean=False, bold=False):
         if Path(path).exists():
             return ImageFont.truetype(path, size)
     if korean:
+        mac_font, bold_index = "AppleSDGothicNeo.ttc", 6
+    else:
+        mac_font, bold_index = "HelveticaNeue.ttc", 1
+    path = Path("/System/Library/Fonts") / mac_font
+    if path.exists():
+        return ImageFont.truetype(path, size, index=bold_index if bold else 0)
+    if korean:
         raise RuntimeError("A Korean font is needed to render the Korean figure")
     return ImageFont.load_default(size=size)
 
 
 def audit_variant(tag, scale, logical, cells, work):
     folder = EXAMPLES / tag
-    for name in ("artwork.json", "profile.json"):
-        path = folder / name
-        path.write_bytes(path.read_bytes().replace(b"\r\n", b"\n"))
     profile = json.loads((folder / "profile.json").read_text(encoding="utf-8"))
     assert profile["logical_size"] == f"{logical[0]}x{logical[1]}" and profile["scale"] == scale
     assert profile["max_colors"] == 31 and profile["alpha"] == "binary"
@@ -58,7 +62,9 @@ def audit_variant(tag, scale, logical, cells, work):
     report["provenance"]["source_path"] = (folder / "rendered.png").relative_to(ROOT).as_posix()
     report["provenance"]["profile_path"] = (folder / "profile.json").relative_to(ROOT).as_posix()
     write_json(folder / "report.json", report)
-    shutil.copyfile(work / tag / "violation_mask.png", folder / "violation_mask.png")
+    diagnostics = ("violation_mask.png", "grid_lines.png", "grid_overlay.png", "grid_detail.png")
+    for name in diagnostics:
+        shutil.copyfile(work / tag / name, folder / name)
     with Image.open(folder / "native.png") as loaded:
         native = np.array(loaded.convert("RGBA"))
     with Image.open(folder / "rendered.png") as loaded:
@@ -70,18 +76,8 @@ def audit_variant(tag, scale, logical, cells, work):
     palette = np.unique(native.reshape(-1, 4), axis=0)
     assert len(palette) == 32 and set(palette[:, 3].tolist()) == {0, 255}
     assert np.all(palette[palette[:, 3] == 0, :3] == 0)
-    # This illustration uses a full boundary layer, matching the QA preview.
-    lines = Image.new("RGBA", rendered.size, (0, 0, 0, 0))
-    draw = ImageDraw.Draw(lines)
-    for x in range(0, rendered.width, scale):
-        draw.line((x, 0, x, rendered.height-1), fill=(0, 215, 245, 88), width=1)
-    for y in range(0, rendered.height, scale):
-        draw.line((0, y, rendered.width-1, y), fill=(0, 215, 245, 88), width=1)
-    lines.save(folder / "grid_lines.png")
-    background = Image.new("RGBA", rendered.size, "#E4E8E1")
-    background.alpha_composite(rendered)
-    overlay = Image.alpha_composite(background, lines).convert("RGB")
-    overlay.save(folder / "grid_overlay.png")
+    with Image.open(folder / "grid_overlay.png") as loaded:
+        overlay = loaded.convert("RGB")
     verification = {
         "status": "pass", "method": "Direct PNG decoding, NumPy native-repeat equality, palette and hash checks, separate from the checker verdict.",
         "source_path": report["provenance"]["source_path"], "native_path": (folder / "native.png").relative_to(ROOT).as_posix(),
@@ -93,6 +89,8 @@ def audit_variant(tag, scale, logical, cells, work):
         "native_sha256": digest((folder / "native.png").read_bytes()),
         "profile_sha256": digest((folder / "profile.json").read_bytes()),
         "decoded_rgba_sha256": digest(actual.tobytes()),
+        "checker_version": report["version"],
+        "checker_artifacts_sha256": {name: digest((work / tag / name).read_bytes()) for name in diagnostics},
         "grid_preview": {"source_spacing": [scale, scale], "sampled": False,
                          "colors_are_diagnostic": True},
     }

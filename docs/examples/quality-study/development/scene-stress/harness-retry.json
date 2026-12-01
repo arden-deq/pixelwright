@@ -1,0 +1,9 @@
+{
+  "attempt": "round-2-incomplete-registry",
+  "outcome": "setup_error",
+  "completed_seed_suites": 0,
+  "processes": 18,
+  "diagnosis": "The standalone source snapshot lacked the scene visual-review registry required by the new generator. The registry lookup stopped the process before the reports were complete.",
+  "repair": "Snapshot the review registry at its original path relative to the generator. Rerun the same preselected seeds in new output directories.",
+  "raw_log": ".work/scene-stress/round-2-incomplete-registry/seed-484984.log"
+}

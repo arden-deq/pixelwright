@@ -1,0 +1,203 @@
+{
+  "status": "pass",
+  "seed": 20261201,
+  "attempts": [
+    {
+      "id": "draft",
+      "kind": "first authored pose",
+      "status": "fail",
+      "technical_status": "fail",
+      "source": "draft/source.png",
+      "source_sha256": "52ee1ddd56c709a7ae9cc22f1f6f41edac6f7c392227e212185654e1e5c2091f",
+      "observations": "draft/observations.json",
+      "report": "draft/audit/report.json",
+      "issue_codes": [
+        "ART_CHANGES_NEEDED",
+        "LANDMARK_NOT_OBSERVED",
+        "MOTION_UNVERIFIED",
+        "PART_DESIGN_CHANGED",
+        "PART_SHAPE_CHANGED",
+        "PART_SIZE_CHANGED",
+        "PHASE_UNVERIFIED"
+      ],
+      "diagnosis": "Frame 2 shows two of the far sole's six cells. The near shin crosses the leading end. Move the far passing boot four cells rearward and move its next swing sample two cells rearward."
+    },
+    {
+      "id": "control",
+      "kind": "seeded negative control on the revised pose",
+      "status": "fail",
+      "technical_status": "fail",
+      "source": "control/source.png",
+      "source_sha256": "71b7845b71cc3057ee7d739c9d2430200467c7a36cc6ff8c2d61a375fa70d13e",
+      "observations": "control/observations.json",
+      "report": "control/audit/report.json",
+      "issue_codes": [
+        "ART_NOT_REVIEWED",
+        "BASELINE_SHIFT",
+        "CONTACT_GROUND_MISMATCH",
+        "CONTACT_SLIDING",
+        "GROUND_LINE_MISMATCH",
+        "IDENTITY_PATCH_CHANGED"
+      ],
+      "injections": {
+        "near_foot_frame": 1,
+        "offset": [
+          -2,
+          -2
+        ],
+        "compass_frame": 2
+      },
+      "all_injected_faults_detected": true
+    },
+    {
+      "id": "redraw",
+      "kind": "redraw with the original palette and frozen contract",
+      "status": "pass",
+      "technical_status": "pass",
+      "source": "redraw/source.png",
+      "source_sha256": "39b813c2a89c92699ca9f8bfbd8b9a55c81dc5ffbbf97df44ec691616b1f6549",
+      "observations": "redraw/observations.json",
+      "report": "redraw/audit/report.json",
+      "issue_codes": []
+    }
+  ],
+  "artifacts": {
+    "events": "events.jsonl",
+    "contract": "frozen/contract.json",
+    "reference": "selected-design.png",
+    "native": "redraw/audit/walk/native.png",
+    "rendered": "redraw/audit/walk/rendered.png",
+    "grid": "redraw/audit/walk/pixel-audit/sheet/grid_overlay.png",
+    "observations": "redraw/audit/walk/observation-overlay.png",
+    "gif": "redraw/audit/walk/pixel-audit/animations/walk.gif",
+    "report": "redraw/audit/report.json"
+  },
+  "measurements": {
+    "frame_size": [
+      64,
+      64
+    ],
+    "scale": 4,
+    "frames": 8,
+    "durations_ms": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "loop_duration_ms": 800,
+    "palette_colors_visible": 29,
+    "ground_y_per_frame": [
+      59,
+      59,
+      59,
+      59,
+      59,
+      59,
+      59,
+      59
+    ],
+    "foot_contacts": [
+      {
+        "landmark": "near_toe",
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "max_drift": 0,
+        "coordinate_system": "observed_2d_plus_declared_root_offset",
+        "status": "pass",
+        "drift": 0.0,
+        "positions": [
+          [
+            40.0,
+            59.0
+          ],
+          [
+            40.0,
+            59.0
+          ],
+          [
+            40.0,
+            59.0
+          ],
+          [
+            40.0,
+            59.0
+          ],
+          [
+            40.0,
+            59.0
+          ]
+        ],
+        "ground_y": 59,
+        "ground_error": 0.0,
+        "max_ground_error": 0
+      },
+      {
+        "landmark": "far_toe",
+        "frames": [
+          4,
+          5,
+          6,
+          7,
+          0
+        ],
+        "max_drift": 0,
+        "coordinate_system": "observed_2d_plus_declared_root_offset",
+        "status": "pass",
+        "drift": 0.0,
+        "positions": [
+          [
+            52.0,
+            59.0
+          ],
+          [
+            52.0,
+            59.0
+          ],
+          [
+            52.0,
+            59.0
+          ],
+          [
+            52.0,
+            59.0
+          ],
+          [
+            52.0,
+            59.0
+          ]
+        ],
+        "ground_y": 59,
+        "ground_error": 0.0,
+        "max_ground_error": 0
+      }
+    ],
+    "min_identity_match": {
+      "compass_needle": 1.0,
+      "eye_and_nose": 1.0
+    },
+    "visual_review": {
+      "status": "accepted",
+      "reviewer": "Codex visual inspection of this exact RGBA sheet",
+      "observations": [
+        "The redrawn dark passing boot now clears the near shin. The feather, rolled map, brass dial and face read consistently across the two rows. The cape bobs with the load; the near arm counters the leading boot. Both heels share a floor at the double-support poses."
+      ]
+    }
+  },
+  "source_sha256": {
+    "study_sprite.py": "a6e7ce08d8b617fbce25e9bfaee26460511a2004db8234fb608b4e007b756dae",
+    "pixel_sequence.py": "8a500f1c8bf64e0bdb3b43328ec552d0c194c77654a1149cfb0dd793aaeaaf83",
+    "pixel_sprite.py": "403fe4aa6bc0b528cac37e89fa8efd36a951233e7fc5cf492247ac6e6f37e7ab",
+    "pixel_qa.py": "8148c5f11e1de68d8581230146eeab3a73409b0f42ca3876d74f323927e92bc7"
+  },
+  "explanation": "The revised courier passed the frozen walk contract, with both seeded control defects detected."
+}

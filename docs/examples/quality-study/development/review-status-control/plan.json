@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "seed": 484984,
+  "cases": 2,
+  "suites": [
+    "contracts",
+    "scenes",
+    "sprite"
+  ],
+  "runtime": {
+    "python": "3.12.7",
+    "pillow": "13.0.0",
+    "numpy": "2.5.4"
+  },
+  "source_sha256": {
+    "tools/quality_study.py": "1fb9ae1075a3ac652be8a101dfa0e8a66776c1009cf2f98341efda9e59f26281",
+    "docs/examples/quality-study/scene-reviews.json": "4a570d60e568d4063b50b7ccafb962af784ea33484af51a87082f5844fe6d1d2",
+    "tools/study_contracts.py": "873eee9d11e65096867ce909ab295010b5d2ac50cfd4690e293f7eabe30d99e7",
+    "tools/study_scenes.py": "30c46d79bb3452bc8afe7af8eccc951669ca817528467b6b6be1c47eae756d1f",
+    "tools/study_sprite.py": "a6e7ce08d8b617fbce25e9bfaee26460511a2004db8234fb608b4e007b756dae",
+    "pixelwright/scripts/pixel_gait.py": "689e83b8b07f512c3af9c87aa19df606840a4efb2db1fec1ef93dd48d28ae4d5",
+    "pixelwright/scripts/pixel_palette.py": "dedfdc9df8a51ec64cfc187aebfde07a898aa2f130de49632fd0688424346bfc",
+    "pixelwright/scripts/pixel_layers.py": "d633465ba56204f519779377b8c9f8605d583fb3f664b35064523630c51a8535",
+    "pixelwright/scripts/pixel_qa.py": "8148c5f11e1de68d8581230146eeab3a73409b0f42ca3876d74f323927e92bc7",
+    "pixelwright/scripts/pixel_build.py": "68defaa7a9f7b12b2c273f7267dcb57ae68b69366cea7c925bdb39bb35c13029",
+    "pixelwright/scripts/pixel_sprite.py": "403fe4aa6bc0b528cac37e89fa8efd36a951233e7fc5cf492247ac6e6f37e7ab",
+    "pixelwright/scripts/pixel_game.py": "5f5e3752ecd49cadbab51abcede92979302e08f9107b69668f4ff2a8324a53cf",
+    "pixelwright/scripts/pixel_atlas.py": "eb9b7e07ed5eabfdd01238cd9cc002668444e16b50118406e1be0bcb57d7166a",
+    "pixelwright/scripts/pixel_sequence.py": "8a500f1c8bf64e0bdb3b43328ec552d0c194c77654a1149cfb0dd793aaeaaf83",
+    "pixelwright/scripts/pixelwright.py": "13863dd48a2115cb7dc88d9c00c4eacd3cd369a59e91bdf7dc2924f76221de5a"
+  }
+}

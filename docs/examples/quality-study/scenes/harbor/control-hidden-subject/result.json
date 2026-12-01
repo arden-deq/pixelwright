@@ -1,0 +1,34 @@
+{
+  "status": "fail",
+  "technical_status": "pass",
+  "composition": {
+    "nearest_subject_to_moon_center": null,
+    "nearest_foreground_to_moon_center": 9.22,
+    "checks": {
+      "signature": false,
+      "contact": false,
+      "subject_readability": false,
+      "depth_planes": false,
+      "foreground_crosses_structure": true,
+      "moon_foreground_clearance": true,
+      "moon_subject_clearance": true
+    },
+    "subject_visible_fraction": 0.0,
+    "exposed_cells": {
+      "foreground": 899,
+      "subject": 0,
+      "architecture": 1357,
+      "terrain": 4745,
+      "sky": 3751
+    },
+    "foreground_structure_overlap": 163,
+    "status": "fail"
+  },
+  "foreground_axis": 3,
+  "brief_sha256": "ad18a48d805afd97da2286453450d78653d38119da4227f1c12359235ae6fffb",
+  "manifest": "control-hidden-subject/manifest.json",
+  "audit": "control-hidden-subject/audit/layers.json",
+  "native": "control-hidden-subject/audit/native.png",
+  "rendered": "control-hidden-subject/audit/rendered.png",
+  "overlay": "control-hidden-subject/audit/final/grid_overlay.png"
+}

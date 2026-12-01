@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "name": "viaduct",
+  "profile": "profile.json",
+  "layers": [
+    {
+      "id": "sky",
+      "image": "sky.png",
+      "logical_size": "120x76",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "2aff804a1c92109690db44cc1a12db68c50fb198d5eac516b37eda547140fb6a",
+      "visible": true
+    },
+    {
+      "id": "terrain",
+      "image": "terrain.png",
+      "logical_size": "120x76",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "485937e5faa3a7fa520bb0a851f1f0a17ddf84e93970bbedb6b38dca1076287c",
+      "visible": true
+    },
+    {
+      "id": "architecture",
+      "image": "architecture.png",
+      "logical_size": "120x76",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "4abfbe18194f45c07f490cf0d9186cc40d8c0c8e42082452858fc587403fb18a",
+      "visible": true
+    },
+    {
+      "id": "subject",
+      "image": "subject.png",
+      "logical_size": "120x76",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "8a5c4df3bf720f7ee0bd967e286ddad539aec879ae0e5b6b09f31ef53c9b318c",
+      "visible": true
+    },
+    {
+      "id": "foreground",
+      "image": "foreground.png",
+      "logical_size": "120x76",
+      "position": [
+        0,
+        0
+      ],
+      "sha256": "fd1c86f863f8bd66fa4eac587585ca2ee20e60835caab00b0f1883f0eff947ea",
+      "visible": true
+    }
+  ]
+}

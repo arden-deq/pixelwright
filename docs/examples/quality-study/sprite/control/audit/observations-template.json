@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "contract_sha256": "4da99284b2137ae5ba2faabd341b78e00b099182aeac4be1f96b1ed6822c23e4",
+  "method": "",
+  "reference_sha256": "4a64b5b5b21429bf545394eb3415554a8e151f6148cd1856f4f0b89a56dd8936",
+  "reference": {
+    "parts": {
+      "head": null,
+      "gear": null,
+      "compass": null,
+      "near_sole": null,
+      "far_sole": null
+    },
+    "landmarks": {
+      "eye": null,
+      "pin": null,
+      "near_toe": null,
+      "far_toe": null
+    }
+  },
+  "states": {
+    "walk": {
+      "source_sha256": "71b7845b71cc3057ee7d739c9d2430200467c7a36cc6ff8c2d61a375fa70d13e",
+      "frames": [
+        {
+          "parts": {
+            "head": null,
+            "gear": null,
+            "compass": null,
+            "near_sole": null,
+            "far_sole": null
+          },
+          "landmarks": {
+            "eye": null,
+            "pin": null,
+            "near_toe": null,
+            "far_toe": null
+          }
+        },
+        {
+          "parts": {
+            "head": null,
+            "gear": null,
+            "compass": null,
+            "near_sole": null,
+            "far_sole": null
+          },
+          "landmarks": {
+            "eye": null,
+            "pin": null,
+            "near_toe": null,
+            "far_toe": null
+          }
+        },
+        {
+          "parts": {
+            "head": null,
+            "gear": null,
+            "compass": null,
+            "near_sole": null,
+            "far_sole": null
+          },
+          "landmarks": {
+            "eye": null,
+            "pin": null,
+            "near_toe": null,
+            "far_toe": null
+          }
+        },
+        {
+          "parts": {
+            "head": null,
+            "gear": null,
+            "compass": null,
+            "near_sole": null,
+            "far_sole": null
+          },
+          "landmarks": {
+            "eye": null,
+            "pin": null,
+            "near_toe": null,
+            "far_toe": null
+          }
+        },
+        {
+          "parts": {
+            "head": null,
+            "gear": null,
+            "compass": null,
+            "near_sole": null,
+            "far_sole": null
+          },
+          "landmarks": {
+            "eye": null,
+            "pin": null,
+            "near_toe": null,
+            "far_toe": null
+          }
+        },
+        {
+          "parts": {
+            "head": null,
+            "gear": null,
+            "compass": null,
+            "near_sole": null,
+            "far_sole": null
+          },
+          "landmarks": {
+            "eye": null,
+            "pin": null,
+            "near_toe": null,
+            "far_toe": null
+          }
+        },
+        {
+          "parts": {
+            "head": null,
+            "gear": null,
+            "compass": null,
+            "near_sole": null,
+            "far_sole": null
+          },
+          "landmarks": {
+            "eye": null,
+            "pin": null,
+            "near_toe": null,
+            "far_toe": null
+          }
+        },
+        {
+          "parts": {
+            "head": null,
+            "gear": null,
+            "compass": null,
+            "near_sole": null,
+            "far_sole": null
+          },
+          "landmarks": {
+            "eye": null,
+            "pin": null,
+            "near_toe": null,
+            "far_toe": null
+          }
+        }
+      ],
+      "review": {
+        "status": "not_reviewed",
+        "reviewer": "",
+        "observations": []
+      }
+    }
+  }
+}
