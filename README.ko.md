@@ -68,6 +68,18 @@ python pixelwright/scripts/pixelwright.py inspect docs/examples/knight/4px/rende
 
 이미 존재하는 **1024×1536 PNG**를 **256×384 논리 캔버스·4배 배율**, 가시 색상 31개와 투명색 조건으로 검사합니다. 이미지를 새로 생성하거나 보정하지 않습니다. 출력 폴더의 `report.json`과 `grid_overlay.png`를 원본 PNG와 함께 확인합니다. 출력 폴더는 새 폴더이거나 비어 있어야 하며, 재실행할 때는 다른 이름을 사용합니다.
 
+## 지정한 팔레트로 사진 픽셀화하기
+
+![왼쪽은 NASA 우주비행사 원본 사진, 오른쪽은 같은 사진을 64×64 격자로 변환한 결과](docs/images/photo-pixelation.png)
+
+왼쪽의 512×512 사진을 8×8픽셀씩 나눠 오른쪽처럼 4,096개의 단색 셀로 바꿨습니다. 각 셀의 평균 RGB와 가장 가까운 팔레트 색을 고릅니다. 저장된 결과에는 예시 팔레트의 16색이 모두 쓰였고, 팔레트 밖의 픽셀은 0개였습니다. [NASA 원본 사진](https://github.com/scikit-image/scikit-image/blob/v0.25.2/skimage/data/astronaut.png) · [예시 팔레트](pixelwright/examples/photo-palette.json)
+
+```sh
+python pixelwright/scripts/pixelwright.py pixelate photo.jpg --cell-size 8 --palette pixelwright/examples/photo-palette.json --out-dir runs/photo-8px
+```
+
+`native.png`에는 셀 하나가 한 픽셀로 저장되고, `rendered.png`에는 정수 배율로 확대한 그림이 저장됩니다. 격자선은 `audit/grid_overlay.png`에서 볼 수 있습니다. 오른쪽과 아래쪽에 남은 픽셀도 마지막 셀의 대표색 계산에 포함합니다. 출력 셀 크기는 `--scale`로 따로 정할 수 있습니다. [대표색 선택과 출력 규격](pixelwright/references/photo-pixelation.md)
+
 ## 검수 예시: 같은 기사, 두 가지 격자
 
 ![같은 기사의 4×4·8×8 도트 검사: 격자 확대, 공통 팔레트, 실제 QA 결과](docs/images/knight-conditions.ko.png)
