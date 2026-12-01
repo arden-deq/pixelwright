@@ -1,5 +1,7 @@
 # Pixelwright
 
+![Pixelwright banner with an armored knight carrying a shield and a castle in the distance](docs/images/pixelwright-header.png)
+
 [English](README.md) · [한국어](README.ko.md) · Version 0.7.0 · [Apache License 2.0](LICENSE)
 
 **Create game-ready pixel-art sprites and audit the grid, palette and transparency of the saved PNGs.** Pixelwright keeps a character's design and planted foot consistent across full-body drawings, then exports a transparent atlas and per-frame timing. [Action sprite workflow](pixelwright/references/action-sprites.md) · [Game-wide art contract](pixelwright/references/game.md)
@@ -134,30 +136,9 @@ Geometry failures stop cell-color acceptance. Inspect the status, exact violatio
 
 New in 0.7.0. A profile checks one PNG; a **game contract** (`game.json`) declares the shared grid, palette, sizes and style brief for a whole game. Technical checks and visual art review have separate results.
 
-<picture>
-  <source media="(max-width: 1279px)" srcset="docs/examples/demon-castle-sd/field-native.png">
-  <img src="docs/images/game-native-field-preview.png" alt="Clean 384x288 SD RPG Maker field: a two-head knight, princess and demon king outside their castle">
-</picture>
-
-[Full-size PNG: 2304×1728, 6×](docs/images/game-native-field-6x.png). Wide screens use a 2× preview and narrower screens use 1×; all exports preserve the same native dots.
-
 The [production sizes and layout were fixed before drawing](docs/examples/demon-castle-sd/design-contract.json): **32×32 tiles, 32×64 characters (1×2 tiles), a 192×128 castle (6×4 tiles), and a 384×288 map (12×9 tiles)**. Every asset is authored directly as native indexed cells using one 64-color palette plus transparency. Eyes, highlights, eyebrows and mouths are designed at their final game resolution. [Editable sources and validation record](docs/examples/demon-castle-sd/) document the native workflow.
 
-<picture>
-  <source media="(max-width: 479px)" srcset="docs/examples/demon-castle-sd/characters-2x.png">
-  <source media="(max-width: 959px)" srcset="docs/examples/demon-castle-sd/characters-3x.png">
-  <source media="(max-width: 1279px)" srcset="docs/examples/demon-castle-sd/characters-4x.png">
-  <img src="docs/examples/demon-castle-sd/characters-6x.png" alt="Native-cell SD knight, princess and demon king at 6x: distinct expressions designed at 32x64">
-</picture>
-
-The character close-up enlarges the same native cells by 6× (4×, 3× or 2× in smaller windows). [Independent assets](docs/images/game-sd-assets-preview.png) · [Actual checker grid](docs/examples/demon-castle-sd/characters-grid_overlay.png).
-
-<picture>
-  <source media="(max-width: 959px)" srcset="docs/examples/demon-castle-sd/faces-3x.png">
-  <img src="docs/examples/demon-castle-sd/faces-6x.png" alt="Authored facial cells: the knight's calm smile, princess's continuous U-shaped smile and demon king's smirk">
-</picture>
-
-These face crops preserve the authored **20×18 facial regions, 4×6 eyes and 5×3 mouth layouts**. The [expression preservation check](docs/examples/demon-castle-sd/face-preservation.json) compares authored cells, native PNGs, the composed map and actual browser pixels. It does not score artistic quality. This production path uses no high-resolution raster reduction or automatic palette remapping; the previous generated concepts remain historical references.
+The [expression preservation check](docs/examples/demon-castle-sd/face-preservation.json) compares the authored face cells with the native PNGs, composed map and browser output.
 
 Thirteen independent 1× PNGs compose the **384×288 field**: three characters, a 192×128 castle, eight 32×32 terrain variants and a 28×6 contact shadow. The final 4× assets, 6× character close-up and 2× field preview are also audited as enlarged PNGs. [Visual review](docs/examples/demon-castle-sd/art-review.json) evaluates readability and coherence separately from technical PASS.
 
@@ -182,7 +163,7 @@ python pixelwright/scripts/pixel_game.py screen capture.png --contract pixelwrig
 
 **Before adding an asset**, `intake` places it beside native references. The [enlarged-knight comparison](docs/images/game-sd-intake.png) deliberately supplies a 2× export instead of a 1× asset; it [fails with `COARSE_PIXELS`, `PIXEL_SIZE_DIFFERS` and `CATEGORY_SIZE`](docs/examples/demon-castle-sd/intake-report.json).
 
-**In the running game**, `screen` checks a lossless screenshot against the base-resolution grid. The representative field above is clean artwork. Its [actual grid diagnostic](docs/examples/demon-castle-sd/scene-preview-grid_overlay.png) is a separate image.
+**In the running game**, `screen` checks a lossless screenshot against the base-resolution grid. [Field grid diagnostic](docs/examples/demon-castle-sd/scene-preview-grid_overlay.png)
 
 <details>
 <summary>Intentional failure example: what the red character means</summary>

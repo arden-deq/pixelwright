@@ -1,5 +1,7 @@
 # Pixelwright
 
+![Pixelwright 로고 아래 방패를 든 갑옷 기사와 멀리 보이는 성](docs/images/pixelwright-header.png)
+
 [English](README.md) · [한국어](README.ko.md) · 버전 0.7.0 · [Apache License 2.0](LICENSE)
 
 **Pixelwright는 게임용 픽셀아트 스프라이트를 만들고, 저장된 PNG의 격자·팔레트·투명도를 검사합니다.** 전신 원화에서 캐릭터의 외형과 발 위치를 맞추고, 투명 시트와 프레임별 재생 시간을 내보냅니다. [액션 스프라이트 제작 스킬](pixelwright/references/action-sprites.md) · [게임 공통 규격](pixelwright/references/game.md)
@@ -134,30 +136,9 @@ python pixelwright/scripts/pixelwright.py batch item-a.png item-b.png --profile 
 
 0.7.0에서 추가했습니다. 프로필은 PNG 한 장을 검사하고, **게임 계약**(`game.json`)은 게임 전체의 공통 격자·팔레트·크기·스타일 브리프를 선언합니다. 기술 검사와 미술 검수는 각각 판정합니다.
 
-<picture>
-  <source media="(max-width: 1279px)" srcset="docs/examples/demon-castle-sd/field-native.png">
-  <img src="docs/images/game-native-field-preview.png" alt="깨끗한 384×288 SD RPG Maker 필드: 마왕성 앞의 2등신 기사·공주·마왕">
-</picture>
-
-[확대용 PNG: 2304×1728, 6배](docs/images/game-native-field-6x.png). 넓은 창은 2배, 좁은 창은 1배 미리보기이며 모든 내보내기는 같은 논리 도트를 유지합니다.
-
 [그리기 전에 최종 규격과 배치를 고정](docs/examples/demon-castle-sd/design-contract.json)했습니다. **타일 32×32, 캐릭터 32×64(1×2타일), 성 192×128(6×4타일), 맵 384×288(12×9타일)**입니다. 모든 에셋을 64색과 투명색을 공유하는 최종 논리 셀에서 직접 작성합니다. 눈동자·하이라이트·눈썹·입도 실제 게임 해상도에서 설계했습니다. [편집 가능한 원본과 검증 기록](docs/examples/demon-castle-sd/)에 제작 과정을 남깁니다.
 
-<picture>
-  <source media="(max-width: 479px)" srcset="docs/examples/demon-castle-sd/characters-2x.png">
-  <source media="(max-width: 959px)" srcset="docs/examples/demon-castle-sd/characters-3x.png">
-  <source media="(max-width: 1279px)" srcset="docs/examples/demon-castle-sd/characters-4x.png">
-  <img src="docs/examples/demon-castle-sd/characters-6x.png" alt="최종 32×64 셀에서 표정을 설계한 SD 기사·공주·마왕의 6배 확대">
-</picture>
-
-캐릭터 확대는 같은 논리 셀을 6배로 표시합니다(작은 창에서는 4배·3배·2배). [독립 에셋 비교 보드](docs/images/game-sd-assets-preview.png) · [확대본의 실제 검사 격자](docs/examples/demon-castle-sd/characters-grid_overlay.png).
-
-<picture>
-  <source media="(max-width: 959px)" srcset="docs/examples/demon-castle-sd/faces-3x.png">
-  <img src="docs/examples/demon-castle-sd/faces-6x.png" alt="직접 작성한 얼굴 도트: 기사의 잔잔한 미소, 공주의 연결된 U자 미소, 마왕의 자신 있는 웃음">
-</picture>
-
-얼굴 비교는 작성한 **20×18 얼굴 영역·4×6 눈·5×3 입 배치**를 그대로 보여줍니다. [표정 보존 검사](docs/examples/demon-castle-sd/face-preservation.json)는 설계 셀·1× PNG·합성 맵·실제 브라우저 픽셀을 대조하며, 미술의 완성도를 점수화하지 않습니다. 이번 제작에는 고해상도 그림의 축소나 자동 팔레트 치환을 사용하지 않습니다. 이전 이미지 생성 시안은 과거 참고 자료로 보존합니다.
+[표정 보존 검사](docs/examples/demon-castle-sd/face-preservation.json)는 얼굴을 그린 셀을 1× PNG, 합성 맵, 브라우저의 실제 픽셀과 대조합니다.
 
 **384×288 필드**는 독립 1× PNG 13개를 합성합니다. 캐릭터 3종, 192×128 성, 32×32 바닥 변형 8종, 28×6 접촉 그림자로 구성됩니다. 최종 에셋의 4배 PNG·캐릭터의 6배 확대·필드의 2배 미리보기도 별도로 검사합니다. [미술 검수](docs/examples/demon-castle-sd/art-review.json)는 가독성과 조화를 기술 PASS와 구분해서 기록합니다.
 
@@ -182,7 +163,7 @@ python pixelwright/scripts/pixel_game.py screen capture.png --contract pixelwrig
 
 **에셋을 추가하기 전에** `intake`가 새 그림을 논리 원본 옆에 놓습니다. [크기가 잘못된 기사 비교](docs/images/game-sd-intake.png)는 1× 대신 2× 에셋을 의도적으로 넣은 대조입니다. [`COARSE_PIXELS`, `PIXEL_SIZE_DIFFERS`, `CATEGORY_SIZE`로 실패](docs/examples/demon-castle-sd/intake-report.json)합니다.
 
-**실행 중인 게임에서는** `screen`이 무손실 스크린샷을 기본 해상도 격자로 검사합니다. 위 대표 그림은 진단 색상이 없는 정상 화면입니다. [실제 격자 진단](docs/examples/demon-castle-sd/scene-preview-grid_overlay.png)은 별도 파일로 제공합니다.
+**실행 중인 게임에서는** `screen`이 무손실 스크린샷을 기본 해상도 격자로 검사합니다. [필드 격자 검사 이미지](docs/examples/demon-castle-sd/scene-preview-grid_overlay.png)
 
 <details>
 <summary>의도적인 실패 대조: 빨간 캐릭터는 무엇인가요?</summary>
